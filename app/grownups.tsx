@@ -1,9 +1,10 @@
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { router } from "expo-router";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Platform, Pressable, ScrollView, Switch, Text, View, useWindowDimensions } from "react-native";
 import { AvatarBadge, PawRow, PurdueStamp, styles, tierShortName } from "../src/components/kit";
 import { lessonBlurb, lesson } from "../src/lib/curriculum/data";
+import { loadVoices, say, type VoiceOption } from "../src/lib/audio/audio";
 import { TIERS, tierForLesson } from "../src/lib/progression/xp";
 import { useProfiles, type Profile, type Skill } from "../src/store/profiles";
 import { useSettings } from "../src/store/settings";
@@ -165,6 +166,24 @@ function TeacherDemo() {
   );
 }
 
+function VoicePicker() {
+  const [list, setList] = useState<VoiceOption[]>([]);
+  const voiceId = useSettings((st) => st.voiceId);
+  const set = useSettings((st) => st.set);
+  useEffect(() => { void loadVoices().then(setList); }, []);
+  const choose = (id: string | null) => { set({ voiceId: id }); setTimeout(() => say("Hi friend! I'm Pip. Let's read together!"), 50); };
+  return (
+    <View style={{ gap: 8 }}>
+      <Text style={{ fontSize: 17, fontWeight: "700", color: ink.base }}>Pip's voice</Text>
+      <Text style={{ color: ink.soft }}>Tap a voice to hear it. Voices come from this device, so the list differs on Chromebooks, iPads and Macs.</Text>
+      <View style={[styles.row, { flexWrap: "wrap", gap: 8 }]}>
+        <Btn label={`Automatic${voiceId === null && list[0] ? ` (${list[0].name})` : ""}`} primary={voiceId === null} onPress={() => choose(null)} />
+        {list.slice(0, 12).map((v) => <Btn key={v.id} label={v.name} primary={voiceId === v.id} onPress={() => choose(v.id)} />)}
+      </View>
+    </View>
+  );
+}
+
 export default function GrownUps() {
   const profiles = useProfiles((s) => s.profiles);
   const [sel, setSel] = useState<string | null>(profiles[0]?.id ?? null);
@@ -204,6 +223,7 @@ export default function GrownUps() {
               </View>
             ))}
             <Text style={{ color: ink.soft }}>Sounds use the device voice until recorded phoneme clips are added ("temporary sounds").</Text>
+            <VoicePicker />
             <Btn label="All 128 lessons (dev)" onPress={() => router.push("/dev")} />
           </Card>
         )}

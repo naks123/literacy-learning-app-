@@ -12,8 +12,41 @@ let speaking = false;
 let token = 0;
 
 function rate() {
-  return useSettings.getState().slowVoice ? 0.7 : 0.85;
+  return useSettings.getState().slowVoice ? 0.75 : 0.9;
 }
+
+// ---------- voice choice ----------
+// Device TTS voices vary a lot. Prefer natural/neural voices and skip macOS novelty voices
+// (Zarvox, Bubbles...), which sound robotic or creepy to kids. Grown-ups can override in settings.
+export interface VoiceOption { id: string; name: string }
+const PREFERRED = [
+  /natural|neural|online/i, /premium|enhanced/i, /^google us english/i,
+  /\b(ava|samantha|allison|susan|zoe|joelle|nicky|aria|jenny|emma|michelle)\b/i,
+];
+const NOVELTY = /albert|bad news|bahh|bells|boing|bubbles|cellos|deranged|good news|hysterical|jester|junior|organ|superstar|trinoids|whisper|wobble|zarvox|fred|ralph|kathy|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley/i;
+let voices: VoiceOption[] = [];
+let autoVoice: string | undefined;
+
+export async function loadVoices(): Promise<VoiceOption[]> {
+  try {
+    let all = await Speech.getAvailableVoicesAsync();
+    if (!all.length && Platform.OS === "web") { await new Promise((r) => setTimeout(r, 400)); all = await Speech.getAvailableVoicesAsync(); }
+    const en = all.filter((v) => /^en[-_]/i.test(v.language) && !NOVELTY.test(v.name));
+    const score = (v: Speech.Voice) => {
+      const i = PREFERRED.findIndex((re) => re.test(v.name));
+      return (i < 0 ? 10 : i) + (/en[-_]us/i.test(v.language) ? 0 : 0.5);
+    };
+    en.sort((a, b) => score(a) - score(b));
+    voices = en.map((v) => ({ id: v.identifier, name: `${v.name} (${v.language})` }));
+    autoVoice = voices[0]?.id;
+  } catch {
+    voices = [];
+  }
+  return voices;
+}
+void loadVoices();
+
+const currentVoice = () => useSettings.getState().voiceId ?? autoVoice;
 
 function next(t: number) {
   if (t !== token) return;
@@ -22,7 +55,7 @@ function next(t: number) {
   speaking = true;
   if (!item.text) { setTimeout(() => next(t), item.pauseMs ?? 350); return; }
   Speech.speak(item.text, {
-    language: "en-US", rate: rate(), pitch: 1.1,
+    language: "en-US", rate: rate(), pitch: 1.0, voice: currentVoice(),
     onDone: () => { setTimeout(() => next(t), item.pauseMs ?? 120); },
     onError: () => next(t),
     onStopped: () => undefined,
