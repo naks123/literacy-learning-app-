@@ -1,0 +1,29 @@
+/* Checks generated curriculum data (Section 5.7). Run: npm run data:validate */
+import lessons from "../src/data/lessons.json";
+import avatars from "../src/data/avatars.json";
+import heartWords from "../src/data/heartWords.json";
+import games from "../src/data/lessonGames.json";
+
+const errors: string[] = [];
+const fail = (m: string) => errors.push(m);
+
+if (lessons.length !== 128) fail(`expected 128 lessons, got ${lessons.length}`);
+lessons.forEach((l, i) => {
+  if (l.lessonNumber !== i + 1) fail(`lesson gap at index ${i}`);
+  const tier = avatars.find((a) => l.lessonNumber >= a.startingLesson && l.lessonNumber <= a.endingLesson);
+  if (tier?.level !== l.avatarLevel) fail(`lesson ${l.lessonNumber} avatarLevel ${l.avatarLevel} != tier ${tier?.level}`);
+});
+if (avatars.length !== 9) fail("expected 9 tiers");
+avatars.forEach((a, i) => { if (i && a.requiredXP <= avatars[i - 1].requiredXP) fail(`tier ${a.level} XP not ascending`); });
+for (const h of heartWords) {
+  if (!lessons.some((l) => l.lessonNumber === h.lessonIntroduced)) fail(`${h.wordId} bad lesson`);
+  if (!h.heartSpans.length) fail(`${h.wordId} has no heart span`);
+}
+for (const g of games) {
+  for (const r of g.game1Audio.soundRounds) if (new Set([r.correct, ...r.distractors]).size !== r.distractors.length + 1) fail(`L${g.lessonNumber} duplicate sound options`);
+  for (const r of g.game1Audio.blendRounds) if (new Set([r.target.toLowerCase(), ...r.distractors]).size !== r.distractors.length + 1) fail(`L${g.lessonNumber} duplicate blend options`);
+  for (const b of g.game2TraceBuild.buildWords) if (b.tiles.map((t) => t.g).join("") !== b.word) fail(`L${g.lessonNumber} tiles don't spell ${b.word}`);
+  if (g.game3Bubbles.kind === "sentence" && g.game3Bubbles.tokens.join(" ") !== g.game3Bubbles.sentence.replace(/\s+/g, " ").trim()) fail(`L${g.lessonNumber} sentence round-trip`);
+}
+if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
+console.log("data OK");

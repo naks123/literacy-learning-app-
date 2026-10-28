@@ -1,0 +1,4263 @@
+[
+ {
+  "id": "UFLI-001",
+  "lessonNumber": 1,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 1,
+  "avatarTitle": "The Scribbler",
+  "concept": "a",
+  "phoneme": "/ă/",
+  "decodableWords": [],
+  "heartWords": [
+   "the"
+  ],
+  "practiceSentence": "Sound practice: /ă/ /ă/ — apple, ant, ax.",
+  "activityType": "Sound Pop",
+  "subLessons": [
+   "1"
+  ],
+  "targetGraphemes": [
+   "a"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": true,
+  "exampleWords": [
+   "apple",
+   "ant",
+   "ax"
+  ]
+ },
+ {
+  "id": "UFLI-002",
+  "lessonNumber": 2,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 1,
+  "avatarTitle": "The Scribbler",
+  "concept": "m",
+  "phoneme": "/m/",
+  "decodableWords": [
+   "am",
+   "ma",
+   "mam"
+  ],
+  "heartWords": [
+   "I"
+  ],
+  "practiceSentence": "I am.",
+  "activityType": "Letter Tracing",
+  "subLessons": [
+   "2"
+  ],
+  "targetGraphemes": [
+   "m"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-003",
+  "lessonNumber": 3,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 1,
+  "avatarTitle": "The Scribbler",
+  "concept": "s",
+  "phoneme": "/s/",
+  "decodableWords": [
+   "Sam",
+   "sass",
+   "mass",
+   "am",
+   "ma"
+  ],
+  "heartWords": [
+   "and"
+  ],
+  "practiceSentence": "I am Sam.",
+  "activityType": "Sound Pop",
+  "subLessons": [
+   "3"
+  ],
+  "targetGraphemes": [
+   "s"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-004",
+  "lessonNumber": 4,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 1,
+  "avatarTitle": "The Scribbler",
+  "concept": "t",
+  "phoneme": "/t/",
+  "decodableWords": [
+   "at",
+   "mat",
+   "sat",
+   "Tam",
+   "mast",
+   "tat",
+   "Matt"
+  ],
+  "heartWords": [
+   "a"
+  ],
+  "practiceSentence": "Sam sat at a mat.",
+  "activityType": "Letter Tracing",
+  "subLessons": [
+   "4"
+  ],
+  "targetGraphemes": [
+   "t"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-005",
+  "lessonNumber": 5,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "VC & CVC Words",
+  "phoneme": "/ă/ + taught consonants",
+  "decodableWords": [
+   "at",
+   "am",
+   "mat",
+   "sat",
+   "Sam",
+   "Tam",
+   "tam",
+   "mast"
+  ],
+  "heartWords": [
+   "is"
+  ],
+  "practiceSentence": "Tam sat. Sam is at the mat.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "5"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-006",
+  "lessonNumber": 6,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "p",
+  "phoneme": "/p/",
+  "decodableWords": [
+   "pat",
+   "map",
+   "tap",
+   "sap",
+   "Pam",
+   "pass",
+   "past",
+   "spat"
+  ],
+  "heartWords": [
+   "as"
+  ],
+  "practiceSentence": "Pam is at the map.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "6"
+  ],
+  "targetGraphemes": [
+   "p"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-007",
+  "lessonNumber": 7,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "f",
+  "phoneme": "/f/",
+  "decodableWords": [
+   "fat",
+   "fast",
+   "sat",
+   "pat",
+   "tap",
+   "map",
+   "Pam",
+   "past"
+  ],
+  "heartWords": [
+   "said"
+  ],
+  "practiceSentence": "Pat is as fast as Pam.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "7"
+  ],
+  "targetGraphemes": [
+   "f"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-008",
+  "lessonNumber": 8,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "i",
+  "phoneme": "/ĭ/",
+  "decodableWords": [
+   "it",
+   "sit",
+   "fit",
+   "pit",
+   "tip",
+   "sip",
+   "sift",
+   "mitt",
+   "miss",
+   "fist"
+  ],
+  "heartWords": [
+   "to"
+  ],
+  "practiceSentence": "Tim said, \"Sit!\"",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "8"
+  ],
+  "targetGraphemes": [
+   "i"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-009",
+  "lessonNumber": 9,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "n",
+  "phoneme": "/n/",
+  "decodableWords": [
+   "nip",
+   "pin",
+   "tin",
+   "fin",
+   "snip",
+   "spin",
+   "mint",
+   "sniff"
+  ],
+  "heartWords": [
+   "do"
+  ],
+  "practiceSentence": "Tim and Pam spin to the mint.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "9"
+  ],
+  "targetGraphemes": [
+   "n"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-010",
+  "lessonNumber": 10,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "CVC Practice (a, i)",
+  "phoneme": "/ă/ /ĭ/",
+  "decodableWords": [
+   "sat",
+   "sit",
+   "pat",
+   "pit",
+   "tap",
+   "tip",
+   "fat",
+   "fit",
+   "mat",
+   "mitt"
+  ],
+  "heartWords": [
+   "of"
+  ],
+  "practiceSentence": "Pat and Tim sit to sip.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "10"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-011",
+  "lessonNumber": 11,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "Nasalized a (an, am)",
+  "phoneme": "/an/ /am/",
+  "decodableWords": [
+   "an",
+   "man",
+   "fan",
+   "pan",
+   "tan",
+   "Pam",
+   "Sam",
+   "Stan"
+  ],
+  "heartWords": [
+   "see"
+  ],
+  "practiceSentence": "Sam and Pam fan the man.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "11"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "rule",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-012",
+  "lessonNumber": 12,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "o",
+  "phoneme": "/ŏ/",
+  "decodableWords": [
+   "on",
+   "not",
+   "pot",
+   "top",
+   "mop",
+   "stop",
+   "pop",
+   "spot"
+  ],
+  "heartWords": [
+   "he"
+  ],
+  "practiceSentence": "Tom is not on top of the pot.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "12"
+  ],
+  "targetGraphemes": [
+   "o"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-013",
+  "lessonNumber": 13,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "d",
+  "phoneme": "/d/",
+  "decodableWords": [
+   "dad",
+   "dot",
+   "dip",
+   "did",
+   "mad",
+   "pad",
+   "sod",
+   "pond"
+  ],
+  "heartWords": [
+   "be",
+   "me"
+  ],
+  "practiceSentence": "Dad did mop the spot.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "13"
+  ],
+  "targetGraphemes": [
+   "d"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-014",
+  "lessonNumber": 14,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "c",
+  "phoneme": "/k/",
+  "decodableWords": [
+   "cat",
+   "cap",
+   "cot",
+   "cod",
+   "can",
+   "scat",
+   "cast",
+   "camp"
+  ],
+  "heartWords": [
+   "from"
+  ],
+  "practiceSentence": "The cat can nap on a cot.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "14"
+  ],
+  "targetGraphemes": [
+   "c"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-015",
+  "lessonNumber": 15,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "u",
+  "phoneme": "/ŭ/",
+  "decodableWords": [
+   "up",
+   "cup",
+   "cut",
+   "nut",
+   "sun",
+   "pup",
+   "mud",
+   "fun",
+   "must"
+  ],
+  "heartWords": [
+   "look",
+   "book"
+  ],
+  "practiceSentence": "The pup is in the mud.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "15"
+  ],
+  "targetGraphemes": [
+   "u"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-016",
+  "lessonNumber": 16,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "g",
+  "phoneme": "/g/",
+  "decodableWords": [
+   "gas",
+   "got",
+   "dig",
+   "dug",
+   "pig",
+   "fig",
+   "mug",
+   "gum",
+   "snug"
+  ],
+  "heartWords": [
+   "are"
+  ],
+  "practiceSentence": "A pig dug in the mud.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "16"
+  ],
+  "targetGraphemes": [
+   "g"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-017",
+  "lessonNumber": 17,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 2,
+  "avatarTitle": "The Babbling Bunny",
+  "concept": "b",
+  "phoneme": "/b/",
+  "decodableWords": [
+   "bat",
+   "bib",
+   "bug",
+   "bud",
+   "cab",
+   "tub",
+   "big",
+   "sob",
+   "bus"
+  ],
+  "heartWords": [
+   "was"
+  ],
+  "practiceSentence": "Bob got a big bug in a tub.",
+  "activityType": "Blending Slider",
+  "subLessons": [
+   "17"
+  ],
+  "targetGraphemes": [
+   "b"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-018",
+  "lessonNumber": 18,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "e",
+  "phoneme": "/ĕ/",
+  "decodableWords": [
+   "bed",
+   "pet",
+   "ten",
+   "net",
+   "fed",
+   "beg",
+   "met",
+   "pen",
+   "step"
+  ],
+  "heartWords": [
+   "you"
+  ],
+  "practiceSentence": "Ted fed the pet in a pen.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "18"
+  ],
+  "targetGraphemes": [
+   "e"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-019",
+  "lessonNumber": 19,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "Short Vowel Review",
+  "phoneme": "/ă/ /ĕ/ /ĭ/ /ŏ/ /ŭ/",
+  "decodableWords": [
+   "bag",
+   "beg",
+   "big",
+   "bog",
+   "bug",
+   "pat",
+   "pet",
+   "pit",
+   "pot",
+   "putt"
+  ],
+  "heartWords": [
+   "what"
+  ],
+  "practiceSentence": "Meg, see the big bug on the pot!",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "19"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-020",
+  "lessonNumber": 20,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "-s (plural)",
+  "phoneme": "/s/",
+  "decodableWords": [
+   "cats",
+   "pets",
+   "mops",
+   "cups",
+   "bats",
+   "maps",
+   "pots",
+   "tops"
+  ],
+  "heartWords": [
+   "have"
+  ],
+  "practiceSentence": "The cats sat on the mats.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "20"
+  ],
+  "targetGraphemes": [
+   "-s"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-021",
+  "lessonNumber": 21,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "-s (plural)",
+  "phoneme": "/z/",
+  "decodableWords": [
+   "dogs",
+   "bugs",
+   "pens",
+   "beds",
+   "cabs",
+   "tubs",
+   "fans",
+   "pigs"
+  ],
+  "heartWords": [
+   "his",
+   "has"
+  ],
+  "practiceSentence": "His dogs dig in the beds.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "21"
+  ],
+  "targetGraphemes": [
+   "-s"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-022",
+  "lessonNumber": 22,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "k",
+  "phoneme": "/k/",
+  "decodableWords": [
+   "kit",
+   "kid",
+   "kin",
+   "Ken",
+   "skip",
+   "skin",
+   "skid",
+   "kept"
+  ],
+  "heartWords": [
+   "your"
+  ],
+  "practiceSentence": "The kid kept his kit.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "22"
+  ],
+  "targetGraphemes": [
+   "k"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-023",
+  "lessonNumber": 23,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "h",
+  "phoneme": "/h/",
+  "decodableWords": [
+   "hat",
+   "hen",
+   "hid",
+   "hot",
+   "hug",
+   "hum",
+   "hip",
+   "hut"
+  ],
+  "heartWords": [
+   "want"
+  ],
+  "practiceSentence": "He hid his hat in a hut.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "23"
+  ],
+  "targetGraphemes": [
+   "h"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-024",
+  "lessonNumber": 24,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "r (Part 1)",
+  "phoneme": "/r/",
+  "decodableWords": [
+   "rat",
+   "red",
+   "rip",
+   "rod",
+   "rug",
+   "run",
+   "rest",
+   "rag"
+  ],
+  "heartWords": [
+   "go",
+   "no",
+   "so"
+  ],
+  "practiceSentence": "A red rat ran on the rug.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "24"
+  ],
+  "targetGraphemes": [
+   "r"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-025",
+  "lessonNumber": 25,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "r (Part 2: r-blends)",
+  "phoneme": "/r/ in blends",
+  "decodableWords": [
+   "crab",
+   "drip",
+   "frog",
+   "grin",
+   "trap",
+   "brim",
+   "prop",
+   "drum"
+  ],
+  "heartWords": [
+   "goes"
+  ],
+  "practiceSentence": "The frog and the crab grin.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "25"
+  ],
+  "targetGraphemes": [
+   "r"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-026",
+  "lessonNumber": 26,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "l (Part 1)",
+  "phoneme": "/l/",
+  "decodableWords": [
+   "lap",
+   "lid",
+   "log",
+   "lot",
+   "leg",
+   "let",
+   "lit",
+   "lump"
+  ],
+  "heartWords": [
+   "says"
+  ],
+  "practiceSentence": "Let the lid sit on the pot.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "26"
+  ],
+  "targetGraphemes": [
+   "l"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-027",
+  "lessonNumber": 27,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "l (Part 2: l-blends)",
+  "phoneme": "/l/ in blends",
+  "decodableWords": [
+   "clap",
+   "flag",
+   "glad",
+   "plum",
+   "slip",
+   "blot",
+   "clip",
+   "flop"
+  ],
+  "heartWords": [
+   "she",
+   "we"
+  ],
+  "practiceSentence": "Glen is glad to clap and flip.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "27"
+  ],
+  "targetGraphemes": [
+   "l"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-028",
+  "lessonNumber": 28,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "w",
+  "phoneme": "/w/",
+  "decodableWords": [
+   "wet",
+   "wig",
+   "win",
+   "web",
+   "wag",
+   "swim",
+   "twin",
+   "went"
+  ],
+  "heartWords": [
+   "they"
+  ],
+  "practiceSentence": "We went to swim in the pond.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "28"
+  ],
+  "targetGraphemes": [
+   "w"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-029",
+  "lessonNumber": 29,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "j",
+  "phoneme": "/j/",
+  "decodableWords": [
+   "jam",
+   "jet",
+   "jog",
+   "jug",
+   "job",
+   "jab",
+   "jump",
+   "just"
+  ],
+  "heartWords": [
+   "their"
+  ],
+  "practiceSentence": "Jen had jam in a jug.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "29"
+  ],
+  "targetGraphemes": [
+   "j"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-030",
+  "lessonNumber": 30,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "y",
+  "phoneme": "/y/",
+  "decodableWords": [
+   "yes",
+   "yet",
+   "yum",
+   "yak",
+   "yap",
+   "yelp",
+   "yip",
+   "yell"
+  ],
+  "heartWords": [
+   "were"
+  ],
+  "practiceSentence": "Yes, the yak can yelp!",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "30"
+  ],
+  "targetGraphemes": [
+   "y"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-031",
+  "lessonNumber": 31,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "x",
+  "phoneme": "/ks/",
+  "decodableWords": [
+   "box",
+   "fox",
+   "six",
+   "mix",
+   "wax",
+   "tax",
+   "fix",
+   "next"
+  ],
+  "heartWords": [
+   "talk",
+   "walk"
+  ],
+  "practiceSentence": "The fox sat in a box of wax.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "31"
+  ],
+  "targetGraphemes": [
+   "x"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-032",
+  "lessonNumber": 32,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "qu",
+  "phoneme": "/kw/",
+  "decodableWords": [
+   "quit",
+   "quest",
+   "quilt",
+   "quip",
+   "squid",
+   "squint"
+  ],
+  "heartWords": [
+   "could",
+   "would",
+   "should"
+  ],
+  "practiceSentence": "The squid quit the quest.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "32"
+  ],
+  "targetGraphemes": [
+   "qu"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-033",
+  "lessonNumber": 33,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "v",
+  "phoneme": "/v/",
+  "decodableWords": [
+   "van",
+   "vet",
+   "vat",
+   "vest",
+   "vim",
+   "velvet",
+   "Viv",
+   "Kev"
+  ],
+  "heartWords": [
+   "or",
+   "for"
+  ],
+  "practiceSentence": "The vet has a red van.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "33"
+  ],
+  "targetGraphemes": [
+   "v"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-034",
+  "lessonNumber": 34,
+  "gradeBand": "K",
+  "unitName": "Alphabet",
+  "avatarLevel": 3,
+  "avatarTitle": "The Phonics Puppy",
+  "concept": "z",
+  "phoneme": "/z/",
+  "decodableWords": [
+   "zip",
+   "zap",
+   "zig",
+   "zag",
+   "Zed",
+   "zest",
+   "quiz",
+   "zigzag"
+  ],
+  "heartWords": [
+   "there",
+   "where",
+   "here"
+  ],
+  "practiceSentence": "Zed can zig and zag in the quiz.",
+  "activityType": "Tap & Spell",
+  "subLessons": [
+   "34"
+  ],
+  "targetGraphemes": [
+   "z"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-035",
+  "lessonNumber": 35,
+  "gradeBand": "K–1",
+  "unitName": "Alphabet Review & Longer Words",
+  "avatarLevel": 4,
+  "avatarTitle": "The Word Caterpillar",
+  "concept": "Short A Review (incl. Nasalized A)",
+  "phoneme": "/ă/ /an/ /am/",
+  "decodableWords": [
+   "ham",
+   "sand",
+   "plan",
+   "scrap",
+   "camp",
+   "stamp",
+   "glad",
+   "raft"
+  ],
+  "heartWords": [
+   "who"
+  ],
+  "practiceSentence": "Stan sat in the sand at camp.",
+  "activityType": "Blend Builder",
+  "subLessons": [
+   "35a",
+   "35b",
+   "35c"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-036",
+  "lessonNumber": 36,
+  "gradeBand": "K–1",
+  "unitName": "Alphabet Review & Longer Words",
+  "avatarLevel": 4,
+  "avatarTitle": "The Word Caterpillar",
+  "concept": "Short I Review",
+  "phoneme": "/ĭ/",
+  "decodableWords": [
+   "sprint",
+   "twig",
+   "split",
+   "mist",
+   "lift",
+   "crib",
+   "grip",
+   "wind"
+  ],
+  "heartWords": [
+   "by",
+   "my"
+  ],
+  "practiceSentence": "Kim did a sprint to the twig.",
+  "activityType": "Blend Builder",
+  "subLessons": [
+   "36a",
+   "36b"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-037",
+  "lessonNumber": 37,
+  "gradeBand": "K–1",
+  "unitName": "Alphabet Review & Longer Words",
+  "avatarLevel": 4,
+  "avatarTitle": "The Word Caterpillar",
+  "concept": "Short O Review",
+  "phoneme": "/ŏ/",
+  "decodableWords": [
+   "frost",
+   "stomp",
+   "plot",
+   "blond",
+   "frog",
+   "crop",
+   "pond",
+   "trot"
+  ],
+  "heartWords": [
+   "one",
+   "once"
+  ],
+  "practiceSentence": "The frog sat in the pond and did not stomp.",
+  "activityType": "Word Chains",
+  "subLessons": [
+   "37a",
+   "37b"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-038",
+  "lessonNumber": 38,
+  "gradeBand": "K–1",
+  "unitName": "Alphabet Review & Longer Words",
+  "avatarLevel": 4,
+  "avatarTitle": "The Word Caterpillar",
+  "concept": "Short A, I, O Review",
+  "phoneme": "/ă/ /ĭ/ /ŏ/",
+  "decodableWords": [
+   "spat",
+   "spit",
+   "spot",
+   "slap",
+   "slip",
+   "slop",
+   "brag",
+   "brig"
+  ],
+  "heartWords": [
+   "two"
+  ],
+  "practiceSentence": "Did the frog slip on the spot?",
+  "activityType": "Word Chains",
+  "subLessons": [
+   "38a",
+   "38b"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-039",
+  "lessonNumber": 39,
+  "gradeBand": "K–1",
+  "unitName": "Alphabet Review & Longer Words",
+  "avatarLevel": 4,
+  "avatarTitle": "The Word Caterpillar",
+  "concept": "Short U Review",
+  "phoneme": "/ŭ/",
+  "decodableWords": [
+   "trust",
+   "crust",
+   "stump",
+   "plump",
+   "drum",
+   "strut",
+   "grunt",
+   "scrub"
+  ],
+  "heartWords": [
+   "does"
+  ],
+  "practiceSentence": "The plump pup dug in the mud by the stump.",
+  "activityType": "Blend Builder",
+  "subLessons": [
+   "39a",
+   "39b"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-040",
+  "lessonNumber": 40,
+  "gradeBand": "K–1",
+  "unitName": "Alphabet Review & Longer Words",
+  "avatarLevel": 4,
+  "avatarTitle": "The Word Caterpillar",
+  "concept": "Short E Review",
+  "phoneme": "/ĕ/",
+  "decodableWords": [
+   "slept",
+   "spend",
+   "crest",
+   "blend",
+   "nest",
+   "dent",
+   "held",
+   "step"
+  ],
+  "heartWords": [
+   "any",
+   "many"
+  ],
+  "practiceSentence": "Glen slept in his tent.",
+  "activityType": "Blend Builder",
+  "subLessons": [
+   "40a",
+   "40b"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-041",
+  "lessonNumber": 41,
+  "gradeBand": "K–1",
+  "unitName": "Alphabet Review & Longer Words",
+  "avatarLevel": 4,
+  "avatarTitle": "The Word Caterpillar",
+  "concept": "Short Vowel Review (all)",
+  "phoneme": "/ă/ /ĕ/ /ĭ/ /ŏ/ /ŭ/",
+  "decodableWords": [
+   "strap",
+   "strip",
+   "strum",
+   "blimp",
+   "stump",
+   "frisk",
+   "crept",
+   "plonk"
+  ],
+  "heartWords": [
+   "come",
+   "some"
+  ],
+  "practiceSentence": "Brad and Liz swim, jog, and jump at camp.",
+  "activityType": "Word Chains",
+  "subLessons": [
+   "41a",
+   "41b",
+   "41c"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-042",
+  "lessonNumber": 42,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "FLSZ Spelling Rule (ff, ll, ss, zz)",
+  "phoneme": "/f/ /l/ /s/ /z/",
+  "decodableWords": [
+   "cliff",
+   "stuff",
+   "bell",
+   "hill",
+   "miss",
+   "dress",
+   "buzz",
+   "fizz"
+  ],
+  "heartWords": [
+   "full",
+   "pull"
+  ],
+  "practiceSentence": "The bell fell off the hill.",
+  "activityType": "Digraph Detective",
+  "subLessons": [
+   "42"
+  ],
+  "targetGraphemes": [
+   "ff",
+   "ll",
+   "ss",
+   "zz"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-043",
+  "lessonNumber": 43,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "-all, -oll, -ull",
+  "phoneme": "/ôl/ /ōl/ /ŭl/",
+  "decodableWords": [
+   "ball",
+   "tall",
+   "wall",
+   "call",
+   "roll",
+   "troll",
+   "dull",
+   "gull"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The tall troll can roll the ball.",
+  "activityType": "Digraph Detective",
+  "subLessons": [
+   "43"
+  ],
+  "targetGraphemes": [
+   "-all",
+   "-oll",
+   "-ull"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-044",
+  "lessonNumber": 44,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "ck",
+  "phoneme": "/k/",
+  "decodableWords": [
+   "back",
+   "duck",
+   "kick",
+   "rock",
+   "neck",
+   "stuck",
+   "black",
+   "snack"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The black duck is stuck on a rock.",
+  "activityType": "Digraph Detective",
+  "subLessons": [
+   "44"
+  ],
+  "targetGraphemes": [
+   "ck"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-045",
+  "lessonNumber": 45,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "sh",
+  "phoneme": "/sh/",
+  "decodableWords": [
+   "ship",
+   "fish",
+   "shop",
+   "dish",
+   "shut",
+   "rush",
+   "shell",
+   "flash"
+  ],
+  "heartWords": [
+   "push"
+  ],
+  "practiceSentence": "The fish swim past the ship.",
+  "activityType": "Digraph Detective",
+  "subLessons": [
+   "45"
+  ],
+  "targetGraphemes": [
+   "sh"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-046",
+  "lessonNumber": 46,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "th (voiced)",
+  "phoneme": "/th/ (voiced)",
+  "decodableWords": [
+   "this",
+   "that",
+   "them",
+   "then",
+   "than",
+   "with"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Then that fish swam with them.",
+  "activityType": "Digraph Detective",
+  "subLessons": [
+   "46"
+  ],
+  "targetGraphemes": [
+   "th"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-047",
+  "lessonNumber": 47,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "th (unvoiced)",
+  "phoneme": "/th/ (unvoiced)",
+  "decodableWords": [
+   "thin",
+   "thick",
+   "path",
+   "bath",
+   "math",
+   "moth",
+   "cloth",
+   "thump"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The thin moth is on the cloth.",
+  "activityType": "Digraph Detective",
+  "subLessons": [
+   "47"
+  ],
+  "targetGraphemes": [
+   "th"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-048",
+  "lessonNumber": 48,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "ch",
+  "phoneme": "/ch/",
+  "decodableWords": [
+   "chip",
+   "chop",
+   "chin",
+   "much",
+   "rich",
+   "lunch",
+   "chest",
+   "bench"
+  ],
+  "heartWords": [
+   "why"
+  ],
+  "practiceSentence": "Chad had a chip at lunch on the bench.",
+  "activityType": "Digraph Detective",
+  "subLessons": [
+   "48"
+  ],
+  "targetGraphemes": [
+   "ch"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-049",
+  "lessonNumber": 49,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "Digraphs Review 1",
+  "phoneme": "/sh/ /th/ /ch/ /k/",
+  "decodableWords": [
+   "shed",
+   "check",
+   "thick",
+   "chess",
+   "shack",
+   "chill",
+   "moth",
+   "chunk"
+  ],
+  "heartWords": [
+   "put"
+  ],
+  "practiceSentence": "Chad and Seth check the shed.",
+  "activityType": "Digraph Detective",
+  "subLessons": [
+   "49"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-050",
+  "lessonNumber": 50,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "wh, ph",
+  "phoneme": "/w/ /f/",
+  "decodableWords": [
+   "when",
+   "which",
+   "whip",
+   "whisk",
+   "graph",
+   "Ralph",
+   "Phil"
+  ],
+  "heartWords": [],
+  "practiceSentence": "When did Ralph and Phil get the graph?",
+  "activityType": "Digraph Detective",
+  "subLessons": [
+   "50"
+  ],
+  "targetGraphemes": [
+   "wh",
+   "ph"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-051",
+  "lessonNumber": 51,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "ng",
+  "phoneme": "/ŋ/",
+  "decodableWords": [
+   "ring",
+   "sing",
+   "king",
+   "song",
+   "long",
+   "hung",
+   "bang",
+   "string"
+  ],
+  "heartWords": [
+   "give",
+   "live"
+  ],
+  "practiceSentence": "The king sang a long song.",
+  "activityType": "Digraph Detective",
+  "subLessons": [
+   "51"
+  ],
+  "targetGraphemes": [
+   "ng"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-052",
+  "lessonNumber": 52,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "nk",
+  "phoneme": "/ŋk/",
+  "decodableWords": [
+   "pink",
+   "sink",
+   "bank",
+   "honk",
+   "junk",
+   "trunk",
+   "think",
+   "drink"
+  ],
+  "heartWords": [],
+  "practiceSentence": "I think the junk is in the trunk.",
+  "activityType": "Digraph Detective",
+  "subLessons": [
+   "52"
+  ],
+  "targetGraphemes": [
+   "nk"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-053",
+  "lessonNumber": 53,
+  "gradeBand": "K–1",
+  "unitName": "Digraphs",
+  "avatarLevel": 5,
+  "avatarTitle": "The Reading Raccoon",
+  "concept": "Digraphs Review 2",
+  "phoneme": "mixed digraphs",
+  "decodableWords": [
+   "shrink",
+   "thank",
+   "which",
+   "check",
+   "splash",
+   "think",
+   "whack",
+   "graph"
+  ],
+  "heartWords": [
+   "again"
+  ],
+  "practiceSentence": "Thank Phil for the fresh fish.",
+  "activityType": "Heart Word Flash",
+  "subLessons": [
+   "53"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-054",
+  "lessonNumber": 54,
+  "gradeBand": "K–1",
+  "unitName": "VCe",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "a_e",
+  "phoneme": "/ā/",
+  "decodableWords": [
+   "cake",
+   "make",
+   "game",
+   "lake",
+   "name",
+   "plate",
+   "shake",
+   "grape"
+  ],
+  "heartWords": [
+   "been"
+  ],
+  "practiceSentence": "Jake ate cake at the lake.",
+  "activityType": "Magic E Wand",
+  "subLessons": [
+   "54"
+  ],
+  "targetGraphemes": [
+   "a_e"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-055",
+  "lessonNumber": 55,
+  "gradeBand": "K–1",
+  "unitName": "VCe",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "i_e",
+  "phoneme": "/ī/",
+  "decodableWords": [
+   "bike",
+   "kite",
+   "time",
+   "line",
+   "ride",
+   "smile",
+   "shine",
+   "white"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Mike can ride his bike at nine.",
+  "activityType": "Magic E Wand",
+  "subLessons": [
+   "55"
+  ],
+  "targetGraphemes": [
+   "i_e"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-056",
+  "lessonNumber": 56,
+  "gradeBand": "K–1",
+  "unitName": "VCe",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "o_e",
+  "phoneme": "/ō/",
+  "decodableWords": [
+   "home",
+   "rope",
+   "nose",
+   "bone",
+   "stone",
+   "joke",
+   "those",
+   "globe"
+  ],
+  "heartWords": [
+   "done",
+   "gone"
+  ],
+  "practiceSentence": "The dog hid a bone by the stone.",
+  "activityType": "Magic E Wand",
+  "subLessons": [
+   "56"
+  ],
+  "targetGraphemes": [
+   "o_e"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-057",
+  "lessonNumber": 57,
+  "gradeBand": "K–1",
+  "unitName": "VCe",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "VCe Review 1; e_e",
+  "phoneme": "/ē/",
+  "decodableWords": [
+   "these",
+   "Pete",
+   "Steve",
+   "theme",
+   "Eve",
+   "gene",
+   "Zeke",
+   "scene"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Pete and Steve made these at home.",
+  "activityType": "Magic E Wand",
+  "subLessons": [
+   "57"
+  ],
+  "targetGraphemes": [
+   "e_e"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-058",
+  "lessonNumber": 58,
+  "gradeBand": "K–1",
+  "unitName": "VCe",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "u_e",
+  "phoneme": "/yū/ /ū/",
+  "decodableWords": [
+   "cute",
+   "mule",
+   "cube",
+   "tune",
+   "flute",
+   "rule",
+   "June",
+   "use"
+  ],
+  "heartWords": [
+   "other",
+   "mother",
+   "brother"
+  ],
+  "practiceSentence": "The cute mule can hum a tune.",
+  "activityType": "Magic E Wand",
+  "subLessons": [
+   "58"
+  ],
+  "targetGraphemes": [
+   "u_e"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-059",
+  "lessonNumber": 59,
+  "gradeBand": "K–1",
+  "unitName": "VCe",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "VCe Review 2",
+  "phoneme": "/ā/ /ē/ /ī/ /ō/ /ū/",
+  "decodableWords": [
+   "cape",
+   "these",
+   "pine",
+   "hope",
+   "cube",
+   "tape",
+   "pipe",
+   "robe"
+  ],
+  "heartWords": [],
+  "practiceSentence": "I hope these kites can rise.",
+  "activityType": "Magic E Wand",
+  "subLessons": [
+   "59"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-060",
+  "lessonNumber": 60,
+  "gradeBand": "K–1",
+  "unitName": "VCe",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "_ce",
+  "phoneme": "/s/",
+  "decodableWords": [
+   "face",
+   "race",
+   "rice",
+   "nice",
+   "ice",
+   "space",
+   "place",
+   "slice"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Grace ate a nice slice of rice cake.",
+  "activityType": "Magic E Wand",
+  "subLessons": [
+   "60"
+  ],
+  "targetGraphemes": [
+   "_ce"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-061",
+  "lessonNumber": 61,
+  "gradeBand": "K–1",
+  "unitName": "VCe",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "_ge",
+  "phoneme": "/j/",
+  "decodableWords": [
+   "page",
+   "cage",
+   "age",
+   "huge",
+   "stage",
+   "wage",
+   "sage",
+   "Gage"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The huge cage is on the stage.",
+  "activityType": "Magic E Wand",
+  "subLessons": [
+   "61"
+  ],
+  "targetGraphemes": [
+   "_ge"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-062",
+  "lessonNumber": 62,
+  "gradeBand": "K–1",
+  "unitName": "VCe",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "VCe Review 3; Exceptions",
+  "phoneme": "/ā/ /ī/ /ō/ + VCe exceptions",
+  "decodableWords": [
+   "give",
+   "live",
+   "have",
+   "dove",
+   "glove",
+   "shove",
+   "gave",
+   "drive"
+  ],
+  "heartWords": [
+   "very"
+  ],
+  "practiceSentence": "Steve will give his glove to Dave.",
+  "activityType": "Magic E Wand",
+  "subLessons": [
+   "62"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-063",
+  "lessonNumber": 63,
+  "gradeBand": "K–1",
+  "unitName": "Reading Longer Words",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "-es",
+  "phoneme": "/ĭz/",
+  "decodableWords": [
+   "boxes",
+   "wishes",
+   "dishes",
+   "foxes",
+   "kisses",
+   "lunches",
+   "fixes",
+   "glasses"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The foxes hid in the boxes.",
+  "activityType": "Syllable Slicer",
+  "subLessons": [
+   "63"
+  ],
+  "targetGraphemes": [
+   "-es"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-064",
+  "lessonNumber": 64,
+  "gradeBand": "K–1",
+  "unitName": "Reading Longer Words",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "-ed",
+  "phoneme": "/ĕd/ /d/ /t/",
+  "decodableWords": [
+   "jumped",
+   "landed",
+   "filled",
+   "rested",
+   "smiled",
+   "helped",
+   "melted",
+   "hunted"
+  ],
+  "heartWords": [
+   "friend"
+  ],
+  "practiceSentence": "Kate jumped and landed on the mat.",
+  "activityType": "Syllable Slicer",
+  "subLessons": [
+   "64"
+  ],
+  "targetGraphemes": [
+   "-ed"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-065",
+  "lessonNumber": 65,
+  "gradeBand": "K–1",
+  "unitName": "Reading Longer Words",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "-ing",
+  "phoneme": "/ĭŋ/",
+  "decodableWords": [
+   "jumping",
+   "singing",
+   "resting",
+   "helping",
+   "fishing",
+   "kicking",
+   "standing",
+   "thinking"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The kids are singing and jumping.",
+  "activityType": "Syllable Slicer",
+  "subLessons": [
+   "65"
+  ],
+  "targetGraphemes": [
+   "-ing"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-066",
+  "lessonNumber": 66,
+  "gradeBand": "K–1",
+  "unitName": "Reading Longer Words",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "Syllables (closed two-syllable words)",
+  "phoneme": "syllable division",
+  "decodableWords": [
+   "napkin",
+   "basket",
+   "catnip",
+   "rabbit",
+   "insect",
+   "muffin",
+   "picnic",
+   "kidnap"
+  ],
+  "heartWords": [
+   "school"
+  ],
+  "practiceSentence": "We had a picnic with a basket and a napkin.",
+  "activityType": "Syllable Slicer",
+  "subLessons": [
+   "66"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "syllables",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-067",
+  "lessonNumber": 67,
+  "gradeBand": "K–1",
+  "unitName": "Reading Longer Words",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "Compound Words; Closed/Closed Syllables",
+  "phoneme": "compound & closed/closed",
+  "decodableWords": [
+   "sunset",
+   "catfish",
+   "backpack",
+   "bathtub",
+   "hotdog",
+   "sandbox",
+   "upset",
+   "problem"
+  ],
+  "heartWords": [],
+  "practiceSentence": "We sat in the sandbox at sunset.",
+  "activityType": "Syllable Slicer",
+  "subLessons": [
+   "67a",
+   "67b"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "syllables",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-068",
+  "lessonNumber": 68,
+  "gradeBand": "K–1",
+  "unitName": "Reading Longer Words",
+  "avatarLevel": 6,
+  "avatarTitle": "The Storybook Squirrel",
+  "concept": "Open and Closed Syllables",
+  "phoneme": "/ā/ /ē/ /ī/ /ō/ /ū/ (open)",
+  "decodableWords": [
+   "robot",
+   "music",
+   "silent",
+   "hotel",
+   "pilot",
+   "open",
+   "student",
+   "menu"
+  ],
+  "heartWords": [
+   "water"
+  ],
+  "practiceSentence": "The robot is silent at the hotel.",
+  "activityType": "Syllable Slicer",
+  "subLessons": [
+   "68"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "syllables",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-069",
+  "lessonNumber": 69,
+  "gradeBand": "1",
+  "unitName": "Ending Spelling Patterns",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "tch",
+  "phoneme": "/ch/",
+  "decodableWords": [
+   "catch",
+   "match",
+   "patch",
+   "pitch",
+   "fetch",
+   "witch",
+   "stitch",
+   "sketch"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Mitch can catch and fetch the pitch.",
+  "activityType": "Word Ladder",
+  "subLessons": [
+   "69"
+  ],
+  "targetGraphemes": [
+   "tch"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-070",
+  "lessonNumber": 70,
+  "gradeBand": "1",
+  "unitName": "Ending Spelling Patterns",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "dge",
+  "phoneme": "/j/",
+  "decodableWords": [
+   "edge",
+   "badge",
+   "bridge",
+   "fudge",
+   "judge",
+   "ledge",
+   "hedge",
+   "smudge"
+  ],
+  "heartWords": [
+   "people"
+  ],
+  "practiceSentence": "The judge had fudge on the bridge.",
+  "activityType": "Word Ladder",
+  "subLessons": [
+   "70"
+  ],
+  "targetGraphemes": [
+   "dge"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-071",
+  "lessonNumber": 71,
+  "gradeBand": "1",
+  "unitName": "Ending Spelling Patterns",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "tch, dge Review",
+  "phoneme": "/ch/ /j/",
+  "decodableWords": [
+   "ditch",
+   "ridge",
+   "clutch",
+   "dodge",
+   "notch",
+   "pledge",
+   "hutch",
+   "wedge"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Madge can sketch the bridge and the ditch.",
+  "activityType": "Word Ladder",
+  "subLessons": [
+   "71"
+  ],
+  "targetGraphemes": [
+   "tch",
+   "dge"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-072",
+  "lessonNumber": 72,
+  "gradeBand": "1",
+  "unitName": "Ending Spelling Patterns",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "Long VCC: -ild, -old, -ind, -olt, -ost",
+  "phoneme": "/īld/ /ōld/ /īnd/ /ōlt/ /ōst/",
+  "decodableWords": [
+   "child",
+   "wild",
+   "cold",
+   "gold",
+   "find",
+   "kind",
+   "bolt",
+   "most"
+  ],
+  "heartWords": [
+   "because"
+  ],
+  "practiceSentence": "The kind child can find the gold.",
+  "activityType": "Word Ladder",
+  "subLessons": [
+   "72"
+  ],
+  "targetGraphemes": [
+   "-ild",
+   "-old",
+   "-ind",
+   "-olt",
+   "-ost"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-073",
+  "lessonNumber": 73,
+  "gradeBand": "1",
+  "unitName": "Ending Spelling Patterns",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "y",
+  "phoneme": "/ī/",
+  "decodableWords": [
+   "cry",
+   "fly",
+   "sky",
+   "try",
+   "dry",
+   "shy",
+   "spy",
+   "fry"
+  ],
+  "heartWords": [],
+  "practiceSentence": "I try to fly in the sky.",
+  "activityType": "Word Ladder",
+  "subLessons": [
+   "73"
+  ],
+  "targetGraphemes": [
+   "y"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-074",
+  "lessonNumber": 74,
+  "gradeBand": "1",
+  "unitName": "Ending Spelling Patterns",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "y",
+  "phoneme": "/ē/",
+  "decodableWords": [
+   "happy",
+   "puppy",
+   "funny",
+   "candy",
+   "sunny",
+   "silly",
+   "windy",
+   "penny"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The funny puppy is happy on the windy hill.",
+  "activityType": "Word Ladder",
+  "subLessons": [
+   "74"
+  ],
+  "targetGraphemes": [
+   "y"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-075",
+  "lessonNumber": 75,
+  "gradeBand": "1",
+  "unitName": "Ending Spelling Patterns",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "-le",
+  "phoneme": "/əl/",
+  "decodableWords": [
+   "apple",
+   "candle",
+   "little",
+   "puzzle",
+   "table",
+   "bubble",
+   "simple",
+   "jungle"
+  ],
+  "heartWords": [
+   "only"
+  ],
+  "practiceSentence": "A little puzzle is on the table.",
+  "activityType": "Syllable Slicer",
+  "subLessons": [
+   "75"
+  ],
+  "targetGraphemes": [
+   "-le"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-076",
+  "lessonNumber": 76,
+  "gradeBand": "1",
+  "unitName": "Ending Spelling Patterns",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "Ending Patterns Review",
+  "phoneme": "tch, dge, VCC, y, -le",
+  "decodableWords": [
+   "hedge",
+   "crutch",
+   "mild",
+   "fly",
+   "jelly",
+   "giggle",
+   "pickle",
+   "scold"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The child had a pickle and jelly by the hedge.",
+  "activityType": "Review Boss Battle",
+  "subLessons": [
+   "76"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-077",
+  "lessonNumber": 77,
+  "gradeBand": "1",
+  "unitName": "R-Controlled Vowels",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "ar",
+  "phoneme": "/ar/",
+  "decodableWords": [
+   "car",
+   "star",
+   "farm",
+   "park",
+   "shark",
+   "smart",
+   "yard",
+   "garden"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The shark is smart in the dark.",
+  "activityType": "Bossy R Barnyard",
+  "subLessons": [
+   "77"
+  ],
+  "targetGraphemes": [
+   "ar"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-078",
+  "lessonNumber": 78,
+  "gradeBand": "1",
+  "unitName": "R-Controlled Vowels",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "or, ore",
+  "phoneme": "/or/",
+  "decodableWords": [
+   "corn",
+   "fork",
+   "horse",
+   "storm",
+   "more",
+   "store",
+   "shore",
+   "score"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The horse ate more corn at the store.",
+  "activityType": "Bossy R Barnyard",
+  "subLessons": [
+   "78"
+  ],
+  "targetGraphemes": [
+   "or",
+   "ore"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-079",
+  "lessonNumber": 79,
+  "gradeBand": "1",
+  "unitName": "R-Controlled Vowels",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "ar, or, ore Review",
+  "phoneme": "/ar/ /or/",
+  "decodableWords": [
+   "barn",
+   "porch",
+   "chore",
+   "sharp",
+   "short",
+   "snore",
+   "March",
+   "sport"
+  ],
+  "heartWords": [
+   "four"
+  ],
+  "practiceSentence": "The farm dog naps on the porch in March.",
+  "activityType": "Bossy R Barnyard",
+  "subLessons": [
+   "79"
+  ],
+  "targetGraphemes": [
+   "ar",
+   "or",
+   "ore"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-080",
+  "lessonNumber": 80,
+  "gradeBand": "1",
+  "unitName": "R-Controlled Vowels",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "er",
+  "phoneme": "/er/",
+  "decodableWords": [
+   "her",
+   "fern",
+   "herd",
+   "term",
+   "perch",
+   "sister",
+   "better",
+   "under"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Her sister hid under the fern.",
+  "activityType": "Bossy R Barnyard",
+  "subLessons": [
+   "80"
+  ],
+  "targetGraphemes": [
+   "er"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-081",
+  "lessonNumber": 81,
+  "gradeBand": "1",
+  "unitName": "R-Controlled Vowels",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "ir, ur",
+  "phoneme": "/er/",
+  "decodableWords": [
+   "bird",
+   "girl",
+   "shirt",
+   "first",
+   "burn",
+   "turn",
+   "nurse",
+   "church"
+  ],
+  "heartWords": [
+   "move"
+  ],
+  "practiceSentence": "The first bird can turn and chirp.",
+  "activityType": "Bossy R Barnyard",
+  "subLessons": [
+   "81"
+  ],
+  "targetGraphemes": [
+   "ir",
+   "ur"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-082",
+  "lessonNumber": 82,
+  "gradeBand": "1",
+  "unitName": "R-Controlled Vowels",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "Spelling /er/: er, ir, ur, w + or",
+  "phoneme": "/er/",
+  "decodableWords": [
+   "word",
+   "work",
+   "world",
+   "worm",
+   "worth",
+   "worst",
+   "swirl",
+   "spur"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The worm did its work in the dirt.",
+  "activityType": "Bossy R Barnyard",
+  "subLessons": [
+   "82"
+  ],
+  "targetGraphemes": [
+   "er",
+   "ir",
+   "ur",
+   "or"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-083",
+  "lessonNumber": 83,
+  "gradeBand": "1",
+  "unitName": "R-Controlled Vowels",
+  "avatarLevel": 7,
+  "avatarTitle": "The Wise Owl",
+  "concept": "R-Controlled Vowels Review",
+  "phoneme": "/ar/ /or/ /er/",
+  "decodableWords": [
+   "artist",
+   "forget",
+   "thirsty",
+   "garden",
+   "perfect",
+   "morning",
+   "hurting",
+   "sturdy"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The artist went to the garden in the morning.",
+  "activityType": "Review Boss Battle",
+  "subLessons": [
+   "83"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-084",
+  "lessonNumber": 84,
+  "gradeBand": "1",
+  "unitName": "Long Vowel Teams",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "ai, ay",
+  "phoneme": "/ā/",
+  "decodableWords": [
+   "rain",
+   "train",
+   "paint",
+   "snail",
+   "play",
+   "day",
+   "stay",
+   "gray"
+  ],
+  "heartWords": [
+   "great"
+  ],
+  "practiceSentence": "The snail can stay in the rain all day.",
+  "activityType": "Team Vowel Glider",
+  "subLessons": [
+   "84"
+  ],
+  "targetGraphemes": [
+   "ai",
+   "ay"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-085",
+  "lessonNumber": 85,
+  "gradeBand": "1",
+  "unitName": "Long Vowel Teams",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "ee, ea, ey",
+  "phoneme": "/ē/",
+  "decodableWords": [
+   "tree",
+   "sheep",
+   "feet",
+   "seat",
+   "beach",
+   "dream",
+   "key",
+   "monkey"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The monkey had a dream by the tree at the beach.",
+  "activityType": "Team Vowel Glider",
+  "subLessons": [
+   "85"
+  ],
+  "targetGraphemes": [
+   "ee",
+   "ea",
+   "ey"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-086",
+  "lessonNumber": 86,
+  "gradeBand": "1",
+  "unitName": "Long Vowel Teams",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "oa, ow, oe",
+  "phoneme": "/ō/",
+  "decodableWords": [
+   "boat",
+   "coat",
+   "road",
+   "snow",
+   "grow",
+   "show",
+   "toe",
+   "hoe"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The goat in a coat sat in the snow.",
+  "activityType": "Team Vowel Glider",
+  "subLessons": [
+   "86"
+  ],
+  "targetGraphemes": [
+   "oa",
+   "ow",
+   "oe"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-087",
+  "lessonNumber": 87,
+  "gradeBand": "1",
+  "unitName": "Long Vowel Teams",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "ie, igh",
+  "phoneme": "/ī/",
+  "decodableWords": [
+   "pie",
+   "tie",
+   "lie",
+   "cried",
+   "night",
+   "light",
+   "high",
+   "bright"
+  ],
+  "heartWords": [
+   "busy"
+  ],
+  "practiceSentence": "The light was bright that night.",
+  "activityType": "Team Vowel Glider",
+  "subLessons": [
+   "87"
+  ],
+  "targetGraphemes": [
+   "ie",
+   "igh"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-088",
+  "lessonNumber": 88,
+  "gradeBand": "1",
+  "unitName": "Long Vowel Teams",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "Vowel Teams Review 1",
+  "phoneme": "/ā/ /ē/ /ō/ /ī/",
+  "decodableWords": [
+   "sail",
+   "sweet",
+   "float",
+   "fright",
+   "tray",
+   "peach",
+   "throw",
+   "tried"
+  ],
+  "heartWords": [],
+  "practiceSentence": "We tried to sail the boat at night.",
+  "activityType": "Decodable Reader",
+  "subLessons": [
+   "88"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-089",
+  "lessonNumber": 89,
+  "gradeBand": "1",
+  "unitName": "Other Vowel Teams",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "u, oo",
+  "phoneme": "/oo/ (as in book)",
+  "decodableWords": [
+   "book",
+   "good",
+   "foot",
+   "wood",
+   "hook",
+   "stood",
+   "bull",
+   "cook"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Look at the good book by the wood.",
+  "activityType": "Team Vowel Glider",
+  "subLessons": [
+   "89"
+  ],
+  "targetGraphemes": [
+   "u",
+   "oo"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-090",
+  "lessonNumber": 90,
+  "gradeBand": "1",
+  "unitName": "Other Vowel Teams",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "oo",
+  "phoneme": "/ū/ (as in moon)",
+  "decodableWords": [
+   "moon",
+   "food",
+   "zoo",
+   "spoon",
+   "cool",
+   "pool",
+   "room",
+   "broom"
+  ],
+  "heartWords": [
+   "sure"
+  ],
+  "practiceSentence": "We ate cool food at the zoo.",
+  "activityType": "Team Vowel Glider",
+  "subLessons": [
+   "90"
+  ],
+  "targetGraphemes": [
+   "oo"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-091",
+  "lessonNumber": 91,
+  "gradeBand": "1",
+  "unitName": "Other Vowel Teams",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "ew, ui, ue",
+  "phoneme": "/ū/",
+  "decodableWords": [
+   "new",
+   "grew",
+   "chew",
+   "fruit",
+   "suit",
+   "juice",
+   "blue",
+   "glue"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The new blue suit had fruit juice on it.",
+  "activityType": "Team Vowel Glider",
+  "subLessons": [
+   "91"
+  ],
+  "targetGraphemes": [
+   "ew",
+   "ui",
+   "ue"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-092",
+  "lessonNumber": 92,
+  "gradeBand": "1",
+  "unitName": "Other Vowel Teams",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "Vowel Teams Review 2",
+  "phoneme": "/oo/ /ū/",
+  "decodableWords": [
+   "stew",
+   "crook",
+   "true",
+   "bruise",
+   "shook",
+   "scoop",
+   "drew",
+   "clue"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Drew shook the stew with a scoop.",
+  "activityType": "Decodable Reader",
+  "subLessons": [
+   "92"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-093",
+  "lessonNumber": 93,
+  "gradeBand": "1",
+  "unitName": "Other Vowel Teams",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "au, aw, augh",
+  "phoneme": "/aw/",
+  "decodableWords": [
+   "haul",
+   "cause",
+   "sauce",
+   "saw",
+   "draw",
+   "claw",
+   "caught",
+   "taught"
+  ],
+  "heartWords": [
+   "laugh"
+  ],
+  "practiceSentence": "Paul saw the cat draw with a claw.",
+  "activityType": "Team Vowel Glider",
+  "subLessons": [
+   "93"
+  ],
+  "targetGraphemes": [
+   "au",
+   "aw",
+   "augh"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-094",
+  "lessonNumber": 94,
+  "gradeBand": "1",
+  "unitName": "Other Vowel Teams",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "ea, a",
+  "phoneme": "/ĕ/ (ea), /ŏ/ (a)",
+  "decodableWords": [
+   "head",
+   "bread",
+   "heavy",
+   "sweat",
+   "ready",
+   "wash",
+   "swap",
+   "watch"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Get ready: wash your hands, then spread jam on the bread.",
+  "activityType": "Team Vowel Glider",
+  "subLessons": [
+   "94"
+  ],
+  "targetGraphemes": [
+   "ea",
+   "a"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-095",
+  "lessonNumber": 95,
+  "gradeBand": "1",
+  "unitName": "Diphthongs",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "oi, oy",
+  "phoneme": "/oi/",
+  "decodableWords": [
+   "coin",
+   "oil",
+   "join",
+   "point",
+   "boy",
+   "toy",
+   "joy",
+   "enjoy"
+  ],
+  "heartWords": [
+   "eye",
+   "buy"
+  ],
+  "practiceSentence": "The boy will enjoy the toy coin.",
+  "activityType": "Team Vowel Glider",
+  "subLessons": [
+   "95"
+  ],
+  "targetGraphemes": [
+   "oi",
+   "oy"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-096",
+  "lessonNumber": 96,
+  "gradeBand": "1",
+  "unitName": "Diphthongs",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "ou, ow",
+  "phoneme": "/ow/",
+  "decodableWords": [
+   "out",
+   "house",
+   "cloud",
+   "mouth",
+   "cow",
+   "town",
+   "brown",
+   "crown"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The brown cow is out by the house.",
+  "activityType": "Team Vowel Glider",
+  "subLessons": [
+   "96"
+  ],
+  "targetGraphemes": [
+   "ou",
+   "ow"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-097",
+  "lessonNumber": 97,
+  "gradeBand": "1",
+  "unitName": "Diphthongs",
+  "avatarLevel": 8,
+  "avatarTitle": "The Dragon Reader",
+  "concept": "Vowel Teams and Diphthongs Review",
+  "phoneme": "mixed vowel teams & diphthongs",
+  "decodableWords": [
+   "ground",
+   "crowd",
+   "noise",
+   "royal",
+   "sprout",
+   "frown",
+   "voice",
+   "oyster"
+  ],
+  "heartWords": [],
+  "practiceSentence": "A loud crowd made noise in the town.",
+  "activityType": "Decodable Reader",
+  "subLessons": [
+   "97"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "review",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-098",
+  "lessonNumber": 98,
+  "gradeBand": "1–2",
+  "unitName": "Silent Letters",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "kn, wr, mb (silent letters)",
+  "phoneme": "/n/ /r/ /m/",
+  "decodableWords": [
+   "knee",
+   "knot",
+   "knock",
+   "write",
+   "wrap",
+   "wrist",
+   "lamb",
+   "thumb"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The lamb hurt its knee and thumb.",
+  "activityType": "Fluency Trial",
+  "subLessons": [
+   "98"
+  ],
+  "targetGraphemes": [
+   "kn",
+   "wr",
+   "mb"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-099",
+  "lessonNumber": 99,
+  "gradeBand": "1–2",
+  "unitName": "Suffixes & Prefixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "Suffixes: -s, -es",
+  "phoneme": "/s/ /z/ /ĭz/",
+  "decodableWords": [
+   "lamps",
+   "dogs",
+   "benches",
+   "wishes",
+   "foxes",
+   "boats",
+   "glasses",
+   "peaches"
+  ],
+  "heartWords": [
+   "women"
+  ],
+  "practiceSentence": "The foxes ate peaches on the benches.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "99"
+  ],
+  "targetGraphemes": [
+   "-s",
+   "-es"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-100",
+  "lessonNumber": 100,
+  "gradeBand": "1–2",
+  "unitName": "Suffixes & Prefixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "-er, -est",
+  "phoneme": "/er/ /ĕst/",
+  "decodableWords": [
+   "faster",
+   "fastest",
+   "taller",
+   "tallest",
+   "smaller",
+   "smallest",
+   "longer",
+   "longest"
+  ],
+  "heartWords": [],
+  "practiceSentence": "My dog is faster, but your cat is the fastest.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "100"
+  ],
+  "targetGraphemes": [
+   "-er",
+   "-est"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-101",
+  "lessonNumber": 101,
+  "gradeBand": "1–2",
+  "unitName": "Suffixes & Prefixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "-ly",
+  "phoneme": "/lē/",
+  "decodableWords": [
+   "quickly",
+   "softly",
+   "sadly",
+   "kindly",
+   "slowly",
+   "loudly",
+   "neatly",
+   "brightly"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The owl flew softly and quickly.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "101"
+  ],
+  "targetGraphemes": [
+   "-ly"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-102",
+  "lessonNumber": 102,
+  "gradeBand": "1–2",
+  "unitName": "Suffixes & Prefixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "-less, -ful",
+  "phoneme": "/lĕs/ /fəl/",
+  "decodableWords": [
+   "helpless",
+   "endless",
+   "thankful",
+   "painful",
+   "hopeful",
+   "restless",
+   "joyful",
+   "useful"
+  ],
+  "heartWords": [
+   "though",
+   "through"
+  ],
+  "practiceSentence": "The joyful kid was thankful and hopeful.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "102"
+  ],
+  "targetGraphemes": [
+   "-less",
+   "-ful"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-103",
+  "lessonNumber": 103,
+  "gradeBand": "1–2",
+  "unitName": "Suffixes & Prefixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "Prefixes: un-",
+  "phoneme": "/ŭn/",
+  "decodableWords": [
+   "unlock",
+   "unpack",
+   "unkind",
+   "unwrap",
+   "unsafe",
+   "unplug",
+   "untie",
+   "unzip"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Unpack the bag and unzip the tent.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "103"
+  ],
+  "targetGraphemes": [
+   "un-"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-104",
+  "lessonNumber": 104,
+  "gradeBand": "1–2",
+  "unitName": "Suffixes & Prefixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "pre-, re-",
+  "phoneme": "/prē/ /rē/",
+  "decodableWords": [
+   "preheat",
+   "preschool",
+   "preview",
+   "pretest",
+   "redo",
+   "replay",
+   "refill",
+   "rewind"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Preheat the oven, then refill the cup.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "104"
+  ],
+  "targetGraphemes": [
+   "pre-",
+   "re-"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-105",
+  "lessonNumber": 105,
+  "gradeBand": "1–2",
+  "unitName": "Suffixes & Prefixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "dis-",
+  "phoneme": "/dĭs/",
+  "decodableWords": [
+   "dislike",
+   "dishonest",
+   "disagree",
+   "discount",
+   "distrust",
+   "disown",
+   "display",
+   "dismiss"
+  ],
+  "heartWords": [
+   "learn",
+   "heart"
+  ],
+  "practiceSentence": "I dislike it when we disagree.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "105"
+  ],
+  "targetGraphemes": [
+   "dis-"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-106",
+  "lessonNumber": 106,
+  "gradeBand": "1–2",
+  "unitName": "Suffixes & Prefixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "Affixes Review 1",
+  "phoneme": "mixed prefixes & suffixes",
+  "decodableWords": [
+   "unhelpful",
+   "replaying",
+   "retelling",
+   "unkindly",
+   "distrustful",
+   "refilling",
+   "untruthful",
+   "discounted"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The unhelpful troll kept retelling the tale.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "106"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-107",
+  "lessonNumber": 107,
+  "gradeBand": "1–2",
+  "unitName": "Suffix Spelling Changes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "Doubling Rule: -ed, -ing",
+  "phoneme": "1-1-1 doubling",
+  "decodableWords": [
+   "hopped",
+   "running",
+   "swimming",
+   "clapped",
+   "stopped",
+   "sitting",
+   "planned",
+   "shopping"
+  ],
+  "heartWords": [],
+  "practiceSentence": "We stopped running and started swimming.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "107"
+  ],
+  "targetGraphemes": [
+   "-ed",
+   "-ing"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-108",
+  "lessonNumber": 108,
+  "gradeBand": "1–2",
+  "unitName": "Suffix Spelling Changes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "Doubling Rule: -er, -est",
+  "phoneme": "1-1-1 doubling",
+  "decodableWords": [
+   "bigger",
+   "biggest",
+   "hotter",
+   "hottest",
+   "thinner",
+   "sadder",
+   "flatter",
+   "wettest"
+  ],
+  "heartWords": [
+   "whole"
+  ],
+  "practiceSentence": "Today is hotter, but July is the hottest.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "108"
+  ],
+  "targetGraphemes": [
+   "-er",
+   "-est"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-109",
+  "lessonNumber": 109,
+  "gradeBand": "1–2",
+  "unitName": "Suffix Spelling Changes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "Drop E Rule",
+  "phoneme": "drop final e before vowel suffix",
+  "decodableWords": [
+   "making",
+   "baking",
+   "hoping",
+   "smiled",
+   "rider",
+   "bravest",
+   "shiny",
+   "riding"
+  ],
+  "heartWords": [],
+  "practiceSentence": "She was hoping to go riding with the bravest rider.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "109"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "rule",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-110",
+  "lessonNumber": 110,
+  "gradeBand": "1–2",
+  "unitName": "Suffix Spelling Changes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "Y to I Rule",
+  "phoneme": "change y to i before suffix",
+  "decodableWords": [
+   "cried",
+   "tried",
+   "happier",
+   "happiest",
+   "babies",
+   "puppies",
+   "ponies",
+   "flies"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The puppies cried and the babies tried to nap.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "110"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "rule",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-111",
+  "lessonNumber": 111,
+  "gradeBand": "2",
+  "unitName": "Low Frequency Spellings",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "ar, or (unstressed)",
+  "phoneme": "/er/",
+  "decodableWords": [
+   "collar",
+   "dollar",
+   "cellar",
+   "sugar",
+   "doctor",
+   "actor",
+   "color",
+   "motor"
+  ],
+  "heartWords": [
+   "answer"
+  ],
+  "practiceSentence": "The doctor had a dollar in his collar.",
+  "activityType": "Fluency Trial",
+  "subLessons": [
+   "111"
+  ],
+  "targetGraphemes": [
+   "ar",
+   "or"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-112",
+  "lessonNumber": 112,
+  "gradeBand": "2",
+  "unitName": "Low Frequency Spellings",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "air, are, ear",
+  "phoneme": "/air/",
+  "decodableWords": [
+   "hair",
+   "chair",
+   "stairs",
+   "care",
+   "share",
+   "square",
+   "bear",
+   "wear"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The bear will share the chair.",
+  "activityType": "Fluency Trial",
+  "subLessons": [
+   "112"
+  ],
+  "targetGraphemes": [
+   "air",
+   "are",
+   "ear"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-113",
+  "lessonNumber": 113,
+  "gradeBand": "2",
+  "unitName": "Low Frequency Spellings",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "ear",
+  "phoneme": "/ear/",
+  "decodableWords": [
+   "ear",
+   "hear",
+   "near",
+   "clear",
+   "fear",
+   "beard",
+   "year",
+   "spear"
+  ],
+  "heartWords": [],
+  "practiceSentence": "I can hear the deer near the clear lake.",
+  "activityType": "Fluency Trial",
+  "subLessons": [
+   "113"
+  ],
+  "targetGraphemes": [
+   "ear"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-114",
+  "lessonNumber": 114,
+  "gradeBand": "2",
+  "unitName": "Low Frequency Spellings",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "ei, eigh, ey, ea, aigh",
+  "phoneme": "/ā/",
+  "decodableWords": [
+   "vein",
+   "eight",
+   "weigh",
+   "sleigh",
+   "obey",
+   "prey",
+   "steak",
+   "straight"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Eight reindeer pull the sleigh straight up.",
+  "activityType": "Fluency Trial",
+  "subLessons": [
+   "114"
+  ],
+  "targetGraphemes": [
+   "ei",
+   "eigh",
+   "ey",
+   "ea",
+   "aigh"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-115",
+  "lessonNumber": 115,
+  "gradeBand": "2",
+  "unitName": "Low Frequency Spellings",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "ew, eu, ue; ou",
+  "phoneme": "/yū/ (ew, eu, ue), /ū/ (ou)",
+  "decodableWords": [
+   "few",
+   "nephew",
+   "feud",
+   "cue",
+   "rescue",
+   "argue",
+   "soup",
+   "group"
+  ],
+  "heartWords": [],
+  "practiceSentence": "A few kids in the group had soup.",
+  "activityType": "Fluency Trial",
+  "subLessons": [
+   "115"
+  ],
+  "targetGraphemes": [
+   "ew",
+   "eu",
+   "ue",
+   "ou"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-116",
+  "lessonNumber": 116,
+  "gradeBand": "2",
+  "unitName": "Low Frequency Spellings",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "ough",
+  "phoneme": "/aw/ /ō/",
+  "decodableWords": [
+   "bought",
+   "thought",
+   "fought",
+   "brought",
+   "ought",
+   "though",
+   "dough",
+   "although"
+  ],
+  "heartWords": [],
+  "practiceSentence": "I thought we bought the dough.",
+  "activityType": "Fluency Trial",
+  "subLessons": [
+   "116"
+  ],
+  "targetGraphemes": [
+   "ough"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-117",
+  "lessonNumber": 117,
+  "gradeBand": "2",
+  "unitName": "Low Frequency Spellings",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "Signal Vowels: c, g",
+  "phoneme": "/s/ (c), /j/ (g)",
+  "decodableWords": [
+   "city",
+   "cent",
+   "cycle",
+   "fancy",
+   "gem",
+   "giant",
+   "gym",
+   "magic"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The giant did magic in the city gym.",
+  "activityType": "Fluency Trial",
+  "subLessons": [
+   "117"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "rule",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-118",
+  "lessonNumber": 118,
+  "gradeBand": "2",
+  "unitName": "Low Frequency Spellings",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "ch, ch, gn, gh, silent t",
+  "phoneme": "/sh/ /k/ /n/ /g/ + silent t",
+  "decodableWords": [
+   "chef",
+   "machine",
+   "chorus",
+   "echo",
+   "sign",
+   "gnat",
+   "ghost",
+   "listen",
+   "castle"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The chef will listen for the ghost in the castle.",
+  "activityType": "Fluency Trial",
+  "subLessons": [
+   "118"
+  ],
+  "targetGraphemes": [
+   "ch",
+   "gn"
+  ],
+  "conceptKind": "grapheme",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-119",
+  "lessonNumber": 119,
+  "gradeBand": "2",
+  "unitName": "Additional Affixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "-sion, -tion",
+  "phoneme": "/shən/ /zhən/",
+  "decodableWords": [
+   "action",
+   "motion",
+   "station",
+   "nation",
+   "mansion",
+   "tension",
+   "vision",
+   "explosion"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The station was full of action and motion.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "119"
+  ],
+  "targetGraphemes": [
+   "-sion",
+   "-tion"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-120",
+  "lessonNumber": 120,
+  "gradeBand": "2",
+  "unitName": "Additional Affixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "-ture",
+  "phoneme": "/chər/",
+  "decodableWords": [
+   "picture",
+   "nature",
+   "future",
+   "capture",
+   "mixture",
+   "creature",
+   "adventure",
+   "furniture"
+  ],
+  "heartWords": [],
+  "practiceSentence": "We took a picture of a creature in nature.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "120"
+  ],
+  "targetGraphemes": [
+   "-ture"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-121",
+  "lessonNumber": 121,
+  "gradeBand": "2",
+  "unitName": "Additional Affixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "-er, -or, -ist",
+  "phoneme": "/er/ /er/ /ĭst/ (agent)",
+  "decodableWords": [
+   "teacher",
+   "painter",
+   "singer",
+   "actor",
+   "visitor",
+   "sailor",
+   "artist",
+   "dentist"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The artist, the sailor, and the dentist met.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "121"
+  ],
+  "targetGraphemes": [
+   "-er",
+   "-or",
+   "-ist"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-122",
+  "lessonNumber": 122,
+  "gradeBand": "2",
+  "unitName": "Additional Affixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "-ish",
+  "phoneme": "/ĭsh/",
+  "decodableWords": [
+   "childish",
+   "foolish",
+   "selfish",
+   "greenish",
+   "reddish",
+   "sheepish",
+   "bookish",
+   "longish"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The selfish elf had a reddish cap.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "122"
+  ],
+  "targetGraphemes": [
+   "-ish"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-123",
+  "lessonNumber": 123,
+  "gradeBand": "2",
+  "unitName": "Additional Affixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "-y (suffix)",
+  "phoneme": "/ē/",
+  "decodableWords": [
+   "rainy",
+   "sandy",
+   "windy",
+   "cloudy",
+   "rocky",
+   "dusty",
+   "frosty",
+   "stormy"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The rainy, cloudy day turned stormy.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "123"
+  ],
+  "targetGraphemes": [
+   "-y"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-124",
+  "lessonNumber": 124,
+  "gradeBand": "2",
+  "unitName": "Additional Affixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "-ness",
+  "phoneme": "/nĕs/",
+  "decodableWords": [
+   "kindness",
+   "sadness",
+   "darkness",
+   "softness",
+   "illness",
+   "goodness",
+   "fairness",
+   "brightness"
+  ],
+  "heartWords": [],
+  "practiceSentence": "Her kindness lit up the darkness.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "124"
+  ],
+  "targetGraphemes": [
+   "-ness"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-125",
+  "lessonNumber": 125,
+  "gradeBand": "2",
+  "unitName": "Additional Affixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "-ment",
+  "phoneme": "/mənt/",
+  "decodableWords": [
+   "payment",
+   "movement",
+   "treatment",
+   "shipment",
+   "enjoyment",
+   "statement",
+   "agreement",
+   "basement"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The shipment is in the basement.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "125"
+  ],
+  "targetGraphemes": [
+   "-ment"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-126",
+  "lessonNumber": 126,
+  "gradeBand": "2",
+  "unitName": "Additional Affixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "-able, -ible",
+  "phoneme": "/əbəl/",
+  "decodableWords": [
+   "readable",
+   "washable",
+   "likable",
+   "fixable",
+   "flexible",
+   "visible",
+   "possible",
+   "terrible"
+  ],
+  "heartWords": [],
+  "practiceSentence": "It is possible the ink is washable.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "126"
+  ],
+  "targetGraphemes": [
+   "-able",
+   "-ible"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-127",
+  "lessonNumber": 127,
+  "gradeBand": "2",
+  "unitName": "Additional Affixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "bi-, tri-, uni-",
+  "phoneme": "/bī/ /trī/ /yūnĭ/",
+  "decodableWords": [
+   "bicycle",
+   "biweekly",
+   "triangle",
+   "tricycle",
+   "trio",
+   "unicorn",
+   "uniform",
+   "unicycle"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The unicorn rode a tricycle past a triangle.",
+  "activityType": "Prefix/Suffix Forge",
+  "subLessons": [
+   "127"
+  ],
+  "targetGraphemes": [
+   "bi-",
+   "tri-",
+   "uni-"
+  ],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ },
+ {
+  "id": "UFLI-128",
+  "lessonNumber": 128,
+  "gradeBand": "2",
+  "unitName": "Additional Affixes",
+  "avatarLevel": 9,
+  "avatarTitle": "The Champion Cheetah",
+  "concept": "Affixes Review 2",
+  "phoneme": "mixed affixes (master review)",
+  "decodableWords": [
+   "unbreakable",
+   "rethinking",
+   "teachers",
+   "kindness",
+   "dishonestly",
+   "reusable",
+   "preteens",
+   "uncomfortable"
+  ],
+  "heartWords": [],
+  "practiceSentence": "The unbreakable toy was a reusable invention.",
+  "activityType": "Fluency Trial",
+  "subLessons": [
+   "128"
+  ],
+  "targetGraphemes": [],
+  "conceptKind": "morphology",
+  "soundOnly": false,
+  "exampleWords": []
+ }
+]

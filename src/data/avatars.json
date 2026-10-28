@@ -1,0 +1,162 @@
+[
+ {
+  "level": 1,
+  "name": "The Scribbler",
+  "character": "Fluffy Blue Monster",
+  "startingLesson": 1,
+  "endingLesson": 4,
+  "lessonCount": 4,
+  "requiredXP": 0,
+  "badgeName": "Sound Spark",
+  "themeColorOriginal": "#4A90E2",
+  "themeColor": "#2F80FF",
+  "habitat": "Crayon Meadow",
+  "literacyStage": "Pre-Reader / Initial Sounds",
+  "unlockedMechanics": [
+   "Letter Tracing",
+   "Sound Pop"
+  ]
+ },
+ {
+  "level": 2,
+  "name": "The Babbling Bunny",
+  "character": "Pink Bunny with Glasses",
+  "startingLesson": 5,
+  "endingLesson": 17,
+  "lessonCount": 13,
+  "requiredXP": 500,
+  "badgeName": "Letter Hopper",
+  "themeColorOriginal": "#FF8A80",
+  "themeColor": "#FF4FA3",
+  "habitat": "Bunny Burrow",
+  "literacyStage": "Early Alphabet & First CVCs",
+  "unlockedMechanics": [
+   "3-Letter Blending Slider"
+  ]
+ },
+ {
+  "level": 3,
+  "name": "The Phonics Puppy",
+  "character": "Golden Pup with Headphones",
+  "startingLesson": 18,
+  "endingLesson": 34,
+  "lessonCount": 17,
+  "requiredXP": 1500,
+  "badgeName": "Alphabet Ace",
+  "themeColorOriginal": "#4DB6AC",
+  "themeColor": "#00C2B3",
+  "habitat": "Puppy Park",
+  "literacyStage": "Full Alphabet & Plural Endings",
+  "unlockedMechanics": [
+   "Auditory Tap & Spell"
+  ]
+ },
+ {
+  "level": 4,
+  "name": "The Word Caterpillar",
+  "character": "Scholar Caterpillar",
+  "startingLesson": 35,
+  "endingLesson": 41,
+  "lessonCount": 7,
+  "requiredXP": 3000,
+  "badgeName": "Vowel Voyager",
+  "themeColorOriginal": "#81C784",
+  "themeColor": "#2FD65A",
+  "habitat": "Leafy Garden",
+  "literacyStage": "Short Vowel Mastery & Blends",
+  "unlockedMechanics": [
+   "Blend Builder",
+   "Word Chains"
+  ]
+ },
+ {
+  "level": 5,
+  "name": "The Reading Raccoon",
+  "character": "Raccoon with Magnifier",
+  "startingLesson": 42,
+  "endingLesson": 53,
+  "lessonCount": 12,
+  "requiredXP": 5000,
+  "badgeName": "Digraph Detective",
+  "themeColorOriginal": "#78909C",
+  "themeColor": "#6C5CFF",
+  "habitat": "Detective Den",
+  "literacyStage": "Digraphs & FLSZ Spelling Rule",
+  "unlockedMechanics": [
+   "Digraph Detective",
+   "Heart Words"
+  ]
+ },
+ {
+  "level": 6,
+  "name": "The Storybook Squirrel",
+  "character": "Reading Squirrel",
+  "startingLesson": 54,
+  "endingLesson": 68,
+  "lessonCount": 15,
+  "requiredXP": 7500,
+  "badgeName": "Magic E Wizard",
+  "themeColorOriginal": "#FFB74D",
+  "themeColor": "#FF8A00",
+  "habitat": "Storybook Tree",
+  "literacyStage": "Silent E (VCe) & Syllables",
+  "unlockedMechanics": [
+   "Magic E Wand",
+   "Syllable Slicer"
+  ]
+ },
+ {
+  "level": 7,
+  "name": "The Wise Owl",
+  "character": "Mortarboard Purple Owl",
+  "startingLesson": 69,
+  "endingLesson": 83,
+  "lessonCount": 15,
+  "requiredXP": 10500,
+  "badgeName": "R-Controlled Ranger",
+  "themeColorOriginal": "#9575CD",
+  "themeColor": "#9B4DFF",
+  "habitat": "Moonlit Library",
+  "literacyStage": "Ending Patterns & Bossy R",
+  "unlockedMechanics": [
+   "Bossy R Barnyard",
+   "Word Ladders"
+  ]
+ },
+ {
+  "level": 8,
+  "name": "The Dragon Reader",
+  "character": "Friendly Emerald Dragon",
+  "startingLesson": 84,
+  "endingLesson": 97,
+  "lessonCount": 14,
+  "requiredXP": 14000,
+  "badgeName": "Vowel Team Captain",
+  "themeColorOriginal": "#26A69A",
+  "themeColor": "#00B67A",
+  "habitat": "Crystal Cove",
+  "literacyStage": "Advanced Vowel Teams & Diphthongs",
+  "unlockedMechanics": [
+   "Team Vowel Glider",
+   "Decodables"
+  ]
+ },
+ {
+  "level": 9,
+  "name": "The Champion Cheetah",
+  "character": "Medaled Cheetah Reader",
+  "startingLesson": 98,
+  "endingLesson": 128,
+  "lessonCount": 31,
+  "requiredXP": 18500,
+  "badgeName": "Morphology Master",
+  "themeColorOriginal": "#FFD54F",
+  "themeColor": "#FFC300",
+  "habitat": "Champion Savanna",
+  "literacyStage": "Morphology, Affixes & Multisyllabic Decoding",
+  "unlockedMechanics": [
+   "Prefix/Suffix Forge",
+   "Fluency Trials"
+  ]
+ }
+]
