@@ -1,0 +1,144 @@
+import { Redirect, router, useLocalSearchParams } from "expo-router";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Text, View } from "react-native";
+import { BuildIt, Bubbles, HearIt, HeartCard, PictureTap, Tracer, mouthCueFor, type Talk } from "../../src/components/games";
+import { AvatarBadge, BigButton, ContinueButton, GameChip, IconSquare, Pip, Screen, StarRow, TopBar, styles, tierShortName, useScale, type IconName, type PipMood } from "../../src/components/kit";
+import { phonemeText, say, sfx, stopAll } from "../../src/lib/audio/audio";
+import { STROKES } from "../../src/lib/curriculum/strokes";
+import { HEART_WORDS, game, heartWordsFor, lesson, picture } from "../../src/lib/curriculum/data";
+import { TIERS, completesTier, tierForLesson } from "../../src/lib/progression/xp";
+import { useActive, useProfiles, type GameKey } from "../../src/store/profiles";
+import { font, ink, type Role } from "../../src/theme/tokens";
+
+type Step =
+  | { kind: "intro" } | { kind: "hear" } | { kind: "trace"; letter: string } | { kind: "build"; i: number }
+  | { kind: "heart"; i: number } | { kind: "bubbles" } | { kind: "done" };
+
+const CHIP: Record<Step["kind"], [IconName, Role]> = {
+  intro: ["star-four-points", "action"], hear: ["ear-hearing", "sound"], trace: ["pencil", "action"], build: ["puzzle", "focus"],
+  heart: ["heart", "sound"], bubbles: ["chat-processing", "success"], done: ["star", "focus"],
+};
+const GAME_OF: Partial<Record<Step["kind"], number>> = { hear: 0, trace: 1, build: 1, heart: 2, bubbles: 2, done: 3 };
+
+export default function LessonScreen() {
+  const { n } = useLocalSearchParams<{ n: string }>();
+  const num = Math.min(Math.max(Number(n) || 1, 1), 128);
+  const p = useActive();
+  const s = useScale();
+  const l = lesson(num);
+  const cfg = game(num);
+  const tier = tierForLesson(num);
+  const hearts = heartWordsFor(num);
+  const knownHearts = useMemo(() => new Set(HEART_WORDS.filter((h) => h.lessonIntroduced <= num).map((h) => h.word.toLowerCase())), [num]);
+
+  const steps: Step[] = useMemo(() => [
+    { kind: "intro" }, { kind: "hear" },
+    ...cfg.game2TraceBuild.traceLetters.filter((c) => STROKES[c]).map((letter) => ({ kind: "trace" as const, letter })),
+    ...cfg.game2TraceBuild.buildWords.map((_, i) => ({ kind: "build" as const, i })),
+    ...hearts.map((_, i) => ({ kind: "heart" as const, i })),
+    { kind: "bubbles" }, { kind: "done" },
+  ], [cfg, hearts]);
+
+  const [idx, setIdx] = useState(0);
+  const [pip, setPip] = useState<{ line: string; mood: PipMood }>({ line: "", mood: "talking" });
+  const lastSpeech = useRef<(string | { text: string; pauseMs?: number })[]>([]);
+  const step = steps[idx];
+
+  const talk: Talk = (line, mood = "talking", speech) => {
+    setPip({ line, mood });
+    lastSpeech.current = speech ?? [line];
+    say(...lastSpeech.current);
+  };
+
+  useEffect(() => () => stopAll(), []);
+
+  const complete = (g: GameKey) => useProfiles.getState().completeGame(num, g);
+  const next = () => {
+    const cur = steps[idx];
+    const nx = steps[idx + 1];
+    if (cur.kind === "hear") complete("hearIt");
+    if ((cur.kind === "trace" || cur.kind === "build") && nx.kind !== "trace" && nx.kind !== "build") complete("trace");
+    if (cur.kind === "bubbles") {
+      complete("bubbles");
+      const already = p?.completed.includes(num) ?? false;
+      useProfiles.getState().completeLesson(num);
+      if (!already && completesTier(num) && num < 128) { router.replace(`/levelup/${tier.level + 1}`); return; }
+    }
+    if (nx && GAME_OF[nx.kind] !== GAME_OF[cur.kind] && cur.kind !== "intro") sfx("star");
+    setIdx(idx + 1);
+  };
+
+  useEffect(() => {
+    if (step.kind === "intro") {
+      const g = l.targetGraphemes[0];
+      const ph = phonemeText(l.phoneme);
+      const cue = mouthCueFor(l.phoneme);
+      if (g) talk(`This is ${g.replace(/^-|_/g, " ").trim()}. It says ${ph}. ${ph}! ${cue ?? ""}`, "pointing");
+      else talk(`Today we practice ${l.concept.toLowerCase()}. Let's go!`, "waving");
+    }
+    if (step.kind === "done") {
+      sfx("levelUp");
+      const nextTier = TIERS[tier.level];
+      const left = tier.endingLesson - num;
+      talk(nextTier && left > 0 ? `You did it! ${left} more ${left === 1 ? "stop" : "stops"} until you meet ${tierShortName(nextTier.level)}!` : "You did it! Amazing reading!", "cheering");
+    }
+  }, [idx]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  if (!p) return <Redirect href="/" />;
+  const gameIdx = GAME_OF[step.kind] ?? 0;
+  const [icon, r] = CHIP[step.kind];
+  const examples = (l.soundOnly ? l.exampleWords : l.decodableWords).filter((w) => picture(w)).slice(0, 3);
+
+  return (
+    <Screen glow={step.kind === "done"}>
+      <TopBar
+        left={<>
+          <IconSquare icon="home-outline" label="Back to the path. Your stars are saved!" onPress={() => { stopAll(); router.replace("/home"); }} />
+          {step.kind !== "done" && <><GameChip icon={icon} r={r} /><View style={{ marginLeft: 16 * s }}><StarRow filled={(p.stars[num] ?? []).length} /></View></>}
+        </>}
+        center={step.kind !== "done" ? <View style={[styles.row, { gap: 8 }]}>
+          {[0, 1, 2].map((k) => <View key={k} style={{ width: 22 * s, height: 22 * s, borderRadius: 11 * s, borderWidth: 3, borderColor: k < gameIdx ? "#2E6B3A" : k === gameIdx ? "#0B5E95" : "#E4DCCD", backgroundColor: k < gameIdx ? "#DDF3DF" : "transparent", borderStyle: k > gameIdx ? "dashed" : "solid" }} />)}
+        </View> : undefined}
+        onSpeak={() => say(...lastSpeech.current)}
+      />
+
+      {step.kind === "intro" && (
+        <View style={{ flex: 1 }}>
+          <View style={[styles.row, { paddingLeft: 480 * s, paddingTop: 20 * s, gap: 40 * s }]}>
+            <View style={[styles.card, { borderRadius: 40 * s, minWidth: 380 * s, height: 380 * s, alignItems: "center", justifyContent: "center", paddingHorizontal: 30 * s }]}>
+              <Text adjustsFontSizeToFit numberOfLines={1} style={{ fontFamily: font.read, fontSize: (l.targetGraphemes[0] ? 220 : 64) * s, color: tier.themeColor }}>
+                {l.targetGraphemes.length ? l.targetGraphemes.join(" ") : l.concept}
+              </Text>
+              {mouthCueFor(l.phoneme) && <Text style={{ fontFamily: font.ui, fontSize: 22 * s, color: ink.soft }}>👄 {mouthCueFor(l.phoneme)}</Text>}
+            </View>
+            <View style={{ gap: 16 * s }}>
+              {examples.map((w) => <BigButton key={w} label={`${picture(w)}  ${w}`} quiet onPress={() => say(w)} />)}
+            </View>
+          </View>
+          <ContinueButton onPress={next} />
+        </View>
+      )}
+      {step.kind === "hear" && <HearIt cfg={cfg} talk={talk} onDone={next} />}
+      {step.kind === "trace" && <Tracer key={`${idx}`} letter={step.letter} color={tier.themeColor} ageBand={p.ageBand} talk={talk} onDone={next} />}
+      {step.kind === "build" && <BuildIt key={`${idx}`} w={cfg.game2TraceBuild.buildWords[step.i]} talk={talk} onDone={next} />}
+      {step.kind === "heart" && <HeartCard key={`${idx}`} hw={hearts[step.i]} currentLesson={p.currentLesson} color={tier.themeColor} talk={talk} onDone={next} />}
+      {step.kind === "bubbles" && (cfg.game3Bubbles.kind === "sentence"
+        ? <Bubbles cfg={cfg.game3Bubbles} heartWords={knownHearts} talk={talk} onDone={next} />
+        : <PictureTap cfg={cfg.game3Bubbles} phoneme={l.phoneme} talk={talk} onDone={next} />)}
+      {step.kind === "done" && (
+        <View style={{ flex: 1, paddingLeft: 480 * s, gap: 40 * s, paddingTop: 20 * s }}>
+          <StarRow filled={3} big />
+          <View style={[styles.row, { gap: 20 * s }]}>
+            <AvatarBadge level={tier.level} size={150 * s} bob />
+            {TIERS[tier.level] && <AvatarBadge level={tier.level + 1} size={120 * s} silhouette />}
+          </View>
+          <View style={[styles.row, { gap: 20 * s, flexWrap: "wrap" }]}>
+            <BigButton label="Play again" icon="restart" onPress={() => setIdx(0)} />
+            <BigButton label="Back to the zoo" icon="home-outline" r="success" onPress={() => router.replace("/home")} />
+          </View>
+        </View>
+      )}
+      <Pip line={pip.line} mood={pip.mood} speak={() => say(...lastSpeech.current)} />
+    </Screen>
+  );
+}

@@ -28,9 +28,6 @@
       "expo-audio",
       "expo-font"
     ],
-    "scheme": "litlabs",
-    "experiments": {
-      "typedRoutes": true
-    }
+    "scheme": "litlabs"
   }
 }
