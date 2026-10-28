@@ -1,6 +1,6 @@
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Animated, Pressable, Text, View, type GestureResponderEvent } from "react-native";
+import { Animated, Pressable, Text, View, type GestureResponderEvent, type ViewStyle } from "react-native";
 import Svg, { Circle, Line, Path, Polygon, Text as SvgText } from "react-native-svg";
 import { phonemeText, say, sfx, soundItOut } from "../lib/audio/audio";
 import { cleanWord, picture } from "../lib/curriculum/data";
@@ -32,6 +32,9 @@ const heartNote = (t: string) => {
   const m = t.match(/^(\S+)\s*→\s*(\/[^/]+\/)/);
   return m ? `${m[1]} says ${phonemeText(m[2])}.` : t.split("(")[0];
 };
+// Web only: a mouse drag over the stroke labels starts a text selection, which cancels the trace.
+const noSelect = { userSelect: "none", WebkitUserSelect: "none", touchAction: "none" } as unknown as ViewStyle;
+
 /** Split digraphs show as "a‿e" so kids never see an underscore. */
 const displayG = (g: string) => g.replace(/^_/, "").replace(/_/, "‿");
 
@@ -169,10 +172,16 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
   };
 
   const lastU = useRef<Pt | null>(null);
+  const boxRef = useRef<React.ComponentRef<typeof View>>(null);
+  const origin = useRef({ x: 0, y: 0 });
+  const measure = () => boxRef.current?.measureInWindow((x: number, y: number) => { origin.current = { x, y }; });
   // Interpolate between pointer samples so fast trackpad drags still follow the path.
   const move = (e: GestureResponderEvent, grant = false) => {
     if (done) return;
-    const u: Pt = [(e.nativeEvent.locationX / B) * 100, (e.nativeEvent.locationY / B) * 100];
+    // Use page coordinates against the box's measured origin: locationX is relative to whichever
+    // child (start dot, label) is under the pointer, which breaks mouse/trackpad input on web.
+    const o = origin.current;
+    const u: Pt = [((e.nativeEvent.pageX - o.x) / B) * 100, ((e.nativeEvent.pageY - o.y) / B) * 100];
     const from = grant ? null : lastU.current;
     lastU.current = u;
     if (!from) { step(u); return; }
@@ -223,8 +232,9 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
   return (
     <View style={{ flex: 1, flexDirection: "row", paddingLeft: 480 * s, paddingTop: 10 * s, gap: 32 * s }}>
       <View
-        style={[styles.card, { width: B, height: B, borderRadius: 40 * s }]}
-        onStartShouldSetResponder={() => true} onMoveShouldSetResponder={() => true}
+        ref={boxRef} onLayout={measure}
+        style={[styles.card, noSelect, { width: B, height: B, borderRadius: 40 * s }]}
+        onStartShouldSetResponder={() => { measure(); return true; }} onMoveShouldSetResponder={() => true}
         onResponderGrant={(e) => move(e, true)} onResponderMove={(e) => move(e)} onResponderRelease={() => { cur.current = []; lastU.current = null; }}
       >
         <Svg width={B} height={B} viewBox="0 0 100 100" pointerEvents="none">
