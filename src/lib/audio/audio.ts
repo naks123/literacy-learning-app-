@@ -54,19 +54,47 @@ function next(t: number) {
   if (!item) { speaking = false; return; }
   speaking = true;
   if (!item.text) { setTimeout(() => next(t), item.pauseMs ?? 350); return; }
+  const done = () => { setTimeout(() => next(t), item.pauseMs ?? 120); };
+  if (Platform.OS === "web") { speakWeb(item.text, done); return; }
   Speech.speak(item.text, {
     language: "en-US", rate: rate(), pitch: 1.0, voice: currentVoice(),
-    onDone: () => { setTimeout(() => next(t), item.pauseMs ?? 120); },
+    onDone: done,
     onError: () => next(t),
     onStopped: () => undefined,
   });
+}
+
+// Web: talk to speechSynthesis directly and synchronously. expo-speech awaits the voice list
+// first, which can hang in Chrome and also loses the tap that browsers require for audio.
+type WebSynth = { speak: (u: unknown) => void; cancel: () => void; resume: () => void; getVoices: () => { voiceURI: string; lang: string }[] };
+function speakWeb(text: string, done: () => void) {
+  const g = globalThis as unknown as { speechSynthesis?: WebSynth; SpeechSynthesisUtterance?: new (t: string) => Record<string, unknown> };
+  const synth = g.speechSynthesis;
+  if (!synth || !g.SpeechSynthesisUtterance) { done(); return; }
+  const u = new g.SpeechSynthesisUtterance(text);
+  u.lang = "en-US";
+  u.rate = rate();
+  u.pitch = 1.0;
+  const id = currentVoice();
+  const v = id ? synth.getVoices().find((x) => x.voiceURI === id) : undefined;
+  if (v) u.voice = v;
+  let finished = false;
+  const finish = () => { if (!finished) { finished = true; clearTimeout(guard); done(); } };
+  // Chrome sometimes never fires onend; don't let the queue stall.
+  const guard = setTimeout(finish, 1500 + text.length * 90);
+  u.onend = finish;
+  u.onerror = finish;
+  synth.resume();
+  synth.speak(u);
 }
 
 export function stopAll() {
   token++;
   queue = [];
   speaking = false;
-  Speech.stop();
+  if (Platform.OS === "web") {
+    (globalThis as unknown as { speechSynthesis?: { cancel: () => void } }).speechSynthesis?.cancel();
+  } else Speech.stop();
 }
 
 /** Speak lines in order, replacing anything currently queued. */
