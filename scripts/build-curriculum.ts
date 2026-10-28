@@ -85,7 +85,7 @@ function parseConcept(concept: string): { targets: string[]; kind: ConceptKind }
     return t.length > 1 || pure;
   }));
   // "r (Part 2: r-blends)" style: keep only the leading grapheme
-  if (pure && /\(part/i.test(concept)) return { targets: [tokens[0]], kind: "grapheme" };
+  if (pure && /\(part/i.test(concept)) return { targets: [tokens[0] ?? ""], kind: "grapheme" };
   if (targets.length) {
     return { targets, kind: targets.every((t) => t.includes("-")) ? "morphology" : "grapheme" };
   }

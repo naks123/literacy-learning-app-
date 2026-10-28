@@ -2,7 +2,9 @@
 import lessons from "../src/data/lessons.json";
 import avatars from "../src/data/avatars.json";
 import heartWords from "../src/data/heartWords.json";
-import games from "../src/data/lessonGames.json";
+import gamesJson from "../src/data/lessonGames.json";
+import type { LessonGame } from "../src/types/curriculum";
+const games = gamesJson as LessonGame[];
 
 const errors: string[] = [];
 const fail = (m: string) => errors.push(m);
