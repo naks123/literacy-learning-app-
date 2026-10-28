@@ -80,7 +80,7 @@ export default function Home() {
         </Squish>
       </View>
       {/* path map */}
-      <View style={{ position: "absolute", left: 420 * s, right: 40 * s, top: 140 * s, height: mapH, borderRadius: 40 * s, backgroundColor: tier.themeColor + "1F", borderWidth: 2, borderColor: tier.themeColor + "40", overflow: "hidden" }}>
+      <View style={{ position: "absolute", left: 420 * s, right: 40 * s, top: 165 * s, height: mapH, borderRadius: 40 * s, backgroundColor: tier.themeColor + "1F", borderWidth: 2, borderColor: tier.themeColor + "40", overflow: "hidden" }}>
         <Svg width={mapW} height={mapH} style={{ position: "absolute" }}>
           <Path d={pathD} stroke={tier.themeColor} strokeOpacity={0.55} strokeWidth={14 * s} strokeDasharray={`2 ${22 * s}`} strokeLinecap="round" fill="none" />
         </Svg>

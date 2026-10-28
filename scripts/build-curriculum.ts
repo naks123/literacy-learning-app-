@@ -233,17 +233,31 @@ for (const l of lessons) {
   for (const w of words) if (!isName(w) && !pictures[w.toLowerCase()]) unmapped.add(w.toLowerCase());
   const pic = (w: string) => !!pictures[w.toLowerCase()];
 
-  // Sound rounds
-  const letters = lettersTaughtUpTo(n).filter((g) => !g.startsWith("_"));
-  const soundTargets = (l.targetGraphemes.filter((g) => !g.includes("-") && !g.startsWith("_")).length
-    ? l.targetGraphemes.filter((g) => !g.includes("-") && !g.startsWith("_"))
-    : (words.length ? segment(words[0], segOpts).map((t) => t.g.toLowerCase()) : ["a"]));
+  // Sound rounds: the lesson's focus graphemes. Affixes show without dashes ("ing"), _ce as "ce",
+  // VCe keeps its split-digraph form (rendered "a‿e"). Review lessons use the first word's graphemes.
+  const letters = lettersTaughtUpTo(n).filter((g) => !g.startsWith("_") && !g.includes("-"));
+  const norm = (g: string) => g.replace(/^-|-$/g, "").replace(/^_/, "");
+  const focus = l.targetGraphemes.map(norm);
+  const soundTargets = focus.length ? focus : (words.length ? segment(words[0], segOpts).map((t) => t.g.toLowerCase()) : ["a"]);
+  const lessonPhonemes = l.phoneme.replace(/\s*\([^)]*\)/g, "").match(/\/[^/]+\//g) ?? [];
+  const phonemeFor = (g: string) => {
+    const i = focus.indexOf(g);
+    if (i >= 0) return lessonPhonemes.length === focus.length ? lessonPhonemes[i] : lessonPhonemes[0] ?? DEFAULT_PHONEMES[g] ?? `/${g}/`;
+    return DEFAULT_PHONEMES[g] ?? `/${g}/`;
+  };
+  const AFFIX_POOL = ["s", "es", "ed", "ing", "er", "est", "ful", "less", "ly", "un", "re"];
+  const distractorPool = (g: string) => {
+    if (l.targetGraphemes.some((t) => t.includes("-") && norm(t) === g)) return uniq([...focus, ...AFFIX_POOL]);
+    if (g.includes("_")) return uniq([...VCE.filter((v) => taught.has(v)), "a", "e", "i", "o", "u"]);
+    if (g === "ce" || g === "ge") return ["ce", "ge", "se", "ke"];
+    return uniq([...letters, ...focus]);
+  };
   const optionCount = letters.length <= 3 ? 1 : 2;
   const soundRounds: SoundRound[] = [0, 1].map((k) => {
     const correct = soundTargets[k % soundTargets.length];
-    let distractors = pickDistractors(correct, letters.filter((g) => !g.includes("_")), optionCount, rnd);
+    let distractors = pickDistractors(correct, distractorPool(correct), optionCount, rnd);
     if (!distractors.length) distractors = [correct === "a" ? "m" : "a"];
-    return { correct, distractors, phoneme: l.targetGraphemes.includes(correct) ? l.phoneme : DEFAULT_PHONEMES[correct] ?? `/${correct}/` };
+    return { correct, distractors, phoneme: phonemeFor(correct) };
   });
 
   // Blend rounds (amendment C: 2 options allowed when the pool is thin)
@@ -267,15 +281,19 @@ for (const l of lessons) {
   const traceLetters = traceSource.replace(/[^a-z]/gi, "").toLowerCase().split("").slice(0, 3);
 
   // Build words
-  const buildCandidates = words.filter((w) => {
+  const buildCandidates = words.filter((w) => !isName(w)).filter((w) => {
     const len = segment(w, segOpts).length;
     return tier <= 2 ? len >= 2 && len <= 3 : len >= 2;
   });
   const buildWords: BuildWord[] = (buildCandidates.length ? buildCandidates : words).slice(0, Math.min(2, words.length)).map((word) => {
     const tiles = segment(word, segOpts);
     const gs = tiles.map((t) => t.g.toLowerCase());
-    const extra = uniq(gs.flatMap((g) => pickDistractors(g, letters.filter((x) => !x.includes("_")), 1, rnd))).filter((g) => !gs.includes(g));
-    return { word, tiles, tilePool: shuffle(uniq([...gs, ...extra.slice(0, 2)]), rnd) };
+    // Pool = every tile of the word (repeats kept, so "dad" has two d's) plus 2 distractors.
+    const extra = uniq([
+      ...gs.flatMap((g) => pickDistractors(g, letters, 1, rnd)),
+      ...shuffle(letters, rnd),
+    ]).filter((g) => !gs.includes(g)).slice(0, tier <= 1 ? 1 : 2);
+    return { word, tiles, tilePool: shuffle([...gs, ...extra], rnd) };
   });
 
   // Bubbles

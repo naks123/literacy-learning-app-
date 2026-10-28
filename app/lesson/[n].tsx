@@ -74,7 +74,7 @@ export default function LessonScreen() {
       const ph = phonemeText(l.phoneme);
       const cue = mouthCueFor(l.phoneme);
       if (g) talk(`This is ${g.replace(/^-|_/g, " ").trim()}. It says ${ph}. ${ph}! ${cue ?? ""}`, "pointing");
-      else talk(`Today we practice ${l.concept.toLowerCase()}. Let's go!`, "waving");
+      else talk("Today we are reading words! Let's go!", "waving");
     }
     if (step.kind === "done") {
       sfx("levelUp");
@@ -107,7 +107,7 @@ export default function LessonScreen() {
           <View style={[styles.row, { paddingLeft: 480 * s, paddingTop: 20 * s, gap: 40 * s }]}>
             <View style={[styles.card, { borderRadius: 40 * s, minWidth: 380 * s, height: 380 * s, alignItems: "center", justifyContent: "center", paddingHorizontal: 30 * s }]}>
               <Text adjustsFontSizeToFit numberOfLines={1} style={{ fontFamily: font.read, fontSize: (l.targetGraphemes[0] ? 220 : 64) * s, color: tier.themeColor }}>
-                {l.targetGraphemes.length ? l.targetGraphemes.join(" ") : l.concept}
+                {l.targetGraphemes.length ? l.targetGraphemes.map((g) => g.replace(/^_/, "").replace(/_/, "‿")).join(" ") : (l.decodableWords[0] ?? "📖")}
               </Text>
               {mouthCueFor(l.phoneme) && <Text style={{ fontFamily: font.ui, fontSize: 22 * s, color: ink.soft }}>👄 {mouthCueFor(l.phoneme)}</Text>}
             </View>
@@ -134,7 +134,7 @@ export default function LessonScreen() {
           </View>
           <View style={[styles.row, { gap: 20 * s, flexWrap: "wrap" }]}>
             <BigButton label="Play again" icon="restart" onPress={() => setIdx(0)} />
-            <BigButton label="Back to the zoo" icon="home-outline" r="success" onPress={() => router.replace("/home")} />
+            <BigButton label="Back to the path" icon="home-outline" r="success" onPress={() => router.replace("/home")} />
           </View>
         </View>
       )}

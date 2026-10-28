@@ -48,7 +48,8 @@ export const isSpeaking = () => speaking;
 
 /** Spoken stand-in for a phoneme like "/sh/". */
 export function phonemeText(p: string): string {
-  return PHONEME_INFO[p]?.sayAs ?? p.replace(/\//g, "");
+  const clean = p.replace(/\s*\([^)]*\)/g, "").trim();
+  return PHONEME_INFO[clean]?.sayAs ?? clean.replace(/\//g, " ").normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
 }
 
 /** "bus... b... u... s... bus!" with gaps between sounds. */

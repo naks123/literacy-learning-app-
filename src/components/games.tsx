@@ -18,26 +18,40 @@ const PRAISE = ["You got it!", "Yes!", "Super listening!", "Wow, great job!", "Y
 const TRY = ["So close! Let's listen again.", "Hmm, let's try that one more time.", "Good try! Listen again."];
 const pick = (a: string[], i: number) => a[i % a.length];
 const hash = (str: string) => [...str].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7);
-const stableShuffle = <T,>(arr: T[], seed: string) => [...arr].map((v, i) => ({ v, k: hash(seed + i) })).sort((a, b) => a.k - b.k).map((x) => x.v);
+/** Deterministic Fisher-Yates seeded from a string (same lesson, same order). */
+const stableShuffle = <T,>(arr: T[], seed: string) => {
+  let x = hash(seed) || 1;
+  const rnd = () => { x ^= x << 13; x ^= x >>> 17; x ^= x << 5; return (x >>> 0) / 4294967296; };
+  const b = [...arr];
+  for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
+  return b;
+};
 const record = (skill: Skill, firstTry: boolean) => useProfiles.getState().recordItem(skill, firstTry);
 /** "e → /ŭ/ (expected /ĕ/)" → "e says uh". */
 const heartNote = (t: string) => {
   const m = t.match(/^(\S+)\s*→\s*(\/[^/]+\/)/);
   return m ? `${m[1]} says ${phonemeText(m[2])}.` : t.split("(")[0];
 };
-const displayG = (g: string) => g.replace(/^_/, "").replace(/_/, "_");
+/** Split digraphs show as "a‿e" so kids never see an underscore. */
+const displayG = (g: string) => g.replace(/^_/, "").replace(/_/, "‿");
 
 // ---------- shared choice card ----------
 type CardState = "rest" | "correct" | "faded" | "glow";
 function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey }: { state: CardState; onPress: () => void; children: React.ReactNode; w: number; h: number; label: string; wobbleKey: number }) {
   const [x, wobble] = useWobble();
+  const [flash, setFlash] = useState(false);
   const first = useRef(true);
-  useEffect(() => { if (first.current) { first.current = false; return; } wobble(); }, [wobbleKey]); // eslint-disable-line react-hooks/exhaustive-deps
-  const bc = state === "correct" ? role.success.stroke : state === "glow" ? role.action.stroke : surface.line;
+  useEffect(() => {
+    if (first.current) { first.current = false; return; }
+    wobble(); setFlash(true);
+    const t = setTimeout(() => setFlash(false), 700);
+    return () => clearTimeout(t);
+  }, [wobbleKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  const bc = flash ? role.focus.stroke : state === "correct" ? role.success.stroke : state === "glow" ? role.action.stroke : surface.line;
   return (
     <Animated.View style={{ transform: [{ translateX: x }], opacity: state === "faded" ? 0.4 : 1 }}>
       <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress}
-        style={[styles.card, { width: w, height: h, borderRadius: 30, alignItems: "center", justifyContent: "center", borderWidth: state === "rest" ? 2 : 6, borderColor: bc }]}>
+        style={[styles.card, { width: w, height: h, borderRadius: 30, alignItems: "center", justifyContent: "center", borderWidth: state === "rest" && !flash ? 2 : 6, borderColor: bc }]}>
         {children}
       </Pressable>
       {state === "correct" && <><CheckBadge d={Math.min(w, h) * 0.24} /><Sparkles d={w} /></>}
@@ -96,21 +110,23 @@ export function HearIt({ cfg, talk, onDone }: { cfg: LessonGame; talk: Talk; onD
     }
   };
 
-  const w = (round.kind === "sound" ? 230 : 280) * s;
+  const w = (round.kind === "sound" ? 220 : 240) * s;
+  const allPics = round.kind === "blend" && options.every((o) => picture(o));
   return (
     <View style={{ flex: 1 }}>
       <View style={[styles.row, { flexWrap: "wrap", gap: 32 * s, paddingLeft: 480 * s, paddingRight: 40 * s, paddingTop: 40 * s }]}>
         {options.map((o) => {
           const state: CardState = solved ? (o === answer ? "correct" : "faded") : misses >= 2 && o === answer ? "glow" : "rest";
           return (
-            <ChoiceCard key={o} label={o} state={state} w={w} h={round.kind === "sound" ? w * 1.15 : w * 1.2} wobbleKey={wob[o] ?? 0}
-              onPress={() => { if (round.kind === "sound") say(phonemeText(DEFAULT_PHONEMES[o] ?? (o === answer ? round.r.phoneme : `/${o}/`))); tap(o); }}>
+            <ChoiceCard key={o} label={o} state={state} w={w} h={round.kind === "sound" ? w * 1.15 : w * 1.1} wobbleKey={wob[o] ?? 0}
+              onPress={() => { say(round.kind === "sound" ? phonemeText(o === answer ? round.r.phoneme : DEFAULT_PHONEMES[o] ?? `/${o}/`) : o); tap(o); }}>
               {round.kind === "sound" ? (
                 <Text style={{ fontFamily: font.read, fontSize: readingSize.letterCard * s, color: ink.base }}>{displayG(o)}</Text>
               ) : (
                 <>
-                  <Text style={{ fontSize: 120 * s }}>{picture(o) ?? "📝"}</Text>
-                  <Text style={{ fontFamily: font.read, fontSize: 40 * s, color: ink.base }}>{o}</Text>
+                  {allPics && <Text style={{ fontSize: 110 * s }}>{picture(o)}</Text>}
+                  <Text style={{ fontFamily: font.read, fontSize: (allPics ? 40 : 64) * s, color: ink.base }}>{o}</Text>
+                  {!allPics && <MaterialCommunityIcons name="volume-high" size={30 * s} color={role.action.stroke} />}
                 </>
               )}
             </ChoiceCard>
@@ -251,6 +267,7 @@ export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone:
   const [filled, setFilled] = useState<number[]>([]); // pool indices
   const [misses, setMisses] = useState(0);
   const [hintAt, setHintAt] = useState(-1);
+  const [showNext, setShowNext] = useState(false);
   const [wob, setWob] = useState<Record<number, number>>({});
   const doneW = filled.length === target.length;
   const word = w.word;
@@ -260,6 +277,7 @@ export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone:
 
   const hint = () => {
     talk(`${word}... ${w.tiles.map((t) => t.g).join("... ")}`, "pointing", soundItOut(word, w.tiles.map((t) => t.p)));
+    setShowNext(true);
     w.tiles.forEach((_, k) => setTimeout(() => setHintAt(k), 900 + k * 900));
     setTimeout(() => setHintAt(-1), 900 + w.tiles.length * 900 + 400);
   };
@@ -270,6 +288,7 @@ export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone:
     say(phonemeText(w.tiles.find((t) => t.g.toLowerCase() === g)?.p ?? DEFAULT_PHONEMES[g] ?? g));
     if (g === target[filled.length]) {
       sfx("pop");
+      setShowNext(false);
       const nf = [...filled, pi];
       setFilled(nf);
       if (nf.length === target.length) {
@@ -321,7 +340,7 @@ export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone:
       </View>
       <View style={[styles.row, { flexWrap: "wrap", gap: 18 * s, position: "absolute", left: 480 * s, bottom: 40 * s, right: 220 * s }]}>
         {w.tilePool.map((g, pi) => (
-          <Tile key={pi} g={g} used={filled.includes(pi)} wiggle={misses >= 3 && pi === nextIdx} wobbleKey={wob[pi] ?? 0} onPress={() => tap(pi)} size={T} />
+          <Tile key={pi} g={g} used={filled.includes(pi)} wiggle={(misses >= 3 || showNext) && pi === nextIdx} wobbleKey={wob[pi] ?? 0} onPress={() => tap(pi)} size={T} />
         ))}
       </View>
       {doneW && <ContinueButton onPress={onDone} />}
@@ -374,7 +393,7 @@ export function HeartCard({ hw, currentLesson, color, talk, onDone }: { hw: Hear
         )}
       </Pressable>
       <View style={[styles.row, { gap: 16 * s, flexWrap: "wrap" }]}>
-        <BigButton label={flipped ? "Show the word" : "Flip it"} icon="rotate-3d-variant" quiet onPress={() => { setFlipped(!flipped); if (!flipped) say(hw.practiceSentence); }} />
+        <BigButton label={flipped ? "Show the word" : "Flip it"} icon="rotate-3d-variant" quiet onPress={() => { setFlipped(!flipped); talk(flipped ? hw.word : hw.practiceSentence, "talking"); }} />
         <BigButton label="I read it!" icon="check-bold" r="success" onPress={() => {
           sfx("star"); useProfiles.getState().recordHeartRead(hw.wordId); record("heartWords", true); onDone();
         }} />

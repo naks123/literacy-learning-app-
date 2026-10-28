@@ -24,7 +24,15 @@ for (const h of heartWords) {
 for (const g of games) {
   for (const r of g.game1Audio.soundRounds) if (new Set([r.correct, ...r.distractors]).size !== r.distractors.length + 1) fail(`L${g.lessonNumber} duplicate sound options`);
   for (const r of g.game1Audio.blendRounds) if (new Set([r.target.toLowerCase(), ...r.distractors]).size !== r.distractors.length + 1) fail(`L${g.lessonNumber} duplicate blend options`);
-  for (const b of g.game2TraceBuild.buildWords) if (b.tiles.map((t) => t.g).join("") !== b.word) fail(`L${g.lessonNumber} tiles don't spell ${b.word}`);
+  for (const b of g.game2TraceBuild.buildWords) {
+    if (b.tiles.map((t) => t.g).join("") !== b.word) fail(`L${g.lessonNumber} tiles don't spell ${b.word}`);
+    const pool = [...b.tilePool];
+    for (const t of b.tiles) {
+      const i = pool.indexOf(t.g.toLowerCase());
+      if (i < 0) { fail(`L${g.lessonNumber} pool can't spell ${b.word}`); break; }
+      pool.splice(i, 1);
+    }
+  }
   if (g.game3Bubbles.kind === "sentence" && g.game3Bubbles.tokens.join(" ") !== g.game3Bubbles.sentence.replace(/\s+/g, " ").trim()) fail(`L${g.lessonNumber} sentence round-trip`);
 }
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }

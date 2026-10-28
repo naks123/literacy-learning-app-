@@ -46,7 +46,7 @@ export default function Placement() {
   return (
     <Screen>
       <TopBar onSpeak={() => say(line)} left={<View style={[styles.row, { gap: 6 * s }]}>
-        {STATIONS.map((_, k) => <MaterialCommunityIcons key={k} name={k < station || placed !== null ? "paw" : "paw-outline"} size={36 * s} color={k < station ? role.sound.stroke : k === station ? role.action.stroke : surface.line} />)}
+        {STATIONS.map((_, k) => <MaterialCommunityIcons key={k} name={k < station || placed !== null ? "paw" : "paw-outline"} size={36 * s} color={k < station || placed !== null ? role.sound.stroke : k === station ? role.action.stroke : surface.line} />)}
       </View>} />
       <View style={{ flex: 1, paddingLeft: 480 * s, paddingTop: 30 * s, paddingRight: 40 * s }}>
         {warm ? (
