@@ -11,7 +11,9 @@
     "data:validate": "tsx scripts/validate-data.ts",
     "typecheck": "tsc --noEmit",
     "lint": "expo lint",
-    "test": "jest"
+    "test": "jest",
+    "tts": "node scripts/tts-server.mjs",
+    "demo": "node scripts/tts-server.mjs & expo start --web"
   },
   "dependencies": {
     "@expo-google-fonts/andika": "^0.4.1",

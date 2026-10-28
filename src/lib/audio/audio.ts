@@ -72,7 +72,7 @@ let lastLine: Item[] = [];
 function speakWeb(text: string, done: () => void) {
   const g = globalThis as unknown as { speechSynthesis?: WebSynth; SpeechSynthesisUtterance?: new (t: string) => Record<string, unknown> };
   const synth = g.speechSynthesis;
-  if (!synth || !g.SpeechSynthesisUtterance) { done(); return; }
+  if (synthStuck || !synth || !g.SpeechSynthesisUtterance) { playClip(text, done); return; }
   const u = new g.SpeechSynthesisUtterance(text);
   u.lang = "en-US";
   u.rate = rate();
@@ -81,13 +81,26 @@ function speakWeb(text: string, done: () => void) {
   const v = id ? synth.getVoices().find((x) => x.voiceURI === id) : undefined;
   if (v) u.voice = v;
   let finished = false;
-  const finish = () => { if (!finished) { finished = true; clearTimeout(guard); done(); } };
+  let started = false;
+  const finish = () => { if (!finished) { finished = true; clearTimeout(guard); clearTimeout(watchdog); done(); } };
   // Chrome sometimes never fires onend; don't let the queue stall.
   const guard = setTimeout(finish, 1500 + text.length * 90);
+  // Chrome's link to the OS speech service can wedge: it reports "speaking" but no audio ever
+  // starts. If speech hasn't started soon, switch this session to recorded clips (backup path).
+  const watchdog = setTimeout(() => {
+    if (started || finished) return;
+    synthStuck = true;
+    console.warn("[speech] browser speech did not start; using the audio backup");
+    finished = true;
+    clearTimeout(guard);
+    synth.cancel();
+    playClip(text, done);
+  }, 1200);
+  u.onstart = () => { started = true; };
   u.onend = finish;
   u.onerror = (e: { error?: string }) => {
     // "not-allowed" = the browser wants a tap first; the first tap anywhere replays this line.
-    if (e?.error === "not-allowed") needsUnlock = true;
+    if (e?.error === "not-allowed") { needsUnlock = true; started = true; }
     else if (e?.error && e.error !== "interrupted" && e.error !== "canceled") console.warn("[speech]", e.error);
     finish();
   };
@@ -95,6 +108,24 @@ function speakWeb(text: string, done: () => void) {
   // Chrome can drop an utterance queued in the same tick as cancel(); give it a moment.
   if (Date.now() - lastCancel < 60) setTimeout(() => synth.speak(u), 80);
   else synth.speak(u);
+}
+
+// ---------- audio backup: clips from the local speech helper (scripts/tts-server.mjs) ----------
+// Plays through HTML audio, the same path as sound effects, so it works when speechSynthesis
+// is stuck. TODO(team): point this at pre-generated files (ElevenLabs) for production.
+let synthStuck = false;
+let clip: { pause: () => void } | null = null;
+function playClip(text: string, done: () => void) {
+  const g = globalThis as unknown as { Audio?: new (src: string) => { play: () => Promise<void>; pause: () => void; onended: (() => void) | null; onerror: (() => void) | null }; location?: { protocol: string; hostname: string } };
+  if (!g.Audio || !g.location) { done(); return; }
+  const base = `${g.location.protocol}//${g.location.hostname}:8082`;
+  const a = new g.Audio(`${base}/tts?text=${encodeURIComponent(text)}${useSettings.getState().slowVoice ? "&slow=1" : ""}`);
+  clip = a;
+  let over = false;
+  const end = () => { if (!over) { over = true; if (clip === a) clip = null; done(); } };
+  a.onended = end;
+  a.onerror = () => { console.warn("[speech] audio backup unavailable; start it with npm run tts"); end(); };
+  a.play().catch(() => { needsUnlock = true; end(); });
 }
 
 let needsUnlock = false;
@@ -114,6 +145,8 @@ export function stopAll() {
   if (Platform.OS === "web") {
     const synth = (globalThis as unknown as { speechSynthesis?: { cancel: () => void; speaking: boolean; pending: boolean } }).speechSynthesis;
     if (synth && (synth.speaking || synth.pending)) { synth.cancel(); lastCancel = Date.now(); }
+    clip?.pause();
+    clip = null;
   } else Speech.stop();
 }
 
