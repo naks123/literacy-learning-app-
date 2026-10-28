@@ -66,7 +66,9 @@ function next(t: number) {
 
 // Web: talk to speechSynthesis directly and synchronously. expo-speech awaits the voice list
 // first, which can hang in Chrome and also loses the tap that browsers require for audio.
-type WebSynth = { speak: (u: unknown) => void; cancel: () => void; resume: () => void; getVoices: () => { voiceURI: string; lang: string }[] };
+type WebSynth = { speak: (u: unknown) => void; cancel: () => void; resume: () => void; speaking: boolean; pending: boolean; getVoices: () => { voiceURI: string; lang: string }[] };
+let lastCancel = 0;
+let lastLine: Item[] = [];
 function speakWeb(text: string, done: () => void) {
   const g = globalThis as unknown as { speechSynthesis?: WebSynth; SpeechSynthesisUtterance?: new (t: string) => Record<string, unknown> };
   const synth = g.speechSynthesis;
@@ -83,9 +85,26 @@ function speakWeb(text: string, done: () => void) {
   // Chrome sometimes never fires onend; don't let the queue stall.
   const guard = setTimeout(finish, 1500 + text.length * 90);
   u.onend = finish;
-  u.onerror = finish;
+  u.onerror = (e: { error?: string }) => {
+    // "not-allowed" = the browser wants a tap first; the first tap anywhere replays this line.
+    if (e?.error === "not-allowed") needsUnlock = true;
+    else if (e?.error && e.error !== "interrupted" && e.error !== "canceled") console.warn("[speech]", e.error);
+    finish();
+  };
   synth.resume();
-  synth.speak(u);
+  // Chrome can drop an utterance queued in the same tick as cancel(); give it a moment.
+  if (Date.now() - lastCancel < 60) setTimeout(() => synth.speak(u), 80);
+  else synth.speak(u);
+}
+
+let needsUnlock = false;
+if (Platform.OS === "web") {
+  const w = globalThis as unknown as { addEventListener?: (t: string, f: () => void, o?: unknown) => void };
+  w.addEventListener?.("pointerdown", () => {
+    if (!needsUnlock) return;
+    needsUnlock = false;
+    if (lastLine.length) say(...lastLine);
+  }, { capture: true });
 }
 
 export function stopAll() {
@@ -93,7 +112,8 @@ export function stopAll() {
   queue = [];
   speaking = false;
   if (Platform.OS === "web") {
-    (globalThis as unknown as { speechSynthesis?: { cancel: () => void } }).speechSynthesis?.cancel();
+    const synth = (globalThis as unknown as { speechSynthesis?: { cancel: () => void; speaking: boolean; pending: boolean } }).speechSynthesis;
+    if (synth && (synth.speaking || synth.pending)) { synth.cancel(); lastCancel = Date.now(); }
   } else Speech.stop();
 }
 
@@ -102,6 +122,7 @@ export function say(...lines: (string | Item)[]) {
   if (!useSettings.getState().soundOn) return;
   stopAll();
   queue = lines.map((l) => (typeof l === "string" ? { text: l } : l));
+  lastLine = [...queue];
   next(token);
 }
 
