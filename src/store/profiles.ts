@@ -26,6 +26,10 @@ export interface Profile {
   createdAt: number;
   /** Lesson number to the date (YYYY-MM-DD) it was first finished. Missing on older profiles. */
   lessonDates?: Record<number, string>;
+  /** Supabase class this reader syncs to (set on first sync). */
+  classId?: string;
+  /** Last local change (ms), so sync can tell which side is newer. */
+  updatedAt?: number;
 }
 
 /** Cleans a teacher-entered ID: letters and numbers only, upper case, max 8. */
@@ -59,6 +63,8 @@ interface ProfilesState {
   remove: (id: string) => void;
   setActive: (id: string | null) => void;
   update: (id: string, fn: (p: Profile) => Partial<Profile>) => void;
+  /** Add a reader that was created on another device (from sync). */
+  adopt: (p: Pick<Profile, "id" | "code" | "nickname" | "currentLesson" | "placementLesson" | "completed" | "classId">) => void;
   recordItem: (skill: Skill, firstTry: boolean) => void;
   log: (game: Skill, text: string) => void;
   completeGame: (lesson: number, game: GameKey) => void;
@@ -89,7 +95,12 @@ export const useProfiles = create<ProfilesState>()(
         },
         remove: (id) => set({ profiles: get().profiles.filter((p) => p.id !== id), activeId: get().activeId === id ? null : get().activeId }),
         setActive: (id) => set({ activeId: id }),
-        update: (id, fn) => set({ profiles: get().profiles.map((p) => (p.id === id ? { ...p, ...fn(p) } : p)) }),
+        update: (id, fn) => set({ profiles: get().profiles.map((p) => (p.id === id ? { ...p, ...fn(p), updatedAt: Date.now() } : p)) }),
+        adopt: (x) => {
+          if (get().profiles.some((p) => p.id === x.id)) return;
+          const p: Profile = { ...x, ageBand: null, xp: xpAtLessonStart(x.currentLesson), stars: {}, heartReads: {}, daysPlayed: [], skills: emptySkills(), activity: [], createdAt: Date.now(), lessonDates: {}, updatedAt: 0 };
+          set({ profiles: [...get().profiles, p] });
+        },
         recordItem: (skill, firstTry) => patchActive((p) => ({
           skills: { ...p.skills, [skill]: { attempts: p.skills[skill].attempts + 1, firstTry: p.skills[skill].firstTry + (firstTry ? 1 : 0) } },
           daysPlayed: p.daysPlayed.includes(today()) ? p.daysPlayed : [...p.daysPlayed, today()],
