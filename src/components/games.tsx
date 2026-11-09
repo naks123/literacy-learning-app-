@@ -7,6 +7,7 @@ import { cleanWord, picture } from "../lib/curriculum/data";
 import { DEFAULT_PHONEMES, PHONEME_INFO } from "../lib/curriculum/phonemes";
 import { segment } from "../lib/curriculum/segment";
 import { STROKES, toleranceFor, type Pt } from "../lib/curriculum/strokes";
+import { logAttempt } from "../store/events";
 import { useProfiles, type Skill } from "../store/profiles";
 import { font, gold, heart, ink, readingSize, role, surface } from "../theme/tokens";
 import type { BlendRound, BuildWord, HeartWord, LessonGame, SoundRound } from "../types/curriculum";
@@ -102,11 +103,13 @@ export function HearIt({ cfg, talk, onDone }: { cfg: LessonGame; talk: Talk; onD
       sfx("correct");
       setSolved(true);
       record(round.kind === "sound" ? "letterSounds" : "blending", misses === 0);
+      logAttempt({ activity: round.kind === "sound" ? "letterSounds" : "pictureMatch", target: answer, targetKind: round.kind === "sound" ? "grapheme" : "word", correct: true, attempt: misses + 1 });
       talk(round.kind === "sound" ? pick(PRAISE, i) : `${pick(PRAISE, i)} That's ${round.r.target}!`, "cheering");
       if (i === rounds.length - 1) useProfiles.getState().log("letterSounds", `Hear It: ${misses === 0 ? "first try" : "after a little help"} on ${answer}`);
     } else {
       sfx("tryAgain");
       setWob({ ...wob, [o]: (wob[o] ?? 0) + 1 });
+      logAttempt({ activity: round.kind === "sound" ? "letterSounds" : "pictureMatch", target: answer, targetKind: round.kind === "sound" ? "grapheme" : "word", correct: false, attempt: misses + 1 });
       setMisses(misses + 1);
       if (round.kind === "sound") {
         const op = DEFAULT_PHONEMES[o] ?? `/${o}/`;
@@ -170,6 +173,7 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
     setDone(true);
     sfx("correct");
     record("handwriting", true);
+    logAttempt({ activity: "tracing", target: letter, targetKind: "grapheme", correct: true, attempt: 1 });
     talk(`You traced ${letter}!`, "cheering");
   };
 
@@ -306,6 +310,7 @@ export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone:
       if (nf.length === target.length) {
         sfx("correct");
         record("spelling", misses === 0);
+        logAttempt({ activity: "wordBuilder", target: word, targetKind: "word", correct: misses === 0, attempt: 1 });
         useProfiles.getState().log("spelling", `Built "${word}"${misses ? " after the sound-by-sound hint" : " on the first try"}`);
         talk(`You built ${word}! ${w.tiles.map((t) => t.g).join("... ")}. ${word}!`, "cheering", soundItOut(word, w.tiles.map((t) => t.p)));
       }
@@ -408,7 +413,7 @@ export function HeartCard({ hw, currentLesson, color, talk, onDone }: { hw: Hear
       <View style={[styles.row, { gap: 16 * s, flexWrap: "wrap" }]}>
         <BigButton label={flipped ? "Show the word" : "Flip it"} icon="rotate-3d-variant" quiet onPress={() => { setFlipped(!flipped); talk(flipped ? hw.word : hw.practiceSentence, "talking"); }} />
         <BigButton label="I read it!" icon="check-bold" r="success" onPress={() => {
-          sfx("star"); useProfiles.getState().recordHeartRead(hw.wordId); record("heartWords", true); onDone();
+          sfx("star"); useProfiles.getState().recordHeartRead(hw.wordId); record("heartWords", true); logAttempt({ activity: "heartWord", target: hw.word, targetKind: "word", correct: true, attempt: 1 }); onDone();
         }} />
       </View>
     </View>
@@ -447,6 +452,7 @@ export function Bubbles({ cfg, heartWords, talk, onDone }: { cfg: Extract<Lesson
       if (nf.length === cfg.tokens.length) {
         sfx("correct");
         record("sentences", misses === 0);
+        logAttempt({ activity: "sentenceBuilder", target: cfg.sentence, targetKind: "sentence", correct: misses === 0, attempt: 1 });
         useProfiles.getState().log("sentences", `Built the sentence "${cfg.sentence}"`);
         talk(`You built it! ${cfg.sentence}`, "cheering");
         setTimeout(readAloud, 900);
@@ -515,11 +521,12 @@ export function PictureTap({ cfg, phoneme, talk, onDone }: { cfg: Extract<Lesson
             onPress={() => {
               if (found.includes(w) || all) return;
               if (cfg.matches.includes(w)) {
-                sfx("correct"); record("letterSounds", true);
+                sfx("correct"); record("letterSounds", true); logAttempt({ activity: "pictureMatch", target: w, targetKind: "word", correct: true, attempt: 1 });
                 const nf = [...found, w]; setFound(nf);
                 talk(nf.length === cfg.matches.length ? `Yes! ${cfg.matches.join(", ")}. They all start with ${sound}!` : `Yes! ${w} starts with ${sound}!`, "cheering");
               } else {
                 sfx("tryAgain"); setWob({ ...wob, [w]: (wob[w] ?? 0) + 1 });
+                logAttempt({ activity: "pictureMatch", target: w, targetKind: "word", correct: false, attempt: 1 });
                 talk(`That's ${w}. Listen for ${sound}.`, "thinking");
               }
             }}>

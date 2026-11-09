@@ -7,6 +7,7 @@ import { phonemeText, say, sfx } from "../src/lib/audio/audio";
 import { picture } from "../src/lib/curriculum/data";
 import { STATIONS, placementFrom } from "../src/lib/progression/placement";
 import { tierForLesson, xpAtLessonStart } from "../src/lib/progression/xp";
+import { logLevelChange } from "../src/store/events";
 import { useActive, useProfiles } from "../src/store/profiles";
 import { font, ink, role, surface } from "../src/theme/tokens";
 
@@ -36,6 +37,7 @@ export default function Placement() {
     if (lessonAt !== null) {
       setPlaced(lessonAt);
       sfx("levelUp");
+      logLevelChange(p.id, p.currentLesson, lessonAt, "diagnostic", "Reading check");
       useProfiles.getState().update(p.id, () => ({
         placementLesson: lessonAt, currentLesson: lessonAt, xp: xpAtLessonStart(lessonAt),
         completed: Array.from({ length: lessonAt - 1 }, (_, i) => i + 1),

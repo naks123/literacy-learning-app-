@@ -7,6 +7,7 @@ import { isSpeaking, phonemeText, say, sfx, stopAll } from "../../src/lib/audio/
 import { STROKES } from "../../src/lib/curriculum/strokes";
 import { HEART_WORDS, game, heartWordsFor, lesson, picture } from "../../src/lib/curriculum/data";
 import { TIERS, completesTier, tierForLesson } from "../../src/lib/progression/xp";
+import { endSession, markPrompt, startSession } from "../../src/store/events";
 import { useActive, useProfiles, type GameKey } from "../../src/store/profiles";
 import { candy, font, ink, type Role } from "../../src/theme/tokens";
 import { MaterialCommunityIcons } from "@expo/vector-icons";
@@ -48,12 +49,14 @@ export default function LessonScreen() {
   const step = steps[idx];
 
   const talk: Talk = (line, mood = "talking", speech) => {
+    if (mood === "listening") markPrompt();
     setPip({ line, mood });
     lastSpeech.current = speech ?? [line];
     say(...lastSpeech.current);
   };
 
-  useEffect(() => () => stopAll(), []);
+  // One session per play-through. Leaving early ends it as not completed.
+  useEffect(() => { startSession(num); return () => { endSession(false); stopAll(); }; }, [num]);
 
   // If a child stops touching the screen for a while, Pip repeats the instruction.
   useEffect(() => {
@@ -76,6 +79,7 @@ export default function LessonScreen() {
       complete("bubbles");
       const already = p?.completed.includes(num) ?? false;
       useProfiles.getState().completeLesson(num);
+      endSession(true);
       if (!already && completesTier(num) && num < 128) { router.replace(`/levelup/${tier.level + 1}`); return; }
     }
     if (nx && GAME_OF[nx.kind] !== GAME_OF[cur.kind] && cur.kind !== "intro") sfx("star");
@@ -153,7 +157,7 @@ export default function LessonScreen() {
             {TIERS[tier.level] && <AvatarBadge level={tier.level + 1} size={120 * s} silhouette />}
           </View>
           <View style={[styles.row, { gap: 34 * s, alignItems: "flex-end" }]}>
-            <RoundButton icon="restart" label="Again" r="action" d={110} onPress={() => setIdx(0)} />
+            <RoundButton icon="restart" label="Again" r="action" d={110} onPress={() => { startSession(num); setIdx(0); }} />
             <RoundButton icon="trophy" label="My Sounds" r="sound" d={110} onPress={() => router.replace("/sounds")} />
             <RoundButton icon="home" label="Go on!" r="success" d={170} hint={4000} onPress={() => router.replace("/home")} />
           </View>

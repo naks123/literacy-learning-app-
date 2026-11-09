@@ -10,6 +10,9 @@ type Item = { text: string; pauseMs?: number };
 let queue: Item[] = [];
 let speaking = false;
 let token = 0;
+let endedAt = 0;
+/** When the voice last finished a whole line (epoch ms). Used to time children's answers. */
+export const lastSpeechEndedAt = () => endedAt;
 
 function rate() {
   return useSettings.getState().slowVoice ? 0.8 : 0.98;
@@ -55,7 +58,7 @@ const currentVoice = () => useSettings.getState().voiceId ?? autoVoice;
 function next(t: number) {
   if (t !== token) return;
   const item = queue.shift();
-  if (!item) { speaking = false; return; }
+  if (!item) { speaking = false; endedAt = Date.now(); return; }
   speaking = true;
   if (!item.text) { setTimeout(() => next(t), item.pauseMs ?? 350); return; }
   const done = () => { setTimeout(() => next(t), item.pauseMs ?? 120); };
