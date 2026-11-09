@@ -10,7 +10,8 @@ export interface ActivityEntry { at: number; game: Skill; text: string }
 
 export interface Profile {
   id: string;
-  code: string; // S001
+  /** Anonymous ID the teacher assigns and keeps track of (student number or initials). Defaults to S001. */
+  code: string;
   nickname: string; // generated, never a real name
   ageBand: 4 | 5 | 6 | 7 | null;
   currentLesson: number;
@@ -23,7 +24,12 @@ export interface Profile {
   activity: ActivityEntry[];
   placementLesson: number | null;
   createdAt: number;
+  /** Lesson number to the date (YYYY-MM-DD) it was first finished. Missing on older profiles. */
+  lessonDates?: Record<number, string>;
 }
+
+/** Cleans a teacher-entered ID: letters and numbers only, upper case, max 8. */
+export const cleanCode = (raw: string) => raw.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 8);
 
 const emptySkills = (): Profile["skills"] => ({
   letterSounds: { attempts: 0, firstTry: 0 }, blending: { attempts: 0, firstTry: 0 },
@@ -49,7 +55,7 @@ const today = () => new Date().toISOString().slice(0, 10);
 interface ProfilesState {
   profiles: Profile[];
   activeId: string | null;
-  add: (nickname: string, ageBand: Profile["ageBand"]) => string;
+  add: (nickname: string, ageBand: Profile["ageBand"], code?: string) => string;
   remove: (id: string) => void;
   setActive: (id: string | null) => void;
   update: (id: string, fn: (p: Profile) => Partial<Profile>) => void;
@@ -71,12 +77,12 @@ export const useProfiles = create<ProfilesState>()(
       return {
         profiles: [],
         activeId: null,
-        add: (nickname, ageBand) => {
+        add: (nickname, ageBand, wanted) => {
           const id = `${Date.now()}-${Math.floor(Math.random() * 1e6)}`;
-          const code = `S${String(get().profiles.length + 1).padStart(3, "0")}`;
+          const code = cleanCode(wanted ?? "") || `S${String(get().profiles.length + 1).padStart(3, "0")}`;
           const p: Profile = {
             id, code, nickname, ageBand, currentLesson: 1, xp: 0, completed: [], stars: {}, heartReads: {},
-            daysPlayed: [], skills: emptySkills(), activity: [], placementLesson: null, createdAt: Date.now(),
+            daysPlayed: [], skills: emptySkills(), activity: [], placementLesson: null, createdAt: Date.now(), lessonDates: {},
           };
           set({ profiles: [...get().profiles, p], activeId: id });
           return id;
@@ -97,6 +103,8 @@ export const useProfiles = create<ProfilesState>()(
           const first = !p.completed.includes(lesson);
           return {
             completed: first ? [...p.completed, lesson] : p.completed,
+            lessonDates: first ? { ...(p.lessonDates ?? {}), [lesson]: today() } : p.lessonDates,
+            daysPlayed: p.daysPlayed.includes(today()) ? p.daysPlayed : [...p.daysPlayed, today()],
             xp: first ? p.xp + xpForLesson(lesson) : p.xp,
             currentLesson: lesson === p.currentLesson ? Math.min(lesson + 1, 128) : p.currentLesson,
           };

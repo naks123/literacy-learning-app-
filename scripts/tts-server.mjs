@@ -14,13 +14,15 @@ const VOICE = process.env.TTS_VOICE || "Samantha";
 const CACHE = join(tmpdir(), "litlabs-tts");
 mkdirSync(CACHE, { recursive: true });
 
-function render(text, slow) {
-  const rate = slow ? "140" : "170";
-  const file = join(CACHE, createHash("sha1").update(`${VOICE}|${rate}|${text}`).digest("hex") + ".wav");
+function render(text, slow, kid) {
+  const rate = slow ? "150" : "180";
+  // [[pbas]] raises the base pitch so Pip sounds brighter and more playful.
+  const said = kid ? `[[pbas 58]] ${text}` : ` ${text}`;
+  const file = join(CACHE, createHash("sha1").update(`${VOICE}|${rate}|${said}`).digest("hex") + ".wav");
   if (existsSync(file)) return Promise.resolve(file);
   return new Promise((resolve, reject) => {
     // execFile (no shell); leading space stops text that starts with "-" being read as a flag.
-    execFile("say", ["-v", VOICE, "-r", rate, "-o", file, "--file-format=WAVE", "--data-format=LEI16@22050", ` ${text}`], (err) =>
+    execFile("say", ["-v", VOICE, "-r", rate, "-o", file, "--file-format=WAVE", "--data-format=LEI16@22050", said], (err) =>
       err ? reject(err) : resolve(file));
   });
 }
@@ -32,7 +34,7 @@ createServer(async (req, res) => {
   const text = (url.searchParams.get("text") ?? "").slice(0, 400).trim();
   if (url.pathname !== "/tts" || !text) { res.statusCode = 400; res.end("text required"); return; }
   try {
-    const file = await render(text, url.searchParams.get("slow") === "1");
+    const file = await render(text, url.searchParams.get("slow") === "1", url.searchParams.get("kid") === "1");
     res.setHeader("Content-Type", "audio/wav");
     res.setHeader("Cache-Control", "public, max-age=86400");
     res.end(readFileSync(file));

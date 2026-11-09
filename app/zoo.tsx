@@ -32,7 +32,7 @@ export default function Zoo() {
             <Squish key={t.level} label={unlocked ? t.name : "Not met yet"} disabled={!unlocked}
               onPress={() => { sfx("correct"); say(`${t.name} helped you with ${t.literacyStage.toLowerCase()}. They are the ${t.badgeName}!`); }}
               style={[styles.card, { width: 250 * s, alignItems: "center", padding: 18 * s, borderRadius: 32 * s, gap: 10 * s,
-                borderStyle: unlocked ? "solid" : "dashed", borderWidth: isCurrent ? 4 : 2, borderColor: isCurrent ? gold.fill : surface.line, backgroundColor: unlocked ? surface.card : "transparent" }]}>
+                borderStyle: unlocked ? "solid" : "dashed", borderWidth: isCurrent ? 4 : 2, borderColor: isCurrent ? gold.fill : surface.line, backgroundColor: unlocked ? surface.card : "#FFFFFFAA" }]}>
               <AvatarBadge level={t.level} size={170 * s} silhouette={!unlocked} bob={isCurrent} />
               <Text style={{ fontFamily: font.uiBold, fontSize: 26 * s, color: unlocked ? ink.base : "transparent", textAlign: "center" }}>{tierShortName(t.level)}</Text>
               {isCurrent && <View style={{ position: "absolute", right: 14 * s, top: 14 * s }}><MaterialCommunityIcons name="heart-circle" size={40 * s} color={gold.stroke} /></View>}

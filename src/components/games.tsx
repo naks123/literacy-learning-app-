@@ -10,7 +10,7 @@ import { STROKES, toleranceFor, type Pt } from "../lib/curriculum/strokes";
 import { useProfiles, type Skill } from "../store/profiles";
 import { font, gold, heart, ink, readingSize, role, surface } from "../theme/tokens";
 import type { BlendRound, BuildWord, HeartWord, LessonGame, SoundRound } from "../types/curriculum";
-import { BigButton, CheckBadge, ContinueButton, Sparkles, styles, useScale, useWobble, type PipMood } from "./kit";
+import { BigButton, CheckBadge, ContinueButton, Sparkles, styles, usePop, useScale, useWobble, type PipMood } from "./kit";
 
 export type Talk = (line: string, mood?: PipMood, speech?: (string | { text: string; pauseMs?: number })[]) => void;
 
@@ -50,11 +50,13 @@ function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey }: { stat
     const t = setTimeout(() => setFlash(false), 700);
     return () => clearTimeout(t);
   }, [wobbleKey]); // eslint-disable-line react-hooks/exhaustive-deps
-  const bc = flash ? role.focus.stroke : state === "correct" ? role.success.stroke : state === "glow" ? role.action.stroke : surface.line;
+  const bc = flash ? role.focus.stroke : state === "correct" ? role.success.stroke : state === "glow" ? role.action.stroke : "#BFD6FF";
+  const pop = usePop();
   return (
-    <Animated.View style={{ transform: [{ translateX: x }], opacity: state === "faded" ? 0.4 : 1 }}>
+    <Animated.View style={{ transform: [{ translateX: x }, { scale: pop }], opacity: state === "faded" ? 0.4 : 1 }}>
       <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress}
-        style={[styles.card, { width: w, height: h, borderRadius: 30, alignItems: "center", justifyContent: "center", borderWidth: state === "rest" && !flash ? 2 : 6, borderColor: bc }]}>
+        style={[styles.card, { width: w, height: h, borderRadius: 30, alignItems: "center", justifyContent: "center", borderWidth: state === "rest" && !flash ? 4 : 6, borderBottomWidth: 10, borderColor: bc,
+          backgroundColor: state === "correct" ? "#EAFBEA" : state === "glow" ? "#EAF2FF" : "#FFFFFF" }]}>
         {children}
       </Pressable>
       {state === "correct" && <><CheckBadge d={Math.min(w, h) * 0.24} /><Sparkles d={w} /></>}
@@ -366,8 +368,9 @@ function Tile({ g, used, wiggle, wobbleKey, onPress, size: T }: { g: string; use
   return (
     <Animated.View style={{ transform: [{ translateX: x }], opacity: used ? 0.25 : 1 }}>
       <Pressable accessibilityRole="button" accessibilityLabel={g} disabled={used} onPress={onPress}
-        style={[styles.card, { minWidth: T, height: T * 1.05, paddingHorizontal: 12, borderRadius: 26, alignItems: "center", justifyContent: "center", borderBottomWidth: 7, borderColor: wiggle ? role.focus.stroke : surface.line }]}>
-        <Text style={{ fontFamily: font.read, fontSize: T * 0.62, color: ink.base }}>{g}</Text>
+        style={[styles.card, { minWidth: T, height: T * 1.05, paddingHorizontal: 12, borderRadius: 26, alignItems: "center", justifyContent: "center", borderWidth: 4, borderBottomWidth: 10,
+          backgroundColor: "#FFF3C4", borderColor: wiggle ? role.action.stroke : "#F2B93B" }]}>
+        <Text style={{ fontFamily: font.readBold, fontSize: T * 0.62, color: ink.base }}>{g}</Text>
       </Pressable>
     </Animated.View>
   );

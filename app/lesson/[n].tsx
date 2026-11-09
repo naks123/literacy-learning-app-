@@ -2,13 +2,14 @@ import { Redirect, router, useLocalSearchParams } from "expo-router";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Text, View } from "react-native";
 import { BuildIt, Bubbles, HearIt, HeartCard, PictureTap, Tracer, mouthCueFor, type Talk } from "../../src/components/games";
-import { AvatarBadge, BigButton, ContinueButton, GameChip, IconSquare, Pip, Screen, StarRow, TopBar, styles, tierShortName, useScale, type IconName, type PipMood } from "../../src/components/kit";
+import { AvatarBadge, BigButton, Confetti, ContinueButton, GameChip, IconSquare, Pip, Screen, StarRow, TopBar, styles, tierShortName, useScale, type IconName, type PipMood } from "../../src/components/kit";
 import { phonemeText, say, sfx, stopAll } from "../../src/lib/audio/audio";
 import { STROKES } from "../../src/lib/curriculum/strokes";
 import { HEART_WORDS, game, heartWordsFor, lesson, picture } from "../../src/lib/curriculum/data";
 import { TIERS, completesTier, tierForLesson } from "../../src/lib/progression/xp";
 import { useActive, useProfiles, type GameKey } from "../../src/store/profiles";
-import { font, ink, type Role } from "../../src/theme/tokens";
+import { candy, font, ink, type Role } from "../../src/theme/tokens";
+import { MaterialCommunityIcons } from "@expo/vector-icons";
 
 type Step =
   | { kind: "intro" } | { kind: "hear" } | { kind: "trace"; letter: string } | { kind: "build"; i: number }
@@ -31,11 +32,13 @@ export default function LessonScreen() {
   const hearts = heartWordsFor(num);
   const knownHearts = useMemo(() => new Set(HEART_WORDS.filter((h) => h.lessonIntroduced <= num).map((h) => h.word.toLowerCase())), [num]);
 
+  // Kept short on purpose: teachers saw kids tire out with many games in a row.
+  // One trace, one build and at most two heart words per lesson.
   const steps: Step[] = useMemo(() => [
     { kind: "intro" }, { kind: "hear" },
-    ...cfg.game2TraceBuild.traceLetters.filter((c) => STROKES[c]).map((letter) => ({ kind: "trace" as const, letter })),
-    ...cfg.game2TraceBuild.buildWords.map((_, i) => ({ kind: "build" as const, i })),
-    ...hearts.map((_, i) => ({ kind: "heart" as const, i })),
+    ...cfg.game2TraceBuild.traceLetters.filter((c) => STROKES[c]).slice(0, 1).map((letter) => ({ kind: "trace" as const, letter })),
+    ...cfg.game2TraceBuild.buildWords.slice(0, 1).map((_, i) => ({ kind: "build" as const, i })),
+    ...hearts.slice(0, 2).map((_, i) => ({ kind: "heart" as const, i })),
     { kind: "bubbles" }, { kind: "done" },
   ], [cfg, hearts]);
 
@@ -96,8 +99,13 @@ export default function LessonScreen() {
           <IconSquare icon="home-outline" label="Back to the path. Your stars are saved!" onPress={() => { stopAll(); router.replace("/home"); }} />
           {step.kind !== "done" && <><GameChip icon={icon} r={r} /><View style={{ marginLeft: 16 * s }}><StarRow filled={(p.stars[num] ?? []).length} /></View></>}
         </>}
-        center={step.kind !== "done" ? <View style={[styles.row, { gap: 8 }]}>
-          {[0, 1, 2].map((k) => <View key={k} style={{ width: 22 * s, height: 22 * s, borderRadius: 11 * s, borderWidth: 3, borderColor: k < gameIdx ? "#2E6B3A" : k === gameIdx ? "#0B5E95" : "#E4DCCD", backgroundColor: k < gameIdx ? "#DDF3DF" : "transparent", borderStyle: k > gameIdx ? "dashed" : "solid" }} />)}
+        center={step.kind !== "done" ? <View style={[styles.row, { gap: 6 * s, backgroundColor: "#fff", padding: 8 * s, borderRadius: 999, borderWidth: 3, borderBottomWidth: 6, borderColor: "#F1DDB8" }]}>
+          {[0, 1, 2].map((k) => (
+            <View key={k} style={[styles.circle, { width: 70 * s, height: 30 * s, backgroundColor: k < gameIdx ? candy.success : k === gameIdx ? candy.action : "#EFE6D3" }]}>
+              {k < gameIdx && <MaterialCommunityIcons name="star" size={22 * s} color="#FFE066" />}
+              {k === gameIdx && <MaterialCommunityIcons name="paw" size={20 * s} color="#fff" />}
+            </View>
+          ))}
         </View> : undefined}
         onSpeak={() => say(...lastSpeech.current)}
       />
@@ -127,6 +135,7 @@ export default function LessonScreen() {
         : <PictureTap cfg={cfg.game3Bubbles} phoneme={l.phoneme} talk={talk} onDone={next} />)}
       {step.kind === "done" && (
         <View style={{ flex: 1, paddingLeft: 480 * s, gap: 40 * s, paddingTop: 20 * s }}>
+          <Confetti />
           <StarRow filled={3} big />
           <View style={[styles.row, { gap: 20 * s }]}>
             <AvatarBadge level={tier.level} size={150 * s} bob />
@@ -134,6 +143,7 @@ export default function LessonScreen() {
           </View>
           <View style={[styles.row, { gap: 20 * s, flexWrap: "wrap" }]}>
             <BigButton label="Play again" icon="restart" onPress={() => setIdx(0)} />
+            <BigButton label="My sounds" icon="trophy-outline" r="focus" onPress={() => router.replace("/sounds")} />
             <BigButton label="Back to the path" icon="home-outline" r="success" onPress={() => router.replace("/home")} />
           </View>
         </View>

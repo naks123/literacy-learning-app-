@@ -12,7 +12,11 @@ let speaking = false;
 let token = 0;
 
 function rate() {
-  return useSettings.getState().slowVoice ? 0.75 : 0.9;
+  return useSettings.getState().slowVoice ? 0.8 : 0.98;
+}
+/** A brighter, higher pitch makes device voices sound friendlier and more playful to kids. */
+function pitch() {
+  return useSettings.getState().playfulVoice === false ? 1.0 : 1.25;
 }
 
 // ---------- voice choice ----------
@@ -20,8 +24,8 @@ function rate() {
 // (Zarvox, Bubbles...), which sound robotic or creepy to kids. Grown-ups can override in settings.
 export interface VoiceOption { id: string; name: string }
 const PREFERRED = [
-  /natural|neural|online/i, /premium|enhanced/i, /^google us english/i,
-  /\b(ava|samantha|allison|susan|zoe|joelle|nicky|aria|jenny|emma|michelle)\b/i,
+  /\b(ana|jenny|aria|emma)\b.*(natural|neural|online)/i, /natural|neural|online/i, /premium|enhanced/i,
+  /\b(ava|samantha|allison|susan|zoe|joelle|nicky|aria|jenny|emma|michelle)\b/i, /^google us english/i,
 ];
 const NOVELTY = /albert|bad news|bahh|bells|boing|bubbles|cellos|deranged|good news|hysterical|jester|junior|organ|superstar|trinoids|whisper|wobble|zarvox|fred|ralph|kathy|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley/i;
 let voices: VoiceOption[] = [];
@@ -57,7 +61,7 @@ function next(t: number) {
   const done = () => { setTimeout(() => next(t), item.pauseMs ?? 120); };
   if (Platform.OS === "web") { speakWeb(item.text, done); return; }
   Speech.speak(item.text, {
-    language: "en-US", rate: rate(), pitch: 1.0, voice: currentVoice(),
+    language: "en-US", rate: rate(), pitch: pitch(), voice: currentVoice(),
     onDone: done,
     onError: () => next(t),
     onStopped: () => undefined,
@@ -76,7 +80,7 @@ function speakWeb(text: string, done: () => void) {
   const u = new g.SpeechSynthesisUtterance(text);
   u.lang = "en-US";
   u.rate = rate();
-  u.pitch = 1.0;
+  u.pitch = pitch();
   const id = currentVoice();
   const v = id ? synth.getVoices().find((x) => x.voiceURI === id) : undefined;
   if (v) u.voice = v;
@@ -119,7 +123,7 @@ function playClip(text: string, done: () => void) {
   const g = globalThis as unknown as { Audio?: new (src: string) => { play: () => Promise<void>; pause: () => void; onended: (() => void) | null; onerror: (() => void) | null }; location?: { protocol: string; hostname: string } };
   if (!g.Audio || !g.location) { done(); return; }
   const base = `${g.location.protocol}//${g.location.hostname}:8082`;
-  const a = new g.Audio(`${base}/tts?text=${encodeURIComponent(text)}${useSettings.getState().slowVoice ? "&slow=1" : ""}`);
+  const a = new g.Audio(`${base}/tts?text=${encodeURIComponent(text)}${useSettings.getState().slowVoice ? "&slow=1" : ""}${useSettings.getState().playfulVoice === false ? "" : "&kid=1"}`);
   clip = a;
   let over = false;
   const end = () => { if (!over) { over = true; if (clip === a) clip = null; done(); } };
