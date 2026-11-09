@@ -184,6 +184,7 @@ export function ContinueButton({ onPress }: { onPress: () => void }) {
           <MaterialCommunityIcons name="arrow-right-bold" size={84 * s} color="#fff" />
         </Squish>
       </Animated.View>
+      <TapHint delay={5000} size={d * 0.55} at={{ left: -d * 0.25, bottom: -d * 0.3 }} />
     </Animated.View>
   );
 }
@@ -202,6 +203,52 @@ export function BigButton({ label, icon, r = "action", onPress, quiet, disabled 
       {icon && <MaterialCommunityIcons name={icon} size={36 * s} color={quiet ? candy[r] : fg} style={{ marginRight: 12 * s }} />}
       <Text style={{ fontFamily: font.uiBold, fontSize: 30 * s, color: fg }}>{label}</Text>
     </Squish>
+  );
+}
+
+/**
+ * A pointing hand that appears after a pause and taps toward the thing to press.
+ * Pre-readers can't read "tap here", so this shows them. Place inside a relatively positioned wrapper.
+ */
+export function TapHint({ delay = 4000, size: d = 70, at = { right: -10, bottom: -40 } }: { delay?: number; size?: number; at?: ViewStyle }) {
+  const calm = useSettings((st) => st.calmMode);
+  const [show, setShow] = useState(false);
+  const tap = useRef(new Animated.Value(0)).current;
+  useEffect(() => { const t = setTimeout(() => setShow(true), delay); return () => clearTimeout(t); }, [delay]);
+  useEffect(() => {
+    if (!show || calm) return;
+    const l = Animated.loop(Animated.sequence([
+      Animated.timing(tap, { toValue: 1, duration: 350, easing: Easing.out(Easing.quad), useNativeDriver: false }),
+      Animated.timing(tap, { toValue: 0, duration: 450, easing: Easing.in(Easing.quad), useNativeDriver: false }),
+      Animated.delay(250),
+    ]));
+    l.start();
+    return () => l.stop();
+  }, [show, calm, tap]);
+  if (!show) return null;
+  return (
+    <Animated.View pointerEvents="none" style={[{ position: "absolute", zIndex: 30 }, at, {
+      transform: [{ translateY: tap.interpolate({ inputRange: [0, 1], outputRange: [0, -d * 0.3] }) }, { translateX: tap.interpolate({ inputRange: [0, 1], outputRange: [0, -d * 0.15] }) }] }]}>
+      <Text style={{ fontSize: d, transform: [{ rotate: "-20deg" }], textShadowColor: "#0006", textShadowRadius: 6, textShadowOffset: { width: 0, height: 3 } }}>👆</Text>
+    </Animated.View>
+  );
+}
+
+/** Big round picture button. Says its name out loud, so kids who can't read know what it is. */
+export function RoundButton({ icon, label, r = "action", onPress, d: dIn = 120, hint, emoji }: { icon?: IconName; emoji?: string; label: string; r?: Role; onPress: () => void; d?: number; hint?: number }) {
+  const s = useScale();
+  const d = dIn * s;
+  const fg = r === "focus" ? ink.base : "#fff";
+  return (
+    <View style={{ alignItems: "center", gap: 6 * s }}>
+      <View>
+        <Squish label={label} onPress={() => { say(label); onPress(); }} style={[styles.circle, candyStyle(candy[r], 9 * s), { width: d, height: d }]}>
+          {emoji ? <Text style={{ fontSize: d * 0.5 }}>{emoji}</Text> : icon ? <MaterialCommunityIcons name={icon} size={d * 0.55} color={fg} /> : null}
+        </Squish>
+        {hint !== undefined && <TapHint delay={hint} size={d * 0.55} at={{ right: -d * 0.25, bottom: -d * 0.35 }} />}
+      </View>
+      <Text style={{ fontFamily: font.uiBold, fontSize: Math.max(18, d * 0.18), color: ink.base, textShadowColor: "#fff", textShadowRadius: 6 }}>{label}</Text>
+    </View>
   );
 }
 

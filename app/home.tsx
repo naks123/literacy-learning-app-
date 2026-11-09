@@ -1,22 +1,15 @@
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { Redirect, router } from "expo-router";
 import { useEffect, useState } from "react";
-import { Animated, Easing, Text, View, useWindowDimensions } from "react-native";
+import { Animated, Easing, Pressable, Text, View, useWindowDimensions } from "react-native";
 import Svg, { Path } from "react-native-svg";
 import { GrownUpGate } from "../src/components/Gate";
-import { AvatarBadge, PawRow, Pip, Squish, StarRow, TopBar, Screen, styles, tierShortName, useScale, type IconName } from "../src/components/kit";
-import { say } from "../src/lib/audio/audio";
+import { AvatarBadge, PawRow, Pip, RoundButton, Squish, TopBar, Screen, styles, tierShortName, useScale } from "../src/components/kit";
+import { say, stopAll } from "../src/lib/audio/audio";
 import { TIERS, tierForLesson } from "../src/lib/progression/xp";
 import { useActive } from "../src/store/profiles";
 import { useSettings } from "../src/store/settings";
-import { candy, font, ink, role, shade, type Role } from "../src/theme/tokens";
-
-const ACTIVITIES: { key: string; label: string; icon: IconName; r: Role; star: "hearIt" | "trace" | "bubbles" }[] = [
-  { key: "hear", label: "Hear It", icon: "ear-hearing", r: "sound", star: "hearIt" },
-  { key: "trace", label: "Trace It", icon: "pencil", r: "action", star: "trace" },
-  { key: "build", label: "Build It", icon: "puzzle", r: "focus", star: "trace" },
-  { key: "bubbles", label: "Word Bubbles", icon: "chat-processing", r: "success", star: "bubbles" },
-];
+import { candy, shade } from "../src/theme/tokens";
 
 export default function Home() {
   const p = useActive();
@@ -31,8 +24,8 @@ export default function Home() {
   const next = TIERS[tier.level] ?? null;
   const stopsLeft = tier.endingLesson - lessonN + 1;
   const line = next
-    ? `Hi, friend! Tap the paw to play. ${stopsLeft} more to meet ${tierShortName(next.level)}!`
-    : "Hi, friend! Tap the paw to play. You are a super reader!";
+    ? `Hi, friend! Tap the big green button to play! ${stopsLeft} more to meet a new friend!`
+    : "Hi, friend! Tap the big green button to play! You are a super reader!";
 
   useEffect(() => { if (p) say(line); }, [line, p]);
   useEffect(() => {
@@ -47,14 +40,13 @@ export default function Home() {
 
   if (!p) return <Redirect href="/" />;
 
-  const stars = p.stars[lessonN] ?? [];
   const weekDays = p.daysPlayed.filter((d) => Date.now() - new Date(d).getTime() < 7 * 864e5).length;
 
   // Path: a window of up to 6 stops ending at the next friend.
   const first = Math.max(tier.startingLesson, Math.min(lessonN - 2, tier.endingLesson - 5));
   const stops = Array.from({ length: Math.min(6, tier.endingLesson - first + 1) }, (_, i) => first + i);
-  const mapW = Math.max(520, width - 560 * s);
-  const mapH = 400 * s;
+  const mapW = Math.max(520, width - 80 * s);
+  const mapH = 330 * s;
   const n = stops.length + 1;
   const pos = (i: number) => ({ x: (mapW * (i + 0.6)) / (n + 0.2), y: mapH * (0.5 + 0.22 * Math.sin(i * 1.3 + 0.6)) });
   const pathD = Array.from({ length: n }, (_, i) => pos(i)).map((pt, i) => `${i ? "L" : "M"}${pt.x},${pt.y}`).join(" ");
@@ -62,34 +54,16 @@ export default function Home() {
   return (
     <Screen>
       <TopBar
-        left={<View style={{ marginLeft: 420 * s }}><StarRow filled={stars.length} /></View>}
-        center={<Squish label="Grown-ups" onPress={() => setGate(true)} style={[styles.pill, styles.row, { paddingHorizontal: 22 * s, paddingVertical: 12 * s, gap: 8 * s }]}>
-          <MaterialCommunityIcons name="account-circle-outline" size={26 * s} color={ink.base} />
-          <Text style={{ fontFamily: font.ui, fontSize: 20 * s, color: ink.base }}>Grown-ups</Text>
-        </Squish>}
+        left={<View style={[styles.row, { gap: 16 * s }]}>
+          <Squish label={tierShortName(tier.level)} onPress={() => say(`I'm ${tierShortName(tier.level)}! ${next ? `${stopsLeft} more to meet a new friend!` : "We did it!"}`)}>
+            <AvatarBadge level={tier.level} size={110 * s} bob />
+          </Squish>
+          <PawRow filled={weekDays} />
+        </View>}
         onSpeak={() => say(line)}
       />
-      {/* left column: my zoo friend */}
-      <View style={{ position: "absolute", left: 40 * s, top: 24 * s, width: 340 * s, gap: 14 * s, alignItems: "flex-start" }}>
-        <View style={[styles.row, { gap: 14 * s }]}>
-          <AvatarBadge level={tier.level} size={130 * s} bob />
-          <View style={{ gap: 6 * s, flex: 1 }}>
-            <Text style={{ fontFamily: font.uiBold, fontSize: 34 * s, color: ink.base }}>{tierShortName(tier.level)}</Text>
-          </View>
-        </View>
-        <PawRow filled={weekDays} />
-        <View style={[styles.row, { gap: 10 * s }]}>
-          {([["My Zoo", "binoculars", "success", "/zoo"], ["My Sounds", "trophy", "focus", "/sounds"]] as const).map(([label, icon, r, href]) => (
-            <Squish key={label} label={label} onPress={() => router.push(href)} style={[styles.row, { gap: 6 * s, paddingHorizontal: 14 * s, paddingVertical: 10 * s, borderRadius: 999,
-              backgroundColor: candy[r], borderWidth: 3, borderColor: shade(candy[r], -0.22), borderBottomWidth: 7 * s }]}>
-              <MaterialCommunityIcons name={icon} size={30 * s} color={r === "focus" ? ink.base : "#fff"} />
-              <Text style={{ fontFamily: font.uiBold, fontSize: 21 * s, color: r === "focus" ? ink.base : "#fff" }}>{label}</Text>
-            </Squish>
-          ))}
-        </View>
-      </View>
-      {/* path map: a winding road over the hills */}
-      <View style={{ position: "absolute", left: 420 * s, right: 40 * s, top: 150 * s, height: mapH }}>
+      {/* the road: each stop is a lesson; the bouncing paw is today */}
+      <View style={{ position: "absolute", left: 40 * s, right: 40 * s, top: 150 * s, height: mapH }}>
         <Svg width={mapW} height={mapH} style={{ position: "absolute" }}>
           <Path d={pathD} stroke="#C98B4B" strokeWidth={46 * s} strokeLinecap="round" strokeLinejoin="round" fill="none" />
           <Path d={pathD} stroke="#F2C48D" strokeWidth={36 * s} strokeLinecap="round" strokeLinejoin="round" fill="none" />
@@ -99,47 +73,46 @@ export default function Home() {
           const pt = pos(i);
           const done = p.completed.includes(l);
           const cur = l === lessonN;
-          const d = (cur ? 124 : 82) * s;
-          const fill = done ? candy.success : cur ? tier.themeColor : "#FFFFFF";
+          const d = (cur ? 120 : 80) * s;
+          const fill = done ? candy.success : cur ? candy.action : "#FFFFFF";
           const node = (
             <View style={[styles.circle, { width: d, height: d, backgroundColor: fill, borderWidth: 4 * s, borderBottomWidth: 9 * s, borderColor: done || cur ? shade(fill, -0.25) : "#E2D4B8" }]}>
-              {done ? <MaterialCommunityIcons name="star" size={d * 0.55} color="#FFE066" />
+              {done ? <MaterialCommunityIcons name="star" size={d * 0.6} color="#FFE066" />
                 : cur ? <MaterialCommunityIcons name="paw" size={d * 0.55} color="#fff" />
-                : <Text style={{ fontFamily: font.uiBold, fontSize: d * 0.36, color: "#C9B795" }}>{i + 1}</Text>}
+                : <MaterialCommunityIcons name="lock" size={d * 0.4} color="#D9C9A8" />}
             </View>
           );
           return (
             <Animated.View key={l} style={{ position: "absolute", left: pt.x - d / 2, top: pt.y - d / 2, transform: cur ? [{ scale: pulse }] : [] }}>
-              {cur && <View style={[styles.circle, { position: "absolute", top: -50 * s, left: d / 2 - 52 * s, width: 104 * s, height: 44 * s, backgroundColor: candy.sound, borderBottomWidth: 5 * s, borderColor: shade(candy.sound, -0.25) }]}>
-                <Text style={{ fontFamily: font.uiBold, fontSize: 24 * s, color: "#fff" }}>Play!</Text>
-              </View>}
-              {done || cur ? <Squish label={cur ? "Play" : `Lesson stop ${i + 1}`} onPress={() => router.push(`/lesson/${l}`)}>{node}</Squish> : node}
+              {done || cur
+                ? <Squish label={cur ? "Play" : "Play again"} onPress={() => { stopAll(); router.push(`/lesson/${l}`); }}>{node}</Squish>
+                : <Squish label="Not yet" onPress={() => say("Not yet! Keep playing to get here.")}>{node}</Squish>}
             </Animated.View>
           );
         })}
         {(() => {
           const pt = pos(n - 1);
-          const d = 150 * s;
-          return <View style={{ position: "absolute", left: pt.x - d / 2, top: pt.y - d / 2 }}>{next ? <AvatarBadge level={next.level} size={d} silhouette /> : <Text style={{ fontSize: d * 0.6 }}>🏆</Text>}</View>;
+          const d = 140 * s;
+          return (
+            <View style={{ position: "absolute", left: pt.x - d / 2, top: pt.y - d / 2 }}>
+              {next
+                ? <Squish label="A new friend" onPress={() => say(`A new friend is waiting here! ${stopsLeft} more to go!`)}><AvatarBadge level={next.level} size={d} silhouette /></Squish>
+                : <Text style={{ fontSize: d * 0.6 }}>🏆</Text>}
+            </View>
+          );
         })()}
       </View>
-      {/* activity tiles */}
-      <View style={[styles.row, { position: "absolute", left: 480 * s, right: 40 * s, bottom: 28 * s, gap: 18 * s }]}>
-        {ACTIVITIES.map((a) => {
-          const c = candy[a.r];
-          const fg = a.r === "focus" ? ink.base : "#fff";
-          return (
-            <Squish key={a.key} label={a.label} onPress={() => router.push(`/lesson/${lessonN}`)}
-              style={{ flex: 1, minWidth: 150 * s, borderRadius: 30 * s, padding: 14 * s, alignItems: "center", gap: 6 * s, backgroundColor: c, borderWidth: 3, borderColor: shade(c, -0.22), borderBottomWidth: 9 * s }}>
-              <View style={[styles.circle, { width: 96 * s, height: 96 * s, backgroundColor: "#ffffff33" }]}>
-                <MaterialCommunityIcons name={a.icon} size={60 * s} color={fg} />
-              </View>
-              <Text style={{ fontFamily: font.uiBold, fontSize: 22 * s, color: fg }}>{a.label}</Text>
-              {stars.includes(a.star) && <View style={{ position: "absolute", top: 8 * s, right: 8 * s }}><MaterialCommunityIcons name="star-circle" size={38 * s} color="#FFE066" /></View>}
-            </Squish>
-          );
-        })}
+      {/* one big obvious Play, plus two picture buttons */}
+      <View style={[styles.row, { position: "absolute", right: 60 * s, bottom: 30 * s, gap: 34 * s, alignItems: "flex-end" }]}>
+        <RoundButton icon="binoculars" label="My Zoo" r="focus" d={110} onPress={() => router.push("/zoo")} />
+        <RoundButton icon="trophy" label="My Sounds" r="sound" d={110} onPress={() => router.push("/sounds")} />
+        <RoundButton icon="play" label="Play!" r="success" d={190} hint={3500} onPress={() => router.push(`/lesson/${lessonN}`)} />
       </View>
+      {/* grown-ups: small and quiet so kids don't go there */}
+      <Pressable accessibilityRole="button" accessibilityLabel="Grown-ups" onPress={() => setGate(true)}
+        style={[styles.circle, { position: "absolute", left: 470 * s, bottom: 18 * s, width: 44, height: 44, backgroundColor: "#ffffff99" }]}>
+        <MaterialCommunityIcons name="lock-outline" size={22} color="#8A8A9A" />
+      </Pressable>
       <Pip line={line} mood="waving" />
       <GrownUpGate visible={gate} onCancel={() => setGate(false)} onPass={() => { setGate(false); router.push("/grownups"); }} />
     </Screen>

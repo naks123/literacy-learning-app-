@@ -1,9 +1,9 @@
 import { Redirect, router, useLocalSearchParams } from "expo-router";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Text, View } from "react-native";
+import { Platform, Text, View } from "react-native";
 import { BuildIt, Bubbles, HearIt, HeartCard, PictureTap, Tracer, mouthCueFor, type Talk } from "../../src/components/games";
-import { AvatarBadge, BigButton, Confetti, ContinueButton, GameChip, IconSquare, Pip, Screen, StarRow, TopBar, styles, tierShortName, useScale, type IconName, type PipMood } from "../../src/components/kit";
-import { phonemeText, say, sfx, stopAll } from "../../src/lib/audio/audio";
+import { AvatarBadge, BigButton, Confetti, RoundButton, ContinueButton, GameChip, IconSquare, Pip, Screen, StarRow, TopBar, styles, tierShortName, useScale, type IconName, type PipMood } from "../../src/components/kit";
+import { isSpeaking, phonemeText, say, sfx, stopAll } from "../../src/lib/audio/audio";
 import { STROKES } from "../../src/lib/curriculum/strokes";
 import { HEART_WORDS, game, heartWordsFor, lesson, picture } from "../../src/lib/curriculum/data";
 import { TIERS, completesTier, tierForLesson } from "../../src/lib/progression/xp";
@@ -54,6 +54,17 @@ export default function LessonScreen() {
   };
 
   useEffect(() => () => stopAll(), []);
+
+  // If a child stops touching the screen for a while, Pip repeats the instruction.
+  useEffect(() => {
+    if (Platform.OS !== "web" || step.kind === "done") return;
+    const w = globalThis as unknown as { addEventListener: (t: string, f: () => void) => void; removeEventListener: (t: string, f: () => void) => void };
+    let t: ReturnType<typeof setTimeout>;
+    const arm = () => { clearTimeout(t); t = setTimeout(() => { if (!isSpeaking()) say(...lastSpeech.current); arm(); }, 12000); };
+    w.addEventListener("pointerdown", arm);
+    arm();
+    return () => { clearTimeout(t); w.removeEventListener("pointerdown", arm); };
+  }, [step.kind]);
 
   const complete = (g: GameKey) => useProfiles.getState().completeGame(num, g);
   const next = () => {
@@ -141,10 +152,10 @@ export default function LessonScreen() {
             <AvatarBadge level={tier.level} size={150 * s} bob />
             {TIERS[tier.level] && <AvatarBadge level={tier.level + 1} size={120 * s} silhouette />}
           </View>
-          <View style={[styles.row, { gap: 20 * s, flexWrap: "wrap" }]}>
-            <BigButton label="Play again" icon="restart" onPress={() => setIdx(0)} />
-            <BigButton label="My sounds" icon="trophy-outline" r="focus" onPress={() => router.replace("/sounds")} />
-            <BigButton label="Back to the path" icon="home-outline" r="success" onPress={() => router.replace("/home")} />
+          <View style={[styles.row, { gap: 34 * s, alignItems: "flex-end" }]}>
+            <RoundButton icon="restart" label="Again" r="action" d={110} onPress={() => setIdx(0)} />
+            <RoundButton icon="trophy" label="My Sounds" r="sound" d={110} onPress={() => router.replace("/sounds")} />
+            <RoundButton icon="home" label="Go on!" r="success" d={170} hint={4000} onPress={() => router.replace("/home")} />
           </View>
         </View>
       )}
