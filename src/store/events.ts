@@ -3,6 +3,7 @@ import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
 import { lastSpeechEndedAt } from "../lib/audio/audio";
 import { uuid } from "../lib/progress/id";
+import { localDate } from "../lib/progress/metrics";
 import type { Activity, AttemptEvent, LevelChange, SessionEvent, TargetKind } from "../lib/progress/types";
 import { useProfiles } from "./profiles";
 
@@ -107,4 +108,18 @@ export function eventsFor(studentId: string, st: Pick<EventsState, "attempts" | 
     sessions: st.sessions.filter((s) => s.studentId === studentId),
     levelChanges: st.levelChanges.filter((l) => l.studentId === studentId),
   };
+}
+
+/** Days a student played: session days plus older days recorded before the event log existed. */
+export function daysFor(p: { id: string; daysPlayed: string[] }, st: Pick<EventsState, "sessions"> = useEvents.getState()): string[] {
+  const fromSessions = st.sessions.filter((s) => s.studentId === p.id).map((s) => localDate(s.startedAt));
+  return [...new Set([...p.daysPlayed, ...fromSessions])].sort();
+}
+
+/** How many of this week's school days (Mon to Fri) the student played. */
+export function schoolDaysThisWeek(days: string[], now = Date.now()): number {
+  const today = new Date(now);
+  const monday = new Date(today.getFullYear(), today.getMonth(), today.getDate() - ((today.getDay() + 6) % 7));
+  const week = new Set(Array.from({ length: 5 }, (_, i) => localDate(new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + i).getTime())));
+  return days.filter((d) => week.has(d)).length;
 }

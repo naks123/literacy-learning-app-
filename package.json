@@ -1,5 +1,5 @@
 {
-  "name": "lit-labs",
+  "name": "readnest",
   "version": "0.1.0",
   "main": "expo-router/entry",
   "private": true,
@@ -13,7 +13,10 @@
     "lint": "expo lint",
     "test": "jest",
     "tts": "node scripts/tts-server.mjs",
-    "demo": "node scripts/tts-server.mjs & expo start --web"
+    "demo": "node scripts/tts-server.mjs & expo start --web",
+    "audio:manifest": "tsx scripts/build-audio-manifest.ts",
+    "audio:render": "tsx scripts/render-audio.ts",
+    "audio:report": "tsx scripts/build-audio-manifest.ts"
   },
   "dependencies": {
     "@expo-google-fonts/andika": "^0.4.1",

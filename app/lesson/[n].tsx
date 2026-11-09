@@ -7,6 +7,7 @@ import { isSpeaking, phonemeText, say, sfx, stopAll } from "../../src/lib/audio/
 import { STROKES } from "../../src/lib/curriculum/strokes";
 import { HEART_WORDS, game, heartWordsFor, lesson, picture } from "../../src/lib/curriculum/data";
 import { TIERS, completesTier, tierForLesson } from "../../src/lib/progression/xp";
+import { LINES } from "../../src/content/lines";
 import { endSession, markPrompt, startSession } from "../../src/store/events";
 import { useActive, useProfiles, type GameKey } from "../../src/store/profiles";
 import { candy, font, ink, type Role } from "../../src/theme/tokens";
@@ -91,14 +92,14 @@ export default function LessonScreen() {
       const g = l.targetGraphemes[0];
       const ph = phonemeText(l.phoneme);
       const cue = mouthCueFor(l.phoneme);
-      if (g) talk(`This is ${g.replace(/^-|_/g, " ").trim()}. It says ${ph}. ${ph}! ${cue ?? ""}`, "pointing");
-      else talk("Today we are reading words! Let's go!", "waving");
+      if (g) talk(`${LINES.thisLetterSays} ${ph}! ${cue ?? ""}`, "pointing", [LINES.thisLetterSays, ph, ph, ...(cue ? [cue] : [])].map((t) => ({ text: t, pauseMs: 200 })));
+      else talk(LINES.wordsToday, "waving");
     }
     if (step.kind === "done") {
       sfx("levelUp");
       const nextTier = TIERS[tier.level];
       const left = tier.endingLesson - num;
-      talk(nextTier && left > 0 ? `You did it! ${left} more ${left === 1 ? "stop" : "stops"} until you meet ${tierShortName(nextTier.level)}!` : "You did it! Amazing reading!", "cheering");
+      talk(nextTier && left > 0 ? `${LINES.youDidIt} ${LINES.moreToFriend}` : LINES.youDidIt, "cheering", nextTier && left > 0 ? [LINES.youDidIt, LINES.moreToFriend] : [LINES.youDidIt]);
     }
   }, [idx]); // eslint-disable-line react-hooks/exhaustive-deps
 

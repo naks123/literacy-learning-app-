@@ -2,17 +2,19 @@ import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { Redirect, router } from "expo-router";
 import { useEffect, useState } from "react";
 import { Animated, Easing, Pressable, Text, View, useWindowDimensions } from "react-native";
-import Svg, { Path } from "react-native-svg";
+import Svg, { Circle, G, Path } from "react-native-svg";
 import { GrownUpGate } from "../src/components/Gate";
-import { AvatarBadge, PawRow, Pip, RoundButton, Squish, TopBar, Screen, styles, tierShortName, useScale } from "../src/components/kit";
+import { AvatarBadge, PawRow, Pip, RoundButton, Squish, TopBar, Screen, inked, styles, tierShortName, useScale } from "../src/components/kit";
 import { say, stopAll } from "../src/lib/audio/audio";
 import { TIERS, tierForLesson } from "../src/lib/progression/xp";
+import { daysFor, schoolDaysThisWeek, useEvents } from "../src/store/events";
 import { useActive } from "../src/store/profiles";
 import { useSettings } from "../src/store/settings";
-import { candy, shade } from "../src/theme/tokens";
+import { paper } from "../src/theme/tokens";
 
 export default function Home() {
   const p = useActive();
+  const sessions = useEvents((e) => e.sessions);
   const s = useScale();
   const { width } = useWindowDimensions();
   const calm = useSettings((st) => st.calmMode);
@@ -40,7 +42,7 @@ export default function Home() {
 
   if (!p) return <Redirect href="/" />;
 
-  const weekDays = p.daysPlayed.filter((d) => Date.now() - new Date(d).getTime() < 7 * 864e5).length;
+  const weekDays = schoolDaysThisWeek(daysFor(p, { sessions }));
 
   // Path: a window of up to 6 stops ending at the next friend.
   const first = Math.max(tier.startingLesson, Math.min(lessonN - 2, tier.endingLesson - 5));
@@ -65,25 +67,46 @@ export default function Home() {
       {/* the road: each stop is a lesson; the bouncing paw is today */}
       <View style={{ position: "absolute", left: 40 * s, right: 40 * s, top: 150 * s, height: mapH }}>
         <Svg width={mapW} height={mapH} style={{ position: "absolute" }}>
-          <Path d={pathD} stroke="#C98B4B" strokeWidth={46 * s} strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          <Path d={pathD} stroke="#F2C48D" strokeWidth={36 * s} strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          <Path d={pathD} stroke="#fff" strokeOpacity={0.8} strokeWidth={5 * s} strokeDasharray={`${14 * s} ${18 * s}`} strokeLinecap="round" fill="none" />
+          {/* a drawn branch: ink outline under bark, then leaves between stops */}
+          <Path d={pathD} stroke={paper.ink} strokeWidth={34 * s} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+          <Path d={pathD} stroke="#B98A57" strokeWidth={26 * s} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+          <Path d={pathD} stroke="#8A6034" strokeWidth={3 * s} strokeDasharray={`${22 * s} ${30 * s}`} strokeLinecap="round" fill="none" transform={`translate(0 ${-5 * s})`} />
+          {Array.from({ length: n - 1 }, (_, i) => {
+            const a1 = pos(i); const a2 = pos(i + 1);
+            const mx = (a1.x + a2.x) / 2; const my = (a1.y + a2.y) / 2;
+            const up = i % 2 === 0;
+            return (
+              <G key={i} transform={`translate(${mx} ${my + (up ? -18 : 18) * s}) rotate(${up ? -35 : 145}) scale(${s})`}>
+                <Path d="M0 0 Q14 -16 34 0 Q14 16 0 0 Z" fill={i % 3 === 0 ? paper.leaf : paper.teal} stroke={paper.ink} strokeWidth={3} strokeLinejoin="round" />
+                <Path d="M2 0 L28 0" stroke={paper.ink} strokeWidth={2} />
+              </G>
+            );
+          })}
         </Svg>
         {stops.map((l, i) => {
           const pt = pos(i);
           const done = p.completed.includes(l);
           const cur = l === lessonN;
-          const d = (cur ? 120 : 80) * s;
-          const fill = done ? candy.success : cur ? candy.action : "#FFFFFF";
-          const node = (
-            <View style={[styles.circle, { width: d, height: d, backgroundColor: fill, borderWidth: 4 * s, borderBottomWidth: 9 * s, borderColor: done || cur ? shade(fill, -0.25) : "#E2D4B8" }]}>
-              {done ? <MaterialCommunityIcons name="star" size={d * 0.6} color="#FFE066" />
-                : cur ? <MaterialCommunityIcons name="paw" size={d * 0.55} color="#fff" />
-                : <MaterialCommunityIcons name="lock" size={d * 0.4} color="#D9C9A8" />}
+          const d = (cur ? 124 : 78) * s;
+          const node = done ? (
+            <View style={[styles.circle, inked(paper.leaf, 5 * s), { width: d, height: d }]}>
+              <MaterialCommunityIcons name="star" size={d * 0.62} color={paper.ink} />
+            </View>
+          ) : cur ? (
+            <View style={[styles.circle, inked(paper.mustard, 6 * s), { width: d, height: d }]}>
+              <Svg width={d * 0.62} height={d * 0.74} viewBox="0 0 50 60">
+                <Path d="M25 3 Q46 6 46 36 Q46 57 25 57 Q4 57 4 36 Q4 6 25 3 Z" fill={paper.cream} stroke={paper.ink} strokeWidth={3.5} />
+                <Circle cx={18} cy={26} r={4} fill={paper.sky} /><Circle cx={32} cy={40} r={5} fill={paper.blush} /><Circle cx={30} cy={18} r={3} fill={paper.leaf} />
+              </Svg>
+            </View>
+          ) : (
+            <View style={[styles.circle, { width: d, height: d, backgroundColor: paper.card, borderWidth: 3, borderStyle: "dashed", borderColor: paper.inkFaint }]}>
+              <MaterialCommunityIcons name="lock" size={d * 0.38} color={paper.inkFaint} />
             </View>
           );
           return (
-            <Animated.View key={l} style={{ position: "absolute", left: pt.x - d / 2, top: pt.y - d / 2, transform: cur ? [{ scale: pulse }] : [] }}>
+            <Animated.View key={l} style={{ position: "absolute", left: pt.x - d / 2, top: pt.y - d / 2,
+              transform: cur ? [{ rotate: pulse.interpolate({ inputRange: [1, 1.12], outputRange: ["-8deg", "8deg"] }) }] : [] }}>
               {done || cur
                 ? <Squish label={cur ? "Play" : "Play again"} onPress={() => { stopAll(); router.push(`/lesson/${l}`); }}>{node}</Squish>
                 : <Squish label="Not yet" onPress={() => say("Not yet! Keep playing to get here.")}>{node}</Squish>}
@@ -110,8 +133,8 @@ export default function Home() {
       </View>
       {/* grown-ups: small and quiet so kids don't go there */}
       <Pressable accessibilityRole="button" accessibilityLabel="Grown-ups" onPress={() => setGate(true)}
-        style={[styles.circle, { position: "absolute", left: 470 * s, bottom: 18 * s, width: 44, height: 44, backgroundColor: "#ffffff99" }]}>
-        <MaterialCommunityIcons name="lock-outline" size={22} color="#8A8A9A" />
+        style={[styles.circle, { position: "absolute", left: 470 * s, bottom: 18 * s, width: 44, height: 44, borderWidth: 2, borderColor: paper.line }]}>
+        <MaterialCommunityIcons name="lock-outline" size={22} color={paper.inkFaint} />
       </Pressable>
       <Pip line={line} mood="waving" />
       <GrownUpGate visible={gate} onCancel={() => setGate(false)} onPass={() => { setGate(false); router.push("/grownups"); }} />

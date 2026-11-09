@@ -7,17 +7,17 @@ import { cleanWord, picture } from "../lib/curriculum/data";
 import { DEFAULT_PHONEMES, PHONEME_INFO } from "../lib/curriculum/phonemes";
 import { segment } from "../lib/curriculum/segment";
 import { STROKES, toleranceFor, type Pt } from "../lib/curriculum/strokes";
+import { LINES, PRAISE, RETRY, fresh } from "../content/lines";
 import { logAttempt } from "../store/events";
 import { useProfiles, type Skill } from "../store/profiles";
-import { font, gold, heart, ink, readingSize, role, surface } from "../theme/tokens";
+import { font, gold, handCorners, heart, ink, paper, readingSize, role, surface } from "../theme/tokens";
 import type { BlendRound, BuildWord, HeartWord, LessonGame, SoundRound } from "../types/curriculum";
-import { BigButton, CheckBadge, ContinueButton, Sparkles, styles, usePop, useScale, useWobble, type PipMood } from "./kit";
+import { BigButton, CheckBadge, ContinueButton, Sparkles, inked, styles, usePop, useScale, useWobble, type PipMood } from "./kit";
 
 export type Talk = (line: string, mood?: PipMood, speech?: (string | { text: string; pauseMs?: number })[]) => void;
 
-const PRAISE = ["You got it!", "Yes!", "Super listening!", "Wow, great job!", "You're a reading star!"];
-const TRY = ["So close! Let's listen again.", "Hmm, let's try that one more time.", "Good try! Listen again."];
-const pick = (a: string[], i: number) => a[i % a.length];
+/** Say a line built from pieces. Each piece maps to its own audio clip (see src/content/lines.ts). */
+const pieces = (talk: Talk, mood: PipMood, ...parts: string[]) => talk(parts.join(" "), mood, parts.map((t) => ({ text: t, pauseMs: 90 })));
 const hash = (str: string) => [...str].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7);
 /** Deterministic Fisher-Yates seeded from a string (same lesson, same order). */
 const stableShuffle = <T,>(arr: T[], seed: string) => {
@@ -51,13 +51,13 @@ function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey }: { stat
     const t = setTimeout(() => setFlash(false), 700);
     return () => clearTimeout(t);
   }, [wobbleKey]); // eslint-disable-line react-hooks/exhaustive-deps
-  const bc = flash ? role.focus.stroke : state === "correct" ? role.success.stroke : state === "glow" ? role.action.stroke : "#BFD6FF";
   const pop = usePop();
+  const fill = flash ? paper.mustard : state === "correct" ? role.success.fill : state === "glow" ? role.action.fill : paper.card;
   return (
     <Animated.View style={{ transform: [{ translateX: x }, { scale: pop }], opacity: state === "faded" ? 0.4 : 1 }}>
       <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress}
-        style={[styles.card, { width: w, height: h, borderRadius: 30, alignItems: "center", justifyContent: "center", borderWidth: state === "rest" && !flash ? 4 : 6, borderBottomWidth: 10, borderColor: bc,
-          backgroundColor: state === "correct" ? "#EAFBEA" : state === "glow" ? "#EAF2FF" : "#FFFFFF" }]}>
+        style={[inked(fill, state === "correct" ? 2 : 6), handCorners(26), { width: w, height: h, alignItems: "center", justifyContent: "center", borderWidth: state === "rest" && !flash ? 3 : 5,
+          transform: [{ translateY: state === "correct" ? 4 : 0 }] }]}>
         {children}
       </Pressable>
       {state === "correct" && <><CheckBadge d={Math.min(w, h) * 0.24} /><Sparkles d={w} /></>}
@@ -88,11 +88,11 @@ export function HearIt({ cfg, talk, onDone }: { cfg: LessonGame; talk: Talk; onD
   const prompt = () => {
     if (round.kind === "sound") {
       const p = phonemeText(round.r.phoneme);
-      talk(`Listen! ${p}. Tap the one that says ${p}.`, "listening");
+      pieces(talk, "listening", LINES.listen, p, LINES.tapTheOneThatSays, p);
     } else {
       const tiles = segment(round.r.target);
-      talk(`Listen: ${tiles.map((t) => t.g).join("... ")}... ${round.r.target}! Which picture is ${round.r.target}?`, "listening",
-        [...soundItOut(round.r.target, tiles.map((t) => t.p)), `Which one is ${round.r.target}?`]);
+      talk(`${LINES.listenColon} ${round.r.target}. ${LINES.whichPictureIs}`, "listening",
+        [LINES.listenColon, ...soundItOut(round.r.target, tiles.map((t) => t.p)), LINES.whichPictureIs]);
     }
   };
   useEffect(() => { setMisses(0); setSolved(false); prompt(); }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -104,7 +104,8 @@ export function HearIt({ cfg, talk, onDone }: { cfg: LessonGame; talk: Talk; onD
       setSolved(true);
       record(round.kind === "sound" ? "letterSounds" : "blending", misses === 0);
       logAttempt({ activity: round.kind === "sound" ? "letterSounds" : "pictureMatch", target: answer, targetKind: round.kind === "sound" ? "grapheme" : "word", correct: true, attempt: misses + 1 });
-      talk(round.kind === "sound" ? pick(PRAISE, i) : `${pick(PRAISE, i)} That's ${round.r.target}!`, "cheering");
+      if (round.kind === "sound") pieces(talk, "cheering", fresh(PRAISE));
+      else pieces(talk, "cheering", fresh(PRAISE), LINES.thatIs, round.r.target);
       if (i === rounds.length - 1) useProfiles.getState().log("letterSounds", `Hear It: ${misses === 0 ? "first try" : "after a little help"} on ${answer}`);
     } else {
       sfx("tryAgain");
@@ -113,8 +114,8 @@ export function HearIt({ cfg, talk, onDone }: { cfg: LessonGame; talk: Talk; onD
       setMisses(misses + 1);
       if (round.kind === "sound") {
         const op = DEFAULT_PHONEMES[o] ?? `/${o}/`;
-        talk(`Hmm, that one says ${phonemeText(op)}. Listen again: ${phonemeText(round.r.phoneme)}.`, "thinking");
-      } else talk(`${pick(TRY, misses)} ${round.r.target}.`, "thinking");
+        pieces(talk, "thinking", LINES.thatOneSays, phonemeText(op), LINES.listenAgain, phonemeText(round.r.phoneme));
+      } else pieces(talk, "thinking", fresh(RETRY), round.r.target);
     }
   };
 
@@ -164,7 +165,7 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
   const donePts = strokes.slice(0, strokeIdx).reduce((a, x) => a + x.length, 0) + progress;
 
   useEffect(() => {
-    talk(`Let's trace ${letter}! Start at the green dot and follow the arrow.`, "pointing");
+    talk(LINES.traceStart, "pointing");
   }, [letter]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const reset = () => { st.current = { strokeIdx: 0, progress: 0 }; setStrokeIdx(0); setProgress(0); setInkLines([]); cur.current = []; setDone(false); };
@@ -174,7 +175,7 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
     sfx("correct");
     record("handwriting", true);
     logAttempt({ activity: "tracing", target: letter, targetKind: "grapheme", correct: true, attempt: 1 });
-    talk(`You traced ${letter}!`, "cheering");
+    pieces(talk, "cheering", LINES.tracedIt, fresh(PRAISE));
   };
 
   const lastU = useRef<Pt | null>(null);
@@ -220,7 +221,7 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
       setStrokeIdx(ni);
       setProgress(0);
       if (ni >= strokes.length) finish();
-      else talk("Great! Now the next line.", "cheering");
+      else talk(LINES.nextLine, "cheering");
     }
   };
 
@@ -239,7 +240,7 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
     <View style={{ flex: 1, flexDirection: "row", paddingLeft: 480 * s, paddingTop: 10 * s, gap: 32 * s }}>
       <View
         ref={boxRef} onLayout={measure}
-        style={[styles.card, noSelect, { width: B, height: B, borderRadius: 40 * s }]}
+        style={[inked(paper.card, 6), handCorners(36 * s), noSelect, { width: B, height: B }]}
         onStartShouldSetResponder={() => { measure(); return true; }} onMoveShouldSetResponder={() => true}
         onResponderGrant={(e) => move(e, true)} onResponderMove={(e) => move(e)} onResponderRelease={() => { cur.current = []; lastU.current = null; }}
       >
@@ -287,7 +288,7 @@ export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone:
   const [wob, setWob] = useState<Record<number, number>>({});
   const doneW = filled.length === target.length;
   const word = w.word;
-  const intro = () => talk(`Build ${word}!`, "listening", [`Build ${word}!`]);
+  const intro = () => pieces(talk, "listening", LINES.letsBuild, word);
 
   useEffect(() => { setFilled([]); setMisses(0); intro(); }, [word]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -312,16 +313,16 @@ export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone:
         record("spelling", misses === 0);
         logAttempt({ activity: "wordBuilder", target: word, targetKind: "word", correct: misses === 0, attempt: 1 });
         useProfiles.getState().log("spelling", `Built "${word}"${misses ? " after the sound-by-sound hint" : " on the first try"}`);
-        talk(`You built ${word}! ${w.tiles.map((t) => t.g).join("... ")}. ${word}!`, "cheering", soundItOut(word, w.tiles.map((t) => t.p)));
+        talk(`${LINES.youBuilt} ${word}!`, "cheering", [LINES.youBuilt, ...soundItOut(word, w.tiles.map((t) => t.p))]);
       }
     } else {
       sfx("tryAgain");
       setWob({ ...wob, [pi]: (wob[pi] ?? 0) + 1 });
       const m = misses + 1;
       setMisses(m);
-      if (m === 1) talk("So close! Tap the light bulb if you want help.", "thinking");
+      if (m === 1) talk(LINES.hintBulb, "thinking");
       else if (m === 2) hint();
-      else talk("Look for the wiggly one!", "pointing");
+      else talk(LINES.lookWiggly, "pointing");
     }
   };
 
@@ -373,8 +374,7 @@ function Tile({ g, used, wiggle, wobbleKey, onPress, size: T }: { g: string; use
   return (
     <Animated.View style={{ transform: [{ translateX: x }], opacity: used ? 0.25 : 1 }}>
       <Pressable accessibilityRole="button" accessibilityLabel={g} disabled={used} onPress={onPress}
-        style={[styles.card, { minWidth: T, height: T * 1.05, paddingHorizontal: 12, borderRadius: 26, alignItems: "center", justifyContent: "center", borderWidth: 4, borderBottomWidth: 10,
-          backgroundColor: "#FFF3C4", borderColor: wiggle ? role.action.stroke : "#F2B93B" }]}>
+        style={[inked(wiggle ? paper.sky : paper.cream, 6), handCorners(22), { minWidth: T, height: T * 1.05, paddingHorizontal: 12, alignItems: "center", justifyContent: "center" }]}>
         <Text style={{ fontFamily: font.readBold, fontSize: T * 0.62, color: ink.base }}>{g}</Text>
       </Pressable>
     </Animated.View>
@@ -389,9 +389,9 @@ export function HeartCard({ hw, currentLesson, color, talk, onDone }: { hw: Hear
   const inHeart = (i: number) => !graduated && hw.heartSpans.some(([a, b]) => i >= a && i < b);
   useEffect(() => {
     setFlipped(false);
-    if (graduated) talk(`${hw.word}! Now you can sound it out!`, "cheering");
-    else talk(`This is a heart word: ${hw.word}. Some of it is tricky, so we learn it by heart. ${heartNote(hw.irregularPhoneme)}`, "pointing",
-      [`This is a heart word. ${hw.word}.`, "We know some of these sounds.", "This part is tricky, so we learn it by heart.", hw.word]);
+    if (graduated) pieces(talk, "cheering", hw.word, LINES.heartGraduated);
+    else talk(`${LINES.heartIntro} ${hw.word}. ${LINES.heartWhy} ${heartNote(hw.irregularPhoneme)}`, "pointing",
+      [LINES.heartIntro, hw.word, LINES.heartWhy, hw.word].map((t) => ({ text: t, pauseMs: 150 })));
   }, [hw.wordId]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <View style={{ flex: 1, paddingLeft: 480 * s, paddingTop: 20 * s, paddingRight: 40 * s, gap: 24 * s }}>
@@ -433,7 +433,7 @@ export function Bubbles({ cfg, heartWords, talk, onDone }: { cfg: Extract<Lesson
   const pics = [...new Set(words.map((w) => picture(w)).filter(Boolean))].slice(0, 4).join(" ");
 
   useEffect(() => {
-    talk(`Listen: ${cfg.tokens.join("... ")} Build the sentence!`, "listening", [...cfg.tokens.map((t) => ({ text: t, pauseMs: 250 })), "Build the sentence!"]);
+    talk(`${LINES.listenColon} ${cfg.sentence} ${LINES.buildSentence}`, "listening", [LINES.listenColon, cfg.sentence, LINES.buildSentence]);
   }, [cfg.sentence]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const readAloud = () => {
@@ -454,14 +454,14 @@ export function Bubbles({ cfg, heartWords, talk, onDone }: { cfg: Extract<Lesson
         record("sentences", misses === 0);
         logAttempt({ activity: "sentenceBuilder", target: cfg.sentence, targetKind: "sentence", correct: misses === 0, attempt: 1 });
         useProfiles.getState().log("sentences", `Built the sentence "${cfg.sentence}"`);
-        talk(`You built it! ${cfg.sentence}`, "cheering");
+        talk(`${LINES.builtSentence} ${cfg.sentence}`, "cheering", [LINES.builtSentence]);
         setTimeout(readAloud, 900);
-      } else talk("What comes next?", "listening", [cfg.tokens.slice(0, nf.length).join(" "), "What comes next?"]);
+      } else talk(LINES.whatNext, "listening", [...cfg.tokens.slice(0, nf.length).map((t) => ({ text: t, pauseMs: 120 })), LINES.whatNext]);
     } else {
       sfx("tryAgain");
       setMisses(misses + 1);
       setWob({ ...wob, [pi]: (wob[pi] ?? 0) + 1 });
-      talk(`So close! Listen: ${cfg.tokens.slice(0, filled.length + 1).join("... ")}`, "thinking", cfg.tokens.slice(0, filled.length + 1).map((t) => ({ text: t, pauseMs: 250 })));
+      talk(`${LINES.soCloseListen} ${cfg.tokens.slice(0, filled.length + 1).join("... ")}`, "thinking", [LINES.soCloseListen, ...cfg.tokens.slice(0, filled.length + 1).map((t) => ({ text: t, pauseMs: 250 }))]);
     }
   };
 
@@ -511,7 +511,7 @@ export function PictureTap({ cfg, phoneme, talk, onDone }: { cfg: Extract<Lesson
   const [wob, setWob] = useState<Record<string, number>>({});
   const sound = phonemeText(phoneme);
   const all = found.length === cfg.matches.length;
-  useEffect(() => { talk(`Tap everything that starts with ${sound}!`, "listening"); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { pieces(talk, "listening", LINES.tapStartsWith, sound); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <View style={{ flex: 1 }}>
       <View style={[styles.row, { flexWrap: "wrap", gap: 26 * s, paddingLeft: 480 * s, paddingRight: 40 * s, paddingTop: 30 * s }]}>
@@ -523,11 +523,12 @@ export function PictureTap({ cfg, phoneme, talk, onDone }: { cfg: Extract<Lesson
               if (cfg.matches.includes(w)) {
                 sfx("correct"); record("letterSounds", true); logAttempt({ activity: "pictureMatch", target: w, targetKind: "word", correct: true, attempt: 1 });
                 const nf = [...found, w]; setFound(nf);
-                talk(nf.length === cfg.matches.length ? `Yes! ${cfg.matches.join(", ")}. They all start with ${sound}!` : `Yes! ${w} starts with ${sound}!`, "cheering");
+                if (nf.length === cfg.matches.length) pieces(talk, "cheering", fresh(PRAISE), ...cfg.matches, LINES.theyAllStartWith, sound);
+                else pieces(talk, "cheering", fresh(PRAISE), w, LINES.startsWith, sound);
               } else {
                 sfx("tryAgain"); setWob({ ...wob, [w]: (wob[w] ?? 0) + 1 });
                 logAttempt({ activity: "pictureMatch", target: w, targetKind: "word", correct: false, attempt: 1 });
-                talk(`That's ${w}. Listen for ${sound}.`, "thinking");
+                pieces(talk, "thinking", LINES.thatIs, w, LINES.listenFor, sound);
               }
             }}>
             <Text style={{ fontSize: 110 * s }}>{picture(w) ?? "❓"}</Text>

@@ -1,10 +1,16 @@
 import * as Speech from "expo-speech";
 import { Platform } from "react-native";
-import { PHONEME_INFO } from "../curriculum/phonemes";
+import rendered from "../../../data/audio/rendered.json";
+import { clipKey } from "./clipKey";
 import { useSettings } from "../../store/settings";
 
-// Audio manager: one queue so lines never overlap. Uses TTS until recorded clips exist
-// (see docs/AUDIO_RECORDING_GUIDE.md). TODO(team): swap phoneme TTS for recorded clips.
+// Audio manager: one queue so lines never overlap.
+// Order of preference for each piece: a rendered or recorded file (data/audio/rendered.json,
+// files in public/audio/), then the device voice. Run npm run audio:render to make files.
+const CLIPS = rendered as Record<string, string>;
+const AUDIO_BASE = `${process.env.EXPO_BASE_URL ?? ""}/audio/`;
+/** The audio file for this exact line, if one has been rendered or recorded. */
+export const clipFor = (text: string): string | undefined => CLIPS[clipKey(text)];
 
 type Item = { text: string; pauseMs?: number };
 let queue: Item[] = [];
@@ -62,6 +68,8 @@ function next(t: number) {
   speaking = true;
   if (!item.text) { setTimeout(() => next(t), item.pauseMs ?? 350); return; }
   const done = () => { setTimeout(() => next(t), item.pauseMs ?? 120); };
+  const file = Platform.OS === "web" ? clipFor(item.text) : undefined;
+  if (file) { playUrl(AUDIO_BASE + file, done, () => speakWeb(item.text, done)); return; }
   if (Platform.OS === "web") { speakWeb(item.text, done); return; }
   Speech.speak(item.text, {
     language: "en-US", rate: rate(), pitch: pitch(), voice: currentVoice(),
@@ -123,16 +131,25 @@ function speakWeb(text: string, done: () => void) {
 let synthStuck = false;
 let clip: { pause: () => void } | null = null;
 function playClip(text: string, done: () => void) {
-  const g = globalThis as unknown as { Audio?: new (src: string) => { play: () => Promise<void>; pause: () => void; onended: (() => void) | null; onerror: (() => void) | null }; location?: { protocol: string; hostname: string } };
-  if (!g.Audio || !g.location) { done(); return; }
+  const g = globalThis as unknown as { location?: { protocol: string; hostname: string } };
+  if (!g.location) { done(); return; }
   const base = `${g.location.protocol}//${g.location.hostname}:8082`;
-  const a = new g.Audio(`${base}/tts?text=${encodeURIComponent(text)}${useSettings.getState().slowVoice ? "&slow=1" : ""}${useSettings.getState().playfulVoice === false ? "" : "&kid=1"}`);
+  playUrl(`${base}/tts?text=${encodeURIComponent(text)}${useSettings.getState().slowVoice ? "&slow=1" : ""}${useSettings.getState().playfulVoice === false ? "" : "&kid=1"}`, done,
+    () => { console.warn("[speech] audio backup unavailable; start it with npm run tts"); done(); });
+}
+
+/** Play an audio file through HTML audio (web). Calls onFail if the file can't load. */
+function playUrl(url: string, done: () => void, onFail: () => void) {
+  const g = globalThis as unknown as { Audio?: new (src: string) => { play: () => Promise<void>; pause: () => void; playbackRate: number; onended: (() => void) | null; onerror: (() => void) | null } };
+  if (!g.Audio) { onFail(); return; }
+  const a = new g.Audio(url);
+  if (useSettings.getState().slowVoice && url.startsWith(AUDIO_BASE)) a.playbackRate = 0.85;
   clip = a;
   let over = false;
-  const end = () => { if (!over) { over = true; if (clip === a) clip = null; done(); } };
-  a.onended = end;
-  a.onerror = () => { console.warn("[speech] audio backup unavailable; start it with npm run tts"); end(); };
-  a.play().catch(() => { needsUnlock = true; end(); });
+  const end = (fn: () => void) => { if (!over) { over = true; if (clip === a) clip = null; fn(); } };
+  a.onended = () => end(done);
+  a.onerror = () => end(onFail);
+  a.play().catch(() => { needsUnlock = true; end(done); });
 }
 
 let needsUnlock = false;
@@ -168,11 +185,8 @@ export function say(...lines: (string | Item)[]) {
 
 export const isSpeaking = () => speaking;
 
-/** Spoken stand-in for a phoneme like "/sh/". */
-export function phonemeText(p: string): string {
-  const clean = p.replace(/\s*\([^)]*\)/g, "").trim();
-  return PHONEME_INFO[clean]?.sayAs ?? clean.replace(/\//g, " ").normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
-}
+export { phonemeText } from "./phonemeText";
+import { phonemeText } from "./phonemeText";
 
 /** "bus... b... u... s... bus!" with gaps between sounds. */
 export function soundItOut(word: string, phonemes: string[]): Item[] {
