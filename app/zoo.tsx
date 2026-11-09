@@ -2,13 +2,14 @@ import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { Redirect, router } from "expo-router";
 import { useEffect } from "react";
 import { ScrollView, Text, View } from "react-native";
-import { AvatarBadge, IconSquare, Pip, Screen, Squish, TopBar, styles, tierShortName, useScale } from "../src/components/kit";
+import { AvatarBadge, IconSquare, Pip, Screen, Squish, TopBar, inked, styles, tierShortName, useScale } from "../src/components/kit";
+import { LINES } from "../src/content/lines";
 import { say, sfx } from "../src/lib/audio/audio";
 import { TIERS, tierForLesson } from "../src/lib/progression/xp";
 import { useActive } from "../src/store/profiles";
-import { font, gold, ink, role, surface } from "../src/theme/tokens";
+import { font, handCorners, paper } from "../src/theme/tokens";
 
-const LINE = "These are your zoo friends! Tap a friend to say hi.";
+const LINE = LINES.zooHello;
 
 export default function Zoo() {
   const p = useActive();
@@ -21,21 +22,24 @@ export default function Zoo() {
     <Screen>
       <TopBar onSpeak={() => say(LINE)} left={<View style={[styles.row, { gap: 16 * s }]}>
         <IconSquare icon="home-outline" label="Home" onPress={() => router.back()} />
-        <MaterialCommunityIcons name="binoculars" size={50 * s} color={role.success.stroke} />
-        <Text style={{ fontFamily: font.uiBold, fontSize: 56 * s, color: ink.base }}>My Zoo</Text>
+        <View style={[inked(paper.leaf, 4), handCorners(18 * s), { paddingHorizontal: 18 * s, paddingVertical: 6 * s, transform: [{ rotate: "2deg" }] }]}>
+          <Text style={{ fontFamily: font.uiBold, fontSize: 40 * s, color: paper.ink }}>My Zoo</Text>
+        </View>
       </View>} />
-      <ScrollView contentContainerStyle={[styles.row, { flexWrap: "wrap", gap: 22 * s, paddingLeft: 480 * s, paddingRight: 40 * s, paddingVertical: 24 * s }]}>
-        {TIERS.map((t) => {
+      <ScrollView contentContainerStyle={[styles.row, { flexWrap: "wrap", gap: 24 * s, paddingLeft: 470 * s, paddingRight: 40 * s, paddingVertical: 24 * s }]}>
+        {TIERS.map((t, i) => {
           const unlocked = t.level <= current;
           const isCurrent = t.level === current;
           return (
-            <Squish key={t.level} label={unlocked ? t.name : "Not met yet"} disabled={!unlocked}
-              onPress={() => { sfx("correct"); say(`${t.name} helped you with ${t.literacyStage.toLowerCase()}. They are the ${t.badgeName}!`); }}
-              style={[styles.card, { width: 250 * s, alignItems: "center", padding: 18 * s, borderRadius: 32 * s, gap: 10 * s,
-                borderStyle: unlocked ? "solid" : "dashed", borderWidth: isCurrent ? 4 : 2, borderColor: isCurrent ? gold.fill : surface.line, backgroundColor: unlocked ? surface.card : "#FFFFFFAA" }]}>
-              <AvatarBadge level={t.level} size={170 * s} silhouette={!unlocked} bob={isCurrent} />
-              <Text style={{ fontFamily: font.uiBold, fontSize: 26 * s, color: unlocked ? ink.base : "transparent", textAlign: "center" }}>{tierShortName(t.level)}</Text>
-              {isCurrent && <View style={{ position: "absolute", right: 14 * s, top: 14 * s }}><MaterialCommunityIcons name="heart-circle" size={40 * s} color={gold.stroke} /></View>}
+            <Squish key={t.level} label={unlocked ? t.name : "Not met yet"}
+              onPress={() => { if (unlocked) { sfx("correct"); say(`Hi! I'm ${tierShortName(t.level)}!`); } else say(LINES.notYet); }}
+              style={[unlocked ? inked(isCurrent ? paper.cream : paper.card, isCurrent ? 7 : 5) : { borderWidth: 3, borderStyle: "dashed", borderColor: paper.inkFaint },
+                handCorners(26 * s), { width: 230 * s, alignItems: "center", padding: 16 * s, gap: 10 * s, transform: [{ rotate: `${((i * 29) % 7) - 3}deg` }] }]}>
+              <AvatarBadge level={t.level} size={150 * s} silhouette={!unlocked} bob={isCurrent} />
+              <Text style={{ fontFamily: font.uiBold, fontSize: 24 * s, color: unlocked ? paper.ink : "transparent", textAlign: "center" }}>{tierShortName(t.level)}</Text>
+              {isCurrent && <View style={[styles.circle, inked(paper.tomato, 3), { position: "absolute", right: -12 * s, top: -12 * s, width: 46 * s, height: 46 * s }]}>
+                <MaterialCommunityIcons name="heart" size={26 * s} color={paper.ink} />
+              </View>}
             </Squish>
           );
         })}

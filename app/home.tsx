@@ -7,6 +7,7 @@ import { GrownUpGate } from "../src/components/Gate";
 import { AvatarBadge, PawRow, Pip, RoundButton, Squish, TopBar, Screen, inked, styles, tierShortName, useScale } from "../src/components/kit";
 import { say, stopAll } from "../src/lib/audio/audio";
 import { TIERS, tierForLesson } from "../src/lib/progression/xp";
+import { LINES } from "../src/content/lines";
 import { daysFor, schoolDaysThisWeek, useEvents } from "../src/store/events";
 import { useActive } from "../src/store/profiles";
 import { useSettings } from "../src/store/settings";
@@ -25,11 +26,10 @@ export default function Home() {
   const tier = tierForLesson(lessonN);
   const next = TIERS[tier.level] ?? null;
   const stopsLeft = tier.endingLesson - lessonN + 1;
-  const line = next
-    ? `Hi, friend! Tap the big green button to play! ${stopsLeft} more to meet a new friend!`
-    : "Hi, friend! Tap the big green button to play! You are a super reader!";
+  const line = next ? `${LINES.homeHello} ${LINES.moreToFriend}` : `${LINES.homeHello} ${LINES.superReader}`;
+  const speech = next ? [LINES.homeHello, LINES.moreToFriend] : [LINES.homeHello, LINES.superReader];
 
-  useEffect(() => { if (p) say(line); }, [line, p]);
+  useEffect(() => { if (p) say(...speech); }, [line, p]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (calm) return;
     const loop = Animated.loop(Animated.sequence([
@@ -62,7 +62,7 @@ export default function Home() {
           </Squish>
           <PawRow filled={weekDays} />
         </View>}
-        onSpeak={() => say(line)}
+        onSpeak={() => say(...speech)}
       />
       {/* the road: each stop is a lesson; the bouncing paw is today */}
       <View style={{ position: "absolute", left: 40 * s, right: 40 * s, top: 150 * s, height: mapH }}>
@@ -109,7 +109,7 @@ export default function Home() {
               transform: cur ? [{ rotate: pulse.interpolate({ inputRange: [1, 1.12], outputRange: ["-8deg", "8deg"] }) }] : [] }}>
               {done || cur
                 ? <Squish label={cur ? "Play" : "Play again"} onPress={() => { stopAll(); router.push(`/lesson/${l}`); }}>{node}</Squish>
-                : <Squish label="Not yet" onPress={() => say("Not yet! Keep playing to get here.")}>{node}</Squish>}
+                : <Squish label="Not yet" onPress={() => say(LINES.notYet)}>{node}</Squish>}
             </Animated.View>
           );
         })}
@@ -128,7 +128,7 @@ export default function Home() {
       {/* one big obvious Play, plus two picture buttons */}
       <View style={[styles.row, { position: "absolute", right: 60 * s, bottom: 30 * s, gap: 34 * s, alignItems: "flex-end" }]}>
         <RoundButton icon="binoculars" label="My Zoo" r="focus" d={110} onPress={() => router.push("/zoo")} />
-        <RoundButton icon="trophy" label="My Sounds" r="sound" d={110} onPress={() => router.push("/sounds")} />
+        <RoundButton icon="sticker-emoji" label="Stickers" r="sound" d={110} onPress={() => router.push("/sounds")} />
         <RoundButton icon="play" label="Play!" r="success" d={190} hint={3500} onPress={() => router.push(`/lesson/${lessonN}`)} />
       </View>
       {/* grown-ups: small and quiet so kids don't go there */}
@@ -136,7 +136,7 @@ export default function Home() {
         style={[styles.circle, { position: "absolute", left: 470 * s, bottom: 18 * s, width: 44, height: 44, borderWidth: 2, borderColor: paper.line }]}>
         <MaterialCommunityIcons name="lock-outline" size={22} color={paper.inkFaint} />
       </Pressable>
-      <Pip line={line} mood="waving" />
+      <Pip line={line} mood="waving" speak={() => say(...speech)} />
       <GrownUpGate visible={gate} onCancel={() => setGate(false)} onPass={() => { setGate(false); router.push("/grownups"); }} />
     </Screen>
   );

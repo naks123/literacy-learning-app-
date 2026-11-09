@@ -157,7 +157,7 @@ export default function LessonScreen() {
           </View>
           <View style={[styles.row, { gap: 34 * s, alignItems: "flex-end" }]}>
             <RoundButton icon="restart" label="Again" r="action" d={110} onPress={() => { startSession(num); setIdx(0); }} />
-            <RoundButton icon="trophy" label="My Sounds" r="sound" d={110} onPress={() => router.replace("/sounds")} />
+            <RoundButton icon="sticker-emoji" label="Stickers" r="sound" d={110} onPress={() => router.replace("/sounds")} />
             <RoundButton icon="home" label="Go on!" r="success" d={170} hint={4000} onPress={() => router.replace("/home")} />
           </View>
         </View>
