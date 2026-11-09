@@ -68,12 +68,12 @@ function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey }: { stat
 // ---------- Game 1: Hear It ----------
 type Round = { kind: "sound"; r: SoundRound } | { kind: "blend"; r: BlendRound };
 
-export function HearIt({ cfg, talk, onDone }: { cfg: LessonGame; talk: Talk; onDone: () => void }) {
+export function HearIt({ cfg, talk, onDone, limit = Infinity }: { cfg: LessonGame; talk: Talk; onDone: () => void; limit?: number }) {
   const s = useScale();
   const rounds: Round[] = useMemo(() => [
     ...cfg.game1Audio.soundRounds.map((r) => ({ kind: "sound" as const, r })),
     ...cfg.game1Audio.blendRounds.map((r) => ({ kind: "blend" as const, r })),
-  ], [cfg]);
+  ].slice(0, Math.max(1, limit)), [cfg, limit]);
   const [i, setI] = useState(0);
   const [misses, setMisses] = useState(0);
   const [solved, setSolved] = useState(false);

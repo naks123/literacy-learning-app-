@@ -15,8 +15,12 @@ export const STUCK = {
   quietDays: 7, // no play for this many days
 } as const;
 
-/** Lesson length: max activities per session (warm-up and check count as activities). */
-export const LESSON = { maxActivities: 4 } as const;
+/**
+ * Lesson length. A session is: warm-up -> practice -> check -> "You did it!".
+ * maxActivities counts all three parts (aim: about 5 to 8 minutes). warmupRounds caps the
+ * listening warm-up. Practice picks, in order: build a word, a new heart word, tracing.
+ */
+export const LESSON = { maxActivities: 4, warmupRounds: 3 } as const;
 
 /** Streaks skip Saturday and Sunday by default, since play happens at school. */
 export const STREAK = { skipWeekends: true } as const;

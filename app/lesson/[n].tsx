@@ -10,7 +10,9 @@ import { TIERS, completesTier, tierForLesson } from "../../src/lib/progression/x
 import { LINES } from "../../src/content/lines";
 import { endSession, markPrompt, startSession } from "../../src/store/events";
 import { useActive, useProfiles, type GameKey } from "../../src/store/profiles";
-import { candy, font, ink, type Role } from "../../src/theme/tokens";
+import { font, ink, paper, type Role } from "../../src/theme/tokens";
+import { LESSON } from "../../src/config/learning";
+import { planLesson } from "../../src/lib/progression/lessonPlan";
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 
 type Step =
@@ -21,7 +23,6 @@ const CHIP: Record<Step["kind"], [IconName, Role]> = {
   intro: ["star-four-points", "action"], hear: ["ear-hearing", "sound"], trace: ["pencil", "action"], build: ["puzzle", "focus"],
   heart: ["heart", "sound"], bubbles: ["chat-processing", "success"], done: ["star", "focus"],
 };
-const GAME_OF: Partial<Record<Step["kind"], number>> = { hear: 0, trace: 1, build: 1, heart: 2, bubbles: 2, done: 3 };
 
 export default function LessonScreen() {
   const { n } = useLocalSearchParams<{ n: string }>();
@@ -35,14 +36,11 @@ export default function LessonScreen() {
   const knownHearts = useMemo(() => new Set(HEART_WORDS.filter((h) => h.lessonIntroduced <= num).map((h) => h.word.toLowerCase())), [num]);
 
   // Kept short on purpose: teachers saw kids tire out with many games in a row.
-  // One trace, one build and at most two heart words per lesson.
-  const steps: Step[] = useMemo(() => [
-    { kind: "intro" }, { kind: "hear" },
-    ...cfg.game2TraceBuild.traceLetters.filter((c) => STROKES[c]).slice(0, 1).map((letter) => ({ kind: "trace" as const, letter })),
-    ...cfg.game2TraceBuild.buildWords.slice(0, 1).map((_, i) => ({ kind: "build" as const, i })),
-    ...hearts.slice(0, 2).map((_, i) => ({ kind: "heart" as const, i })),
-    { kind: "bubbles" }, { kind: "done" },
-  ], [cfg, hearts]);
+  // Warm-up -> practice -> check, sized by LESSON in src/config/learning.ts.
+  const plan = useMemo(() => planLesson({
+    traceLetters: cfg.game2TraceBuild.traceLetters.filter((c) => STROKES[c]), buildCount: cfg.game2TraceBuild.buildWords.length, heartCount: hearts.length,
+  }), [cfg, hearts]);
+  const steps: Step[] = useMemo(() => [{ kind: "intro" }, ...plan, { kind: "done" }], [plan]);
 
   const [idx, setIdx] = useState(0);
   const [pip, setPip] = useState<{ line: string; mood: PipMood }>({ line: "", mood: "talking" });
@@ -83,7 +81,7 @@ export default function LessonScreen() {
       endSession(true);
       if (!already && completesTier(num) && num < 128) { router.replace(`/levelup/${tier.level + 1}`); return; }
     }
-    if (nx && GAME_OF[nx.kind] !== GAME_OF[cur.kind] && cur.kind !== "intro") sfx("star");
+    if (nx && cur.kind !== "intro") sfx("star"); // every finished activity earns a little star sound
     setIdx(idx + 1);
   };
 
@@ -104,7 +102,7 @@ export default function LessonScreen() {
   }, [idx]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!p) return <Redirect href="/" />;
-  const gameIdx = GAME_OF[step.kind] ?? 0;
+  const gameIdx = step.kind === "done" ? plan.length : Math.max(0, idx - 1);
   const [icon, r] = CHIP[step.kind];
   const examples = (l.soundOnly ? l.exampleWords : l.decodableWords).filter((w) => picture(w)).slice(0, 3);
 
@@ -115,11 +113,11 @@ export default function LessonScreen() {
           <IconSquare icon="home-outline" label="Back to the path. Your stars are saved!" onPress={() => { stopAll(); router.replace("/home"); }} />
           {step.kind !== "done" && <><GameChip icon={icon} r={r} /><View style={{ marginLeft: 16 * s }}><StarRow filled={(p.stars[num] ?? []).length} /></View></>}
         </>}
-        center={step.kind !== "done" ? <View style={[styles.row, { gap: 6 * s, backgroundColor: "#fff", padding: 8 * s, borderRadius: 999, borderWidth: 3, borderBottomWidth: 6, borderColor: "#F1DDB8" }]}>
-          {[0, 1, 2].map((k) => (
-            <View key={k} style={[styles.circle, { width: 70 * s, height: 30 * s, backgroundColor: k < gameIdx ? candy.success : k === gameIdx ? candy.action : "#EFE6D3" }]}>
-              {k < gameIdx && <MaterialCommunityIcons name="star" size={22 * s} color="#FFE066" />}
-              {k === gameIdx && <MaterialCommunityIcons name="paw" size={20 * s} color="#fff" />}
+        center={step.kind !== "done" ? <View style={[styles.row, { gap: 6 * s, backgroundColor: paper.card, padding: 8 * s, borderRadius: 999, borderWidth: 3, borderColor: paper.ink }]}>
+          {plan.map((_, k) => (
+            <View key={k} style={[styles.circle, { width: 64 * s, height: 30 * s, borderWidth: 2.5, borderColor: k <= gameIdx ? paper.ink : paper.line, backgroundColor: k < gameIdx ? paper.leaf : k === gameIdx ? paper.mustard : paper.card }]}>
+              {k < gameIdx && <MaterialCommunityIcons name="star" size={20 * s} color={paper.ink} />}
+              {k === gameIdx && <MaterialCommunityIcons name="egg" size={18 * s} color={paper.ink} />}
             </View>
           ))}
         </View> : undefined}
@@ -142,7 +140,7 @@ export default function LessonScreen() {
           <ContinueButton onPress={next} />
         </View>
       )}
-      {step.kind === "hear" && <HearIt cfg={cfg} talk={talk} onDone={next} />}
+      {step.kind === "hear" && <HearIt cfg={cfg} talk={talk} onDone={next} limit={LESSON.warmupRounds} />}
       {step.kind === "trace" && <Tracer key={`${idx}`} letter={step.letter} color={tier.themeColor} ageBand={p.ageBand} talk={talk} onDone={next} />}
       {step.kind === "build" && <BuildIt key={`${idx}`} w={cfg.game2TraceBuild.buildWords[step.i]} talk={talk} onDone={next} />}
       {step.kind === "heart" && <HeartCard key={`${idx}`} hw={hearts[step.i]} currentLesson={p.currentLesson} color={tier.themeColor} talk={talk} onDone={next} />}
