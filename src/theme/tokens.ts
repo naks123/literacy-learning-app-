@@ -4,6 +4,9 @@ export const surface = {
   paper: "#FFF4DE", card: "#FFFFFF", line: "#E8D9BE", lineSoft: "#F3E8D2", placeholder: "#F1E4CC", glow: "#FFE27A",
 } as const;
 
+/** Kid-screen sky (matches <Screen> background) so fades between kid screens never flash paper. */
+export const sky = "#D9F2FF";
+
 export const ink = { base: "#24233A", soft: "#5C5A70", faint: "#A9A4B4" } as const;
 
 export type Role = "action" | "success" | "focus" | "sound";

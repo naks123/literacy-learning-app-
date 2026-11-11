@@ -2,7 +2,8 @@ import { router } from "expo-router";
 import { useEffect, useState } from "react";
 import { ScrollView, Text, View } from "react-native";
 import { GrownUpGate } from "../src/components/Gate";
-import { AvatarBadge, BigButton, PipFigure, PurdueStamp, Screen, Squish, TopBar, styles, tierShortName, useScale } from "../src/components/kit";
+import { PurdueLogo } from "../src/components/PurdueLogo";
+import { AvatarBadge, BigButton, PipFigure, Screen, Squish, TopBar, styles, tierShortName, useScale } from "../src/components/kit";
 import { say } from "../src/lib/audio/audio";
 import { tierForLesson } from "../src/lib/progression/xp";
 import { useProfiles } from "../src/store/profiles";
@@ -51,9 +52,9 @@ export default function Welcome() {
           <BigButton label="Grown-ups" icon="account-supervisor" quiet onPress={() => setGate("grownups")} />
         </View>
       </ScrollView>
-      <View style={[styles.row, { justifyContent: "center", gap: 12, paddingBottom: 14, flexWrap: "wrap" }]}>
-        <PurdueStamp />
-        <Text style={{ color: ink.soft, fontSize: 13 }}>Made with the Boys & Girls Club of the Northern Indiana Corridor</Text>
+      <View style={[styles.row, { justifyContent: "center", gap: 10, paddingBottom: 14, paddingHorizontal: 16, flexWrap: "wrap", opacity: 0.85 }]}>
+        <PurdueLogo height={22} />
+        <Text style={{ color: ink.soft, fontSize: 13, textAlign: "center", flexShrink: 1 }}>Made with the Boys & Girls Club of the Northern Indiana Corridor</Text>
       </View>
       <GrownUpGate visible={gate !== null} onCancel={() => setGate(null)} onPass={() => { const g = gate; setGate(null); router.push(g === "add" ? "/add-reader" : "/grownups"); }} />
     </Screen>

@@ -10,6 +10,7 @@ import { TIERS, tierForLesson } from "../src/lib/progression/xp";
 import { useActive } from "../src/store/profiles";
 import { useSettings } from "../src/store/settings";
 import { candy, font, ink, role, shade, type Role } from "../src/theme/tokens";
+import { pipLine } from "../src/lib/copy/pip";
 
 const ACTIVITIES: { key: string; label: string; icon: IconName; r: Role; star: "hearIt" | "trace" | "bubbles" }[] = [
   { key: "hear", label: "Hear It", icon: "ear-hearing", r: "sound", star: "hearIt" },
@@ -30,9 +31,10 @@ export default function Home() {
   const tier = tierForLesson(lessonN);
   const next = TIERS[tier.level] ?? null;
   const stopsLeft = tier.endingLesson - lessonN + 1;
+  const [hello] = useState(() => pipLine("homeGreeting"));
   const line = next
-    ? `Hi, friend! Tap the paw to play. ${stopsLeft} more to meet ${tierShortName(next.level)}!`
-    : "Hi, friend! Tap the paw to play. You are a super reader!";
+    ? `${hello} ${stopsLeft} more to meet ${tierShortName(next.level)}!`
+    : `${hello} You are a super reader!`;
 
   useEffect(() => { if (p) say(line); }, [line, p]);
   useEffect(() => {

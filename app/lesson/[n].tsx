@@ -10,6 +10,7 @@ import { TIERS, completesTier, tierForLesson } from "../../src/lib/progression/x
 import { useActive, useProfiles, type GameKey } from "../../src/store/profiles";
 import { candy, font, ink, type Role } from "../../src/theme/tokens";
 import { MaterialCommunityIcons } from "@expo/vector-icons";
+import { pipLine } from "../../src/lib/copy/pip";
 
 type Step =
   | { kind: "intro" } | { kind: "hear" } | { kind: "trace"; letter: string } | { kind: "build"; i: number }
@@ -33,7 +34,8 @@ export default function LessonScreen() {
   const knownHearts = useMemo(() => new Set(HEART_WORDS.filter((h) => h.lessonIntroduced <= num).map((h) => h.word.toLowerCase())), [num]);
 
   // Kept short on purpose: teachers saw kids tire out with many games in a row.
-  // One trace, one build and at most two heart words per lesson.
+  // One trace, one build and at most two heart words per lesson. Round counts inside each game
+  // come from data/overrides/lesson-length.json (applied by scripts/build-curriculum.ts).
   const steps: Step[] = useMemo(() => [
     { kind: "intro" }, { kind: "hear" },
     ...cfg.game2TraceBuild.traceLetters.filter((c) => STROKES[c]).slice(0, 1).map((letter) => ({ kind: "trace" as const, letter })),
@@ -77,13 +79,13 @@ export default function LessonScreen() {
       const ph = phonemeText(l.phoneme);
       const cue = mouthCueFor(l.phoneme);
       if (g) talk(`This is ${g.replace(/^-|_/g, " ").trim()}. It says ${ph}. ${ph}! ${cue ?? ""}`, "pointing");
-      else talk("Today we are reading words! Let's go!", "waving");
+      else talk(pipLine("lessonIntro"), "waving");
     }
     if (step.kind === "done") {
       sfx("levelUp");
       const nextTier = TIERS[tier.level];
       const left = tier.endingLesson - num;
-      talk(nextTier && left > 0 ? `You did it! ${left} more ${left === 1 ? "stop" : "stops"} until you meet ${tierShortName(nextTier.level)}!` : "You did it! Amazing reading!", "cheering");
+      talk(nextTier && left > 0 ? `${pipLine("lessonDone")} ${left} more ${left === 1 ? "stop" : "stops"} until you meet ${tierShortName(nextTier.level)}!` : pipLine("lessonDone"), "cheering");
     }
   }, [idx]); // eslint-disable-line react-hooks/exhaustive-deps
 

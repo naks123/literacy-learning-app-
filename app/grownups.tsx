@@ -2,7 +2,8 @@ import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { router } from "expo-router";
 import { useEffect, useState } from "react";
 import { Platform, Pressable, ScrollView, Switch, Text, TextInput, View, useWindowDimensions } from "react-native";
-import { AvatarBadge, PawRow, PurdueStamp, styles, tierShortName } from "../src/components/kit";
+import { AvatarBadge, PawRow, styles, tierShortName } from "../src/components/kit";
+import { PurdueLogo } from "../src/components/PurdueLogo";
 import { lessonBlurb, lesson } from "../src/lib/curriculum/data";
 import { loadVoices, say, type VoiceOption } from "../src/lib/audio/audio";
 import { TIERS, tierForLesson } from "../src/lib/progression/xp";
@@ -300,8 +301,8 @@ export default function GrownUps() {
           </Card>
         )}
         <View style={[styles.row, { gap: 12, flexWrap: "wrap" }]}>
-          <PurdueStamp />
-          <Text style={{ color: ink.soft }}>Made with the Boys & Girls Club of the Northern Indiana Corridor · Phonics sequence aligned with UFLI Foundations</Text>
+          <PurdueLogo height={26} />
+          <Text style={{ color: ink.soft, flexShrink: 1 }}>Made with the Boys & Girls Club of the Northern Indiana Corridor · Phonics sequence aligned with UFLI Foundations</Text>
         </View>
       </ScrollView>
     </View>

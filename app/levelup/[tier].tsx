@@ -6,6 +6,7 @@ import { say, sfx } from "../../src/lib/audio/audio";
 import { TIERS } from "../../src/lib/progression/xp";
 import { useSettings } from "../../src/store/settings";
 import { font, ink } from "../../src/theme/tokens";
+import { pipLine } from "../../src/lib/copy/pip";
 
 // Level-Up celebration (Section 7.9): silhouette shakes, bursts into color, badge ribbon, new habitat.
 export default function LevelUp() {
@@ -17,10 +18,12 @@ export default function LevelUp() {
   const [revealed, setRevealed] = useState(false);
   const shake = useRef(new Animated.Value(0)).current;
   const scale = useRef(new Animated.Value(0.8)).current;
-  const line = `You unlocked ${t.name}! You are a ${t.badgeName}! Welcome to ${t.habitat}!`;
+  const [tease] = useState(() => pipLine("levelUpTease"));
+  const [cheer] = useState(() => pipLine("levelUpCheer"));
+  const line = `${cheer} You unlocked ${t.name}! You are a ${t.badgeName}! Welcome to ${t.habitat}!`;
 
   useEffect(() => {
-    say("Ooh! Who is that?");
+    say(tease);
     const seq = calm ? Animated.delay(900) : Animated.sequence([-8, 8, -8, 8, -6, 6, 0].map((v) => Animated.timing(shake, { toValue: v, duration: 90, useNativeDriver: false })));
     seq.start(() => {
       setRevealed(true);
@@ -51,7 +54,7 @@ export default function LevelUp() {
           <BigButton label="Let's go!" icon="arrow-right" r="success" onPress={() => router.replace("/home")} />
         </>}
       </View>
-      <Pip line={revealed ? line : "Ooh! Who is that?"} mood={revealed ? "cheering" : "pointing"} speak={() => say(line)} />
+      <Pip line={revealed ? line : tease} mood={revealed ? "cheering" : "pointing"} speak={() => say(line)} />
     </Screen>
   );
 }

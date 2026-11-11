@@ -1,6 +1,7 @@
 import * as Speech from "expo-speech";
 import { Platform } from "react-native";
 import { PHONEME_INFO } from "../curriculum/phonemes";
+import { playSfx, type Sfx } from "../platform/sfx";
 import { useSettings } from "../../store/settings";
 
 // Audio manager: one queue so lines never overlap. Uses TTS until recorded clips exist
@@ -180,35 +181,11 @@ export function soundItOut(word: string, phonemes: string[]): Item[] {
   ];
 }
 
-// ---------- procedural SFX (web only; silent elsewhere) ----------
-type Sfx = "tap" | "correct" | "tryAgain" | "star" | "levelUp" | "pop";
-const NOTES: Record<Sfx, number[]> = {
-  tap: [660], pop: [880], correct: [523, 659, 784], tryAgain: [300, 260], star: [988, 1319], levelUp: [523, 659, 784, 1047],
-};
-let ctx: AudioContext | null = null;
+// ---------- sound effects ----------
+// Made in code per platform (src/lib/platform/sfx*). "correct" is the cha-ching.
+export type { Sfx } from "../platform/sfx";
 
 export function sfx(kind: Sfx) {
-  if (Platform.OS !== "web" || !useSettings.getState().soundOn) return;
-  try {
-    const W = globalThis as unknown as { AudioContext?: typeof AudioContext; webkitAudioContext?: typeof AudioContext };
-    const Ctor = W.AudioContext ?? W.webkitAudioContext;
-    if (!Ctor) return;
-    ctx = ctx ?? new Ctor();
-    const c = ctx;
-    NOTES[kind].forEach((f, i) => {
-      const o = c.createOscillator();
-      const g = c.createGain();
-      o.type = kind === "tryAgain" ? "sine" : "triangle";
-      o.frequency.value = f;
-      const t0 = c.currentTime + i * 0.09;
-      g.gain.setValueAtTime(0.0001, t0);
-      g.gain.exponentialRampToValueAtTime(0.12, t0 + 0.02);
-      g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.22);
-      o.connect(g).connect(c.destination);
-      o.start(t0);
-      o.stop(t0 + 0.25);
-    });
-  } catch {
-    // audio is optional
-  }
+  if (!useSettings.getState().soundOn) return;
+  playSfx(kind);
 }
