@@ -1,22 +1,19 @@
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Animated, Pressable, Text, View, type GestureResponderEvent, type ViewStyle } from "react-native";
-import Svg, { Circle, Line, Path, Polygon, Text as SvgText } from "react-native-svg";
+import { Animated, Easing, Pressable, Text, View } from "react-native";
 import { phonemeText, say, sfx, soundItOut } from "../lib/audio/audio";
 import { cleanWord, picture } from "../lib/curriculum/data";
 import { DEFAULT_PHONEMES, PHONEME_INFO } from "../lib/curriculum/phonemes";
+import { pipLine } from "../lib/copy/pip";
 import { segment } from "../lib/curriculum/segment";
-import { STROKES, toleranceFor, type Pt } from "../lib/curriculum/strokes";
 import { useProfiles, type Skill } from "../store/profiles";
 import { font, gold, heart, ink, readingSize, role, surface } from "../theme/tokens";
 import type { BlendRound, BuildWord, HeartWord, LessonGame, SoundRound } from "../types/curriculum";
-import { BigButton, CheckBadge, ContinueButton, Sparkles, styles, usePop, useScale, useWobble, type PipMood } from "./kit";
+import { celebrate, PopIn, useBounce } from "./feedback";
+import { BigButton, CheckBadge, Confetti, ContinueButton, Sparkles, styles, useScale, useWobble, type PipMood } from "./kit";
 
 export type Talk = (line: string, mood?: PipMood, speech?: (string | { text: string; pauseMs?: number })[]) => void;
 
-const PRAISE = ["You got it!", "Yes!", "Super listening!", "Wow, great job!", "You're a reading star!"];
-const TRY = ["So close! Let's listen again.", "Hmm, let's try that one more time.", "Good try! Listen again."];
-const pick = (a: string[], i: number) => a[i % a.length];
 const hash = (str: string) => [...str].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7);
 /** Deterministic Fisher-Yates seeded from a string (same lesson, same order). */
 const stableShuffle = <T,>(arr: T[], seed: string) => {
@@ -26,21 +23,20 @@ const stableShuffle = <T,>(arr: T[], seed: string) => {
   for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
   return b;
 };
-const record = (skill: Skill, firstTry: boolean) => useProfiles.getState().recordItem(skill, firstTry);
+export const record = (skill: Skill, firstTry: boolean) => useProfiles.getState().recordItem(skill, firstTry);
 /** "e → /ŭ/ (expected /ĕ/)" → "e says uh". */
 const heartNote = (t: string) => {
   const m = t.match(/^(\S+)\s*→\s*(\/[^/]+\/)/);
   return m ? `${m[1]} says ${phonemeText(m[2])}.` : t.split("(")[0];
 };
-// Web only: a mouse drag over the stroke labels starts a text selection, which cancels the trace.
-const noSelect = { userSelect: "none", WebkitUserSelect: "none", touchAction: "none" } as unknown as ViewStyle;
 
 /** Split digraphs show as "a‿e" so kids never see an underscore. */
 const displayG = (g: string) => g.replace(/^_/, "").replace(/_/, "‿");
 
 // ---------- shared choice card ----------
 type CardState = "rest" | "correct" | "faded" | "glow";
-function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey }: { state: CardState; onPress: () => void; children: React.ReactNode; w: number; h: number; label: string; wobbleKey: number }) {
+/** Correct cards bounce and send out a green halo that grows and fades (the halo stays in calm mode). `order` staggers the entrance. */
+function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey, order = 0 }: { state: CardState; onPress: () => void; children: React.ReactNode; w: number; h: number; label: string; wobbleKey: number; order?: number }) {
   const [x, wobble] = useWobble();
   const [flash, setFlash] = useState(false);
   const first = useRef(true);
@@ -51,9 +47,18 @@ function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey }: { stat
     return () => clearTimeout(t);
   }, [wobbleKey]); // eslint-disable-line react-hooks/exhaustive-deps
   const bc = flash ? role.focus.stroke : state === "correct" ? role.success.stroke : state === "glow" ? role.action.stroke : "#BFD6FF";
-  const pop = usePop();
+  const bounce = useBounce(state === "correct");
+  const halo = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    if (state !== "correct") return;
+    halo.setValue(0);
+    Animated.timing(halo, { toValue: 1, duration: 650, easing: Easing.out(Easing.quad), useNativeDriver: false }).start();
+  }, [state, halo]);
   return (
-    <Animated.View style={{ transform: [{ translateX: x }, { scale: pop }], opacity: state === "faded" ? 0.4 : 1 }}>
+    <PopIn delay={order * 70}>
+    <Animated.View style={{ transform: [{ translateX: x }, { scale: bounce }], opacity: state === "faded" ? 0.4 : 1 }}>
+      {state === "correct" && <Animated.View pointerEvents="none" style={{ position: "absolute", left: 0, top: 0, width: w, height: h, borderRadius: 34, borderWidth: 10, borderColor: role.success.stroke,
+        opacity: halo.interpolate({ inputRange: [0, 1], outputRange: [0.7, 0] }), transform: [{ scale: halo.interpolate({ inputRange: [0, 1], outputRange: [1, 1.35] }) }] }} />}
       <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress}
         style={[styles.card, { width: w, height: h, borderRadius: 30, alignItems: "center", justifyContent: "center", borderWidth: state === "rest" && !flash ? 4 : 6, borderBottomWidth: 10, borderColor: bc,
           backgroundColor: state === "correct" ? "#EAFBEA" : state === "glow" ? "#EAF2FF" : "#FFFFFF" }]}>
@@ -61,6 +66,7 @@ function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey }: { stat
       </Pressable>
       {state === "correct" && <><CheckBadge d={Math.min(w, h) * 0.24} /><Sparkles d={w} /></>}
     </Animated.View>
+    </PopIn>
   );
 }
 
@@ -99,10 +105,11 @@ export function HearIt({ cfg, talk, onDone }: { cfg: LessonGame; talk: Talk; onD
   const tap = (o: string) => {
     if (solved) return;
     if (o === answer) {
-      sfx("correct");
+      celebrate();
       setSolved(true);
       record(round.kind === "sound" ? "letterSounds" : "blending", misses === 0);
-      talk(round.kind === "sound" ? pick(PRAISE, i) : `${pick(PRAISE, i)} That's ${round.r.target}!`, "cheering");
+      const praise = pipLine("praise");
+      talk(round.kind === "sound" ? praise : `${praise} That's ${round.r.target}!`, "cheering");
       if (i === rounds.length - 1) useProfiles.getState().log("letterSounds", `Hear It: ${misses === 0 ? "first try" : "after a little help"} on ${answer}`);
     } else {
       sfx("tryAgain");
@@ -111,7 +118,7 @@ export function HearIt({ cfg, talk, onDone }: { cfg: LessonGame; talk: Talk; onD
       if (round.kind === "sound") {
         const op = DEFAULT_PHONEMES[o] ?? `/${o}/`;
         talk(`Hmm, that one says ${phonemeText(op)}. Listen again: ${phonemeText(round.r.phoneme)}.`, "thinking");
-      } else talk(`${pick(TRY, misses)} ${round.r.target}.`, "thinking");
+      } else talk(`${pipLine("tryAgain")} ${round.r.target}.`, "thinking");
     }
   };
 
@@ -120,10 +127,10 @@ export function HearIt({ cfg, talk, onDone }: { cfg: LessonGame; talk: Talk; onD
   return (
     <View style={{ flex: 1 }}>
       <View style={[styles.row, { flexWrap: "wrap", gap: 32 * s, paddingLeft: 480 * s, paddingRight: 40 * s, paddingTop: 40 * s }]}>
-        {options.map((o) => {
+        {options.map((o, k) => {
           const state: CardState = solved ? (o === answer ? "correct" : "faded") : misses >= 2 && o === answer ? "glow" : "rest";
           return (
-            <ChoiceCard key={o} label={o} state={state} w={w} h={round.kind === "sound" ? w * 1.15 : w * 1.1} wobbleKey={wob[o] ?? 0}
+            <ChoiceCard key={`${i}-${o}`} order={k} label={o} state={state} w={w} h={round.kind === "sound" ? w * 1.15 : w * 1.1} wobbleKey={wob[o] ?? 0}
               onPress={() => { say(round.kind === "sound" ? phonemeText(o === answer ? round.r.phoneme : DEFAULT_PHONEMES[o] ?? `/${o}/`) : o); tap(o); }}>
               {round.kind === "sound" ? (
                 <Text style={{ fontFamily: font.read, fontSize: readingSize.letterCard * s, color: ink.base }}>{displayG(o)}</Text>
@@ -143,135 +150,6 @@ export function HearIt({ cfg, talk, onDone }: { cfg: LessonGame; talk: Talk; onD
   );
 }
 
-// ---------- Game 2a: Trace ----------
-export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: string; color: string; talk: Talk; onDone: () => void; ageBand: number | null }) {
-  const s = useScale();
-  const B = 460 * s;
-  const strokes = STROKES[letter] ?? STROKES.a;
-  const tol = toleranceFor(ageBand);
-  const [strokeIdx, setStrokeIdx] = useState(0);
-  const [progress, setProgress] = useState(0);
-  const [inkLines, setInkLines] = useState<Pt[][]>([]);
-  const [off, setOff] = useState(false);
-  const [done, setDone] = useState(false);
-  const cur = useRef<Pt[]>([]);
-  const st = useRef({ strokeIdx: 0, progress: 0 });
-
-  const totalPts = strokes.reduce((a, x) => a + x.length, 0);
-  const donePts = strokes.slice(0, strokeIdx).reduce((a, x) => a + x.length, 0) + progress;
-
-  useEffect(() => {
-    talk(`Let's trace ${letter}! Start at the green dot and follow the arrow.`, "pointing");
-  }, [letter]); // eslint-disable-line react-hooks/exhaustive-deps
-
-  const reset = () => { st.current = { strokeIdx: 0, progress: 0 }; setStrokeIdx(0); setProgress(0); setInkLines([]); cur.current = []; setDone(false); };
-
-  const finish = () => {
-    setDone(true);
-    sfx("correct");
-    record("handwriting", true);
-    talk(`You traced ${letter}!`, "cheering");
-  };
-
-  const lastU = useRef<Pt | null>(null);
-  const boxRef = useRef<React.ComponentRef<typeof View>>(null);
-  const origin = useRef({ x: 0, y: 0 });
-  const measure = () => boxRef.current?.measureInWindow((x: number, y: number) => { origin.current = { x, y }; });
-  // Interpolate between pointer samples so fast trackpad drags still follow the path.
-  const move = (e: GestureResponderEvent, grant = false) => {
-    if (done) return;
-    // Use page coordinates against the box's measured origin: locationX is relative to whichever
-    // child (start dot, label) is under the pointer, which breaks mouse/trackpad input on web.
-    const o = origin.current;
-    const u: Pt = [((e.nativeEvent.pageX - o.x) / B) * 100, ((e.nativeEvent.pageY - o.y) / B) * 100];
-    const from = grant ? null : lastU.current;
-    lastU.current = u;
-    if (!from) { step(u); return; }
-    const n = Math.max(1, Math.ceil(Math.hypot(u[0] - from[0], u[1] - from[1]) / 1.5));
-    for (let k = 1; k <= n; k++) step([from[0] + ((u[0] - from[0]) * k) / n, from[1] + ((u[1] - from[1]) * k) / n]);
-  };
-
-  const step = (u: Pt) => {
-    const pts = strokes[st.current.strokeIdx];
-    if (!pts) return;
-    const p0 = st.current.progress;
-    let best = -1;
-    let bestD = Infinity;
-    for (let j = Math.max(0, p0 - 3); j <= Math.min(pts.length - 1, p0 + 10); j++) {
-      const d = Math.hypot(pts[j][0] - u[0], pts[j][1] - u[1]);
-      if (d < bestD) { bestD = d; best = j; }
-    }
-    if (bestD > tol) { setOff(true); return; }
-    setOff(false);
-    cur.current = [...cur.current, u];
-    const np = Math.max(p0, best);
-    st.current.progress = np;
-    setProgress(np);
-    setInkLines((prev) => [...prev.slice(0, st.current.strokeIdx), cur.current]);
-    if (np >= (pts.length - 1) * 0.85) {
-      sfx("pop");
-      const ni = st.current.strokeIdx + 1;
-      st.current = { strokeIdx: ni, progress: 0 };
-      cur.current = [];
-      setStrokeIdx(ni);
-      setProgress(0);
-      if (ni >= strokes.length) finish();
-      else talk("Great! Now the next line.", "cheering");
-    }
-  };
-
-  const pathOf = (pts: Pt[]) => pts.map((p, i) => `${i ? "L" : "M"}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(" ");
-  const curPts = strokes[strokeIdx];
-  const arrowAt = curPts ? Math.min(progress + 6, curPts.length - 1) : 0;
-  const arrow = curPts && (() => {
-    const a = curPts[Math.max(0, arrowAt - 1)];
-    const b = curPts[arrowAt];
-    const ang = Math.atan2(b[1] - a[1], b[0] - a[0]);
-    const c = (k: number, r: number): string => `${b[0] + Math.cos(ang + k) * r},${b[1] + Math.sin(ang + k) * r}`;
-    return `${c(0, 4)} ${c(2.5, 4)} ${c(-2.5, 4)}`;
-  })();
-
-  return (
-    <View style={{ flex: 1, flexDirection: "row", paddingLeft: 480 * s, paddingTop: 10 * s, gap: 32 * s }}>
-      <View
-        ref={boxRef} onLayout={measure}
-        style={[styles.card, noSelect, { width: B, height: B, borderRadius: 40 * s }]}
-        onStartShouldSetResponder={() => { measure(); return true; }} onMoveShouldSetResponder={() => true}
-        onResponderGrant={(e) => move(e, true)} onResponderMove={(e) => move(e)} onResponderRelease={() => { cur.current = []; lastU.current = null; }}
-      >
-        <Svg width={B} height={B} viewBox="0 0 100 100" pointerEvents="none">
-          <Line x1={6} y1={20} x2={94} y2={20} stroke={surface.line} strokeWidth={0.6} />
-          <Line x1={6} y1={45} x2={94} y2={45} stroke={surface.line} strokeWidth={0.6} strokeDasharray="2 2" />
-          <Line x1={6} y1={80} x2={94} y2={80} stroke={surface.line} strokeWidth={0.9} />
-          {strokes.map((pts, k) => (
-            <Path key={`band${k}`} d={pathOf(pts)} stroke={k === strokeIdx ? (off ? role.focus.fill : role.action.fill) : "transparent"} strokeWidth={tol * 2} strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          ))}
-          {strokes.map((pts, k) => (
-            <Path key={`s${k}`} d={pathOf(pts)} stroke={k < strokeIdx || done ? color : "#DDD5C6"} strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          ))}
-          {inkLines.map((pts, k) => pts.length > 1 && (
-            <Path key={`i${k}`} d={pathOf(pts)} stroke={color} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          ))}
-          {!done && curPts && arrow && <Polygon points={arrow} fill="#3A3950" />}
-          {!done && strokes.map((pts, k) => k >= strokeIdx && (
-            <Circle key={`d${k}`} cx={pts[0][0]} cy={pts[0][1]} r={4.2} fill={k === strokeIdx ? role.success.stroke : surface.card} stroke={k === strokeIdx ? "#fff" : surface.line} strokeWidth={0.8} />
-          ))}
-          {!done && strokes.map((pts, k) => k >= strokeIdx && (
-            <SvgText key={`n${k}`} x={pts[0][0]} y={pts[0][1] + 1.6} fontSize={4.5} fontWeight="bold" fill={k === strokeIdx ? "#fff" : ink.soft} textAnchor="middle">{k + 1}</SvgText>
-          ))}
-        </Svg>
-        {done && <Sparkles d={B} />}
-      </View>
-      <View style={{ gap: 20 * s }}>
-        <BigButton label="Hear it" icon="volume-high" onPress={() => say(letter, phonemeText(DEFAULT_PHONEMES[letter] ?? ""))} />
-        <BigButton label="Clear" icon="eraser" quiet onPress={reset} />
-        <BigButton label="Done" icon="check-bold" r="success" disabled={!done && donePts / totalPts < 0.6} onPress={() => { if (!done) finish(); }} />
-      </View>
-      {done && <ContinueButton onPress={onDone} />}
-    </View>
-  );
-}
-
 // ---------- Game 2b: Build It ----------
 export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone: () => void }) {
   const s = useScale();
@@ -283,7 +161,7 @@ export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone:
   const [wob, setWob] = useState<Record<number, number>>({});
   const doneW = filled.length === target.length;
   const word = w.word;
-  const intro = () => talk(`Build ${word}!`, "listening", [`Build ${word}!`]);
+  const intro = () => { const l = pipLine("buildStart", { word }); talk(l, "listening", [l]); };
 
   useEffect(() => { setFilled([]); setMisses(0); intro(); }, [word]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -304,17 +182,18 @@ export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone:
       const nf = [...filled, pi];
       setFilled(nf);
       if (nf.length === target.length) {
-        sfx("correct");
+        celebrate("big");
         record("spelling", misses === 0);
         useProfiles.getState().log("spelling", `Built "${word}"${misses ? " after the sound-by-sound hint" : " on the first try"}`);
-        talk(`You built ${word}! ${w.tiles.map((t) => t.g).join("... ")}. ${word}!`, "cheering", soundItOut(word, w.tiles.map((t) => t.p)));
+        const l = pipLine("buildDone", { word });
+        talk(`${l} ${w.tiles.map((t) => t.g).join("... ")}. ${word}!`, "cheering", [l, ...soundItOut(word, w.tiles.map((t) => t.p))]);
       }
     } else {
       sfx("tryAgain");
       setWob({ ...wob, [pi]: (wob[pi] ?? 0) + 1 });
       const m = misses + 1;
       setMisses(m);
-      if (m === 1) talk("So close! Tap the light bulb if you want help.", "thinking");
+      if (m === 1) talk(pipLine("buildHint"), "thinking");
       else if (m === 2) hint();
       else talk("Look for the wiggly one!", "pointing");
     }
@@ -336,7 +215,7 @@ export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone:
               borderWidth: 4 * s, borderStyle: has || isNext ? "solid" : "dashed",
               borderColor: doneW ? role.success.stroke : hintAt === k ? role.action.stroke : isNext ? role.focus.stroke : has ? role.action.stroke : surface.line,
               backgroundColor: doneW ? role.success.fill : hintAt === k ? role.action.fill : isNext ? role.focus.fill : has ? role.action.fill : surface.card }}>
-              {has && <Text style={{ fontFamily: font.read, fontSize: 84 * s, color: ink.base }}>{w.tilePool[pi]}</Text>}
+              {has && <PopIn><Text style={{ fontFamily: font.read, fontSize: 84 * s, color: ink.base }}>{w.tilePool[pi]}</Text></PopIn>}
               {linked && <View style={{ position: "absolute", top: -14 * s, width: "60%", height: 10 * s, borderTopLeftRadius: 10, borderTopRightRadius: 10, borderWidth: 3, borderBottomWidth: 0, borderColor: role.focus.stroke }} />}
             </View>
           );
@@ -352,9 +231,10 @@ export function BuildIt({ w, talk, onDone }: { w: BuildWord; talk: Talk; onDone:
       </View>
       <View style={[styles.row, { flexWrap: "wrap", gap: 18 * s, position: "absolute", left: 480 * s, bottom: 40 * s, right: 220 * s }]}>
         {w.tilePool.map((g, pi) => (
-          <Tile key={pi} g={g} used={filled.includes(pi)} wiggle={(misses >= 3 || showNext) && pi === nextIdx} wobbleKey={wob[pi] ?? 0} onPress={() => tap(pi)} size={T} />
+          <PopIn key={`${word}-${pi}`} delay={pi * 60}><Tile g={g} used={filled.includes(pi)} wiggle={(misses >= 3 || showNext) && pi === nextIdx} wobbleKey={wob[pi] ?? 0} onPress={() => tap(pi)} size={T} /></PopIn>
         ))}
       </View>
+      {doneW && <Confetti count={18} quick />}
       {doneW && <ContinueButton onPress={onDone} />}
     </View>
   );
@@ -428,7 +308,8 @@ export function Bubbles({ cfg, heartWords, talk, onDone }: { cfg: Extract<Lesson
   const pics = [...new Set(words.map((w) => picture(w)).filter(Boolean))].slice(0, 4).join(" ");
 
   useEffect(() => {
-    talk(`Listen: ${cfg.tokens.join("... ")} Build the sentence!`, "listening", [...cfg.tokens.map((t) => ({ text: t, pauseMs: 250 })), "Build the sentence!"]);
+    const l = pipLine("sentenceStart");
+    talk(`Listen: ${cfg.tokens.join("... ")} ${l}`, "listening", [...cfg.tokens.map((t) => ({ text: t, pauseMs: 250 })), l]);
   }, [cfg.sentence]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const readAloud = () => {
@@ -445,17 +326,18 @@ export function Bubbles({ cfg, heartWords, talk, onDone }: { cfg: Extract<Lesson
       const nf = [...filled, pi];
       setFilled(nf);
       if (nf.length === cfg.tokens.length) {
-        sfx("correct");
+        celebrate("big");
         record("sentences", misses === 0);
         useProfiles.getState().log("sentences", `Built the sentence "${cfg.sentence}"`);
-        talk(`You built it! ${cfg.sentence}`, "cheering");
+        talk(`${pipLine("sentenceDone")} ${cfg.sentence}`, "cheering");
         setTimeout(readAloud, 900);
-      } else talk("What comes next?", "listening", [cfg.tokens.slice(0, nf.length).join(" "), "What comes next?"]);
+      } else { const l = pipLine("sentenceNext"); talk(l, "listening", [cfg.tokens.slice(0, nf.length).join(" "), l]); }
     } else {
       sfx("tryAgain");
       setMisses(misses + 1);
       setWob({ ...wob, [pi]: (wob[pi] ?? 0) + 1 });
-      talk(`So close! Listen: ${cfg.tokens.slice(0, filled.length + 1).join("... ")}`, "thinking", cfg.tokens.slice(0, filled.length + 1).map((t) => ({ text: t, pauseMs: 250 })));
+      const l = pipLine("tryAgain");
+      talk(`${l} ${cfg.tokens.slice(0, filled.length + 1).join("... ")}`, "thinking", [l, ...cfg.tokens.slice(0, filled.length + 1).map((t) => ({ text: t, pauseMs: 250 }))]);
     }
   };
 
@@ -475,7 +357,7 @@ export function Bubbles({ cfg, heartWords, talk, onDone }: { cfg: Extract<Lesson
                 borderStyle: has || isNext ? "solid" : "dashed",
                 borderColor: karaoke === k ? role.success.stroke : has ? role.action.stroke : isNext ? role.focus.stroke : surface.line,
                 backgroundColor: karaoke === k ? role.success.fill : has ? role.action.fill : isNext ? role.focus.fill : surface.card }}>
-              {has && <Text style={{ fontFamily: font.read, fontSize: 60 * s, color: ink.base }}>{t}</Text>}
+              {has && <PopIn><Text style={{ fontFamily: font.read, fontSize: 60 * s, color: ink.base }}>{t}</Text></PopIn>}
               {has && heartWords.has(cleanWord(t)) && <View style={{ position: "absolute", top: -12 * s, right: -8 * s }}><MaterialCommunityIcons name="heart" size={28 * s} color={heart} /></View>}
             </Pressable>
           );
@@ -484,11 +366,12 @@ export function Bubbles({ cfg, heartWords, talk, onDone }: { cfg: Extract<Lesson
       {!done ? (
         <View style={[styles.row, { flexWrap: "wrap", gap: 16 * s, marginTop: 30 * s }]}>
           {pool.map((t, pi) => (
-            <Tile key={pi} g={t} used={filled.includes(pi)} wiggle={false} wobbleKey={wob[pi] ?? 0} onPress={() => tap(pi)} size={H} />
+            <PopIn key={`${cfg.sentence}-${pi}`} delay={pi * 60}><Tile g={t} used={filled.includes(pi)} wiggle={false} wobbleKey={wob[pi] ?? 0} onPress={() => tap(pi)} size={H} /></PopIn>
           ))}
         </View>
       ) : (
         <View style={[styles.row, { gap: 16 * s, marginTop: 20 * s, flexWrap: "wrap" }]}>
+          <Confetti count={18} quick />
           <BigButton label="Read it to me" icon="volume-high" onPress={readAloud} />
           <BigButton label="I read it!" icon="check-bold" r="success" onPress={() => { sfx("star"); onDone(); }} />
         </View>
@@ -509,15 +392,17 @@ export function PictureTap({ cfg, phoneme, talk, onDone }: { cfg: Extract<Lesson
   return (
     <View style={{ flex: 1 }}>
       <View style={[styles.row, { flexWrap: "wrap", gap: 26 * s, paddingLeft: 480 * s, paddingRight: 40 * s, paddingTop: 30 * s }]}>
-        {items.map((w) => (
-          <ChoiceCard key={w} label={w} w={210 * s} h={230 * s} wobbleKey={wob[w] ?? 0}
+        {items.map((w, k) => (
+          <ChoiceCard key={w} order={k} label={w} w={210 * s} h={230 * s} wobbleKey={wob[w] ?? 0}
             state={found.includes(w) ? "correct" : all ? "faded" : "rest"}
             onPress={() => {
               if (found.includes(w) || all) return;
               if (cfg.matches.includes(w)) {
-                sfx("correct"); record("letterSounds", true);
                 const nf = [...found, w]; setFound(nf);
-                talk(nf.length === cfg.matches.length ? `Yes! ${cfg.matches.join(", ")}. They all start with ${sound}!` : `Yes! ${w} starts with ${sound}!`, "cheering");
+                const last = nf.length === cfg.matches.length;
+                celebrate(last ? "big" : "small"); record("letterSounds", true);
+                const praise = pipLine("praise");
+                talk(last ? `${praise} ${cfg.matches.join(", ")}. They all start with ${sound}!` : `${praise} ${w} starts with ${sound}!`, "cheering");
               } else {
                 sfx("tryAgain"); setWob({ ...wob, [w]: (wob[w] ?? 0) + 1 });
                 talk(`That's ${w}. Listen for ${sound}.`, "thinking");
@@ -532,5 +417,6 @@ export function PictureTap({ cfg, phoneme, talk, onDone }: { cfg: Extract<Lesson
   );
 }
 
+export { Tracer } from "./Tracer";
 export const mouthCueFor = (p: string) => PHONEME_INFO[p]?.mouthCue;
 export { gold };

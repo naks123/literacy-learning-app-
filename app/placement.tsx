@@ -9,6 +9,7 @@ import { STATIONS, placementFrom } from "../src/lib/progression/placement";
 import { tierForLesson, xpAtLessonStart } from "../src/lib/progression/xp";
 import { useActive, useProfiles } from "../src/store/profiles";
 import { font, ink, role, surface } from "../src/theme/tokens";
+import { pipLine } from "../src/lib/copy/pip";
 
 export default function Placement() {
   const p = useActive();
@@ -21,7 +22,9 @@ export default function Placement() {
   const [placed, setPlaced] = useState<number | null>(null);
   const cur = STATIONS[station]?.items[item];
   const prompt = cur ? (cur.kind === "sound" ? `Tap the letter that says ${phonemeText(cur.phoneme)}.` : `Tap ${cur.answer}.`) : "";
-  const line = warm ? "Let's go on a reading adventure! First, tap the big star." : placed !== null ? "Great job! I found the perfect spot for you!" : prompt;
+  const [startLine] = useState(() => pipLine("placementStart"));
+  const [doneLine] = useState(() => pipLine("placementDone"));
+  const line = warm ? startLine : placed !== null ? doneLine : prompt;
 
   useEffect(() => { say(line); }, [line]);
   if (!p) return <Redirect href="/" />;

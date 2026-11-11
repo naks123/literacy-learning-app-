@@ -3,6 +3,7 @@ import lessons from "../src/data/lessons.json";
 import avatars from "../src/data/avatars.json";
 import heartWords from "../src/data/heartWords.json";
 import gamesJson from "../src/data/lessonGames.json";
+import lengthJson from "../data/overrides/lesson-length.json";
 import type { LessonGame } from "../src/types/curriculum";
 const games = gamesJson as LessonGame[];
 
@@ -21,7 +22,13 @@ for (const h of heartWords) {
   if (!lessons.some((l) => l.lessonNumber === h.lessonIntroduced)) fail(`${h.wordId} bad lesson`);
   if (!h.heartSpans.length) fail(`${h.wordId} has no heart span`);
 }
+const cap = { soundRounds: 2, blendRounds: 1, traceLetters: 1, buildWords: 1, ...(lengthJson as Partial<Record<string, number>>) };
 for (const g of games) {
+  const a = g.game1Audio, t = g.game2TraceBuild;
+  if (a.soundRounds.length < 1) fail(`L${g.lessonNumber} has no sound round`);
+  if (a.soundRounds.length > cap.soundRounds || a.blendRounds.length > cap.blendRounds) fail(`L${g.lessonNumber} Hear It over cap`);
+  if (t.traceLetters.length > cap.traceLetters || t.buildWords.length > cap.buildWords) fail(`L${g.lessonNumber} trace/build over cap`);
+  if (new Set(a.soundRounds.map((r) => r.correct)).size !== a.soundRounds.length) fail(`L${g.lessonNumber} repeated sound round`);
   for (const r of g.game1Audio.soundRounds) if (new Set([r.correct, ...r.distractors]).size !== r.distractors.length + 1) fail(`L${g.lessonNumber} duplicate sound options`);
   for (const r of g.game1Audio.blendRounds) if (new Set([r.target.toLowerCase(), ...r.distractors]).size !== r.distractors.length + 1) fail(`L${g.lessonNumber} duplicate blend options`);
   for (const b of g.game2TraceBuild.buildWords) {

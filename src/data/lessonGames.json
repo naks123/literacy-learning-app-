@@ -20,13 +20,6 @@
       "m"
      ],
      "phoneme": "/ă/"
-    },
-    {
-     "correct": "a",
-     "distractors": [
-      "m"
-     ],
-     "phoneme": "/ă/"
     }
    ],
    "blendRounds": []
@@ -72,13 +65,6 @@
       "a"
      ],
      "phoneme": "/m/"
-    },
-    {
-     "correct": "m",
-     "distractors": [
-      "a"
-     ],
-     "phoneme": "/m/"
     }
    ],
    "blendRounds": [
@@ -87,13 +73,6 @@
      "distractors": [
       "ma",
       "mam"
-     ]
-    },
-    {
-     "target": "ma",
-     "distractors": [
-      "mam",
-      "am"
      ]
     }
    ]
@@ -118,23 +97,6 @@
      "tilePool": [
       "m",
       "a"
-     ]
-    },
-    {
-     "word": "ma",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      }
-     ],
-     "tilePool": [
-      "a",
-      "m"
      ]
     }
    ]
@@ -173,13 +135,6 @@
       "a"
      ],
      "phoneme": "/s/"
-    },
-    {
-     "correct": "s",
-     "distractors": [
-      "m"
-     ],
-     "phoneme": "/s/"
     }
    ],
    "blendRounds": [
@@ -187,13 +142,6 @@
      "target": "sass",
      "distractors": [
       "mass",
-      "mam"
-     ]
-    },
-    {
-     "target": "mass",
-     "distractors": [
-      "sass",
       "mam"
      ]
     }
@@ -220,24 +168,6 @@
       "m",
       "a",
       "s"
-     ]
-    },
-    {
-     "word": "ma",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      }
-     ],
-     "tilePool": [
-      "s",
-      "m",
-      "a"
      ]
     }
    ]
@@ -278,14 +208,6 @@
       "m"
      ],
      "phoneme": "/t/"
-    },
-    {
-     "correct": "t",
-     "distractors": [
-      "a",
-      "m"
-     ],
-     "phoneme": "/t/"
     }
    ],
    "blendRounds": [
@@ -293,13 +215,6 @@
      "target": "at",
      "distractors": [
       "am",
-      "mam"
-     ]
-    },
-    {
-     "target": "mat",
-     "distractors": [
-      "tat",
       "mam"
      ]
     }
@@ -326,29 +241,6 @@
       "s",
       "t",
       "a"
-     ]
-    },
-    {
-     "word": "mat",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "t",
-      "s",
-      "a",
-      "m"
      ]
     }
    ]
@@ -406,13 +298,6 @@
       "am",
       "tam"
      ]
-    },
-    {
-     "target": "am",
-     "distractors": [
-      "at",
-      "sat"
-     ]
     }
    ]
   },
@@ -438,25 +323,6 @@
       "m",
       "a",
       "t"
-     ]
-    },
-    {
-     "word": "am",
-     "tiles": [
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "m",
-       "p": "/m/"
-      }
-     ],
-     "tilePool": [
-      "m",
-      "a",
-      "t",
-      "s"
      ]
     }
    ]
@@ -502,14 +368,6 @@
       "s"
      ],
      "phoneme": "/p/"
-    },
-    {
-     "correct": "p",
-     "distractors": [
-      "s",
-      "m"
-     ],
-     "phoneme": "/p/"
     }
    ],
    "blendRounds": [
@@ -518,13 +376,6 @@
      "distractors": [
       "mat",
       "sap"
-     ]
-    },
-    {
-     "target": "pat",
-     "distractors": [
-      "sat",
-      "tat"
      ]
     }
    ]
@@ -556,30 +407,6 @@
       "p",
       "a",
       "s"
-     ]
-    },
-    {
-     "word": "map",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      }
-     ],
-     "tilePool": [
-      "m",
-      "s",
-      "a",
-      "p",
-      "t"
      ]
     }
    ]
@@ -623,14 +450,6 @@
       "a"
      ],
      "phoneme": "/f/"
-    },
-    {
-     "correct": "f",
-     "distractors": [
-      "p",
-      "s"
-     ],
-     "phoneme": "/f/"
     }
    ],
    "blendRounds": [
@@ -639,13 +458,6 @@
      "distractors": [
       "sap",
       "mam"
-     ]
-    },
-    {
-     "target": "fat",
-     "distractors": [
-      "pat",
-      "sat"
      ]
     }
    ]
@@ -676,30 +488,6 @@
       "f",
       "p",
       "m",
-      "t"
-     ]
-    },
-    {
-     "word": "sat",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "f",
-      "p",
-      "a",
-      "s",
       "t"
      ]
     }
@@ -745,14 +533,6 @@
       "f"
      ],
      "phoneme": "/ĭ/"
-    },
-    {
-     "correct": "i",
-     "distractors": [
-      "a",
-      "p"
-     ],
-     "phoneme": "/ĭ/"
     }
    ],
    "blendRounds": [
@@ -761,13 +541,6 @@
      "distractors": [
       "at",
       "pit"
-     ]
-    },
-    {
-     "target": "sit",
-     "distractors": [
-      "sip",
-      "sat"
      ]
     }
    ]
@@ -794,30 +567,6 @@
       "t",
       "f",
       "i"
-     ]
-    },
-    {
-     "word": "sit",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "f",
-      "i",
-      "s",
-      "a",
-      "t"
      ]
     }
    ]
@@ -858,14 +607,6 @@
       "t"
      ],
      "phoneme": "/n/"
-    },
-    {
-     "correct": "n",
-     "distractors": [
-      "m",
-      "a"
-     ],
-     "phoneme": "/n/"
     }
    ],
    "blendRounds": [
@@ -874,13 +615,6 @@
      "distractors": [
       "pit",
       "fin"
-     ]
-    },
-    {
-     "target": "fin",
-     "distractors": [
-      "pin",
-      "tin"
      ]
     }
    ]
@@ -912,30 +646,6 @@
       "a",
       "m",
       "p"
-     ]
-    },
-    {
-     "word": "pin",
-     "tiles": [
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      }
-     ],
-     "tilePool": [
-      "n",
-      "a",
-      "p",
-      "i",
-      "m"
      ]
     }
    ]
@@ -997,13 +707,6 @@
       "sap",
       "tat"
      ]
-    },
-    {
-     "target": "sit",
-     "distractors": [
-      "fit",
-      "pit"
-     ]
     }
    ]
   },
@@ -1034,30 +737,6 @@
       "s",
       "i",
       "a"
-     ]
-    },
-    {
-     "word": "sit",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "a",
-      "s",
-      "t",
-      "i",
-      "n"
      ]
     }
    ]
@@ -1117,13 +796,6 @@
       "mam",
       "tan"
      ]
-    },
-    {
-     "target": "fan",
-     "distractors": [
-      "fat",
-      "pan"
-     ]
     }
    ]
   },
@@ -1149,30 +821,6 @@
       "a",
       "i",
       "n"
-     ]
-    },
-    {
-     "word": "man",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      }
-     ],
-     "tilePool": [
-      "a",
-      "n",
-      "f",
-      "i",
-      "m"
      ]
     }
    ]
@@ -1217,14 +865,6 @@
       "i"
      ],
      "phoneme": "/ŏ/"
-    },
-    {
-     "correct": "o",
-     "distractors": [
-      "i",
-      "a"
-     ],
-     "phoneme": "/ŏ/"
     }
    ],
    "blendRounds": [
@@ -1233,13 +873,6 @@
      "distractors": [
       "pop",
       "pit"
-     ]
-    },
-    {
-     "target": "mop",
-     "distractors": [
-      "pop",
-      "map"
      ]
     }
    ]
@@ -1266,30 +899,6 @@
       "o",
       "n",
       "m"
-     ]
-    },
-    {
-     "word": "not",
-     "tiles": [
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "m",
-      "t",
-      "o",
-      "n",
-      "a"
      ]
     }
    ]
@@ -1338,14 +947,6 @@
       "t"
      ],
      "phoneme": "/d/"
-    },
-    {
-     "correct": "d",
-     "distractors": [
-      "t",
-      "p"
-     ],
-     "phoneme": "/d/"
     }
    ],
    "blendRounds": [
@@ -1354,13 +955,6 @@
      "distractors": [
       "did",
       "mad"
-     ]
-    },
-    {
-     "target": "dot",
-     "distractors": [
-      "pot",
-      "not"
      ]
     }
    ]
@@ -1392,30 +986,6 @@
       "i",
       "d",
       "a"
-     ]
-    },
-    {
-     "word": "dot",
-     "tiles": [
-      {
-       "g": "d",
-       "p": "/d/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "f",
-      "i",
-      "t",
-      "d",
-      "o"
      ]
     }
    ]
@@ -1458,14 +1028,6 @@
       "f"
      ],
      "phoneme": "/k/"
-    },
-    {
-     "correct": "c",
-     "distractors": [
-      "m",
-      "s"
-     ],
-     "phoneme": "/k/"
     }
    ],
    "blendRounds": [
@@ -1474,13 +1036,6 @@
      "distractors": [
       "fat",
       "mat"
-     ]
-    },
-    {
-     "target": "cap",
-     "distractors": [
-      "cat",
-      "can"
      ]
     }
    ]
@@ -1512,30 +1067,6 @@
       "d",
       "a",
       "t"
-     ]
-    },
-    {
-     "word": "cap",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      }
-     ],
-     "tilePool": [
-      "n",
-      "a",
-      "c",
-      "i",
-      "p"
      ]
     }
    ]
@@ -1582,14 +1113,6 @@
       "i"
      ],
      "phoneme": "/ŭ/"
-    },
-    {
-     "correct": "u",
-     "distractors": [
-      "i",
-      "o"
-     ],
-     "phoneme": "/ŭ/"
     }
    ],
    "blendRounds": [
@@ -1598,13 +1121,6 @@
      "distractors": [
       "cap",
       "cut"
-     ]
-    },
-    {
-     "target": "nut",
-     "distractors": [
-      "cut",
-      "not"
      ]
     }
    ]
@@ -1631,30 +1147,6 @@
       "p",
       "d",
       "a"
-     ]
-    },
-    {
-     "word": "cup",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "u",
-       "p": "/ŭ/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      }
-     ],
-     "tilePool": [
-      "i",
-      "p",
-      "u",
-      "t",
-      "c"
      ]
     }
    ]
@@ -1700,14 +1192,6 @@
       "p"
      ],
      "phoneme": "/g/"
-    },
-    {
-     "correct": "g",
-     "distractors": [
-      "f",
-      "n"
-     ],
-     "phoneme": "/g/"
     }
    ],
    "blendRounds": [
@@ -1716,13 +1200,6 @@
      "distractors": [
       "pin",
       "dig"
-     ]
-    },
-    {
-     "target": "mug",
-     "distractors": [
-      "mud",
-      "dug"
      ]
     }
    ]
@@ -1754,30 +1231,6 @@
       "u",
       "n",
       "a"
-     ]
-    },
-    {
-     "word": "got",
-     "tiles": [
-      {
-       "g": "g",
-       "p": "/g/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "g",
-      "t",
-      "n",
-      "i",
-      "o"
      ]
     }
    ]
@@ -1822,14 +1275,6 @@
       "d"
      ],
      "phoneme": "/b/"
-    },
-    {
-     "correct": "b",
-     "distractors": [
-      "p",
-      "d"
-     ],
-     "phoneme": "/b/"
     }
    ],
    "blendRounds": [
@@ -1838,13 +1283,6 @@
      "distractors": [
       "sat",
       "cat"
-     ]
-    },
-    {
-     "target": "bug",
-     "distractors": [
-      "big",
-      "bus"
      ]
     }
    ]
@@ -1875,30 +1313,6 @@
       "o",
       "p",
       "t",
-      "b"
-     ]
-    },
-    {
-     "word": "bib",
-     "tiles": [
-      {
-       "g": "b",
-       "p": "/b/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "b",
-       "p": "/b/"
-      }
-     ],
-     "tilePool": [
-      "i",
-      "d",
-      "b",
-      "a",
       "b"
      ]
     }
@@ -1945,14 +1359,6 @@
       "i"
      ],
      "phoneme": "/ĕ/"
-    },
-    {
-     "correct": "e",
-     "distractors": [
-      "o",
-      "i"
-     ],
-     "phoneme": "/ĕ/"
     }
    ],
    "blendRounds": [
@@ -1961,13 +1367,6 @@
      "distractors": [
       "bud",
       "beg"
-     ]
-    },
-    {
-     "target": "pet",
-     "distractors": [
-      "pit",
-      "met"
      ]
     }
    ]
@@ -1998,30 +1397,6 @@
       "i",
       "u",
       "e",
-      "d"
-     ]
-    },
-    {
-     "word": "pet",
-     "tiles": [
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "t",
-      "p",
-      "e",
-      "o",
       "d"
      ]
     }
@@ -2085,13 +1460,6 @@
       "bog",
       "beg"
      ]
-    },
-    {
-     "target": "bug",
-     "distractors": [
-      "mug",
-      "dug"
-     ]
     }
    ]
   },
@@ -2122,30 +1490,6 @@
       "b",
       "u",
       "a"
-     ]
-    },
-    {
-     "word": "beg",
-     "tiles": [
-      {
-       "g": "b",
-       "p": "/b/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "g",
-       "p": "/g/"
-      }
-     ],
-     "tilePool": [
-      "e",
-      "b",
-      "o",
-      "g",
-      "d"
      ]
     }
    ]
@@ -2194,14 +1538,6 @@
       "est"
      ],
      "phoneme": "/s/"
-    },
-    {
-     "correct": "s",
-     "distractors": [
-      "re",
-      "est"
-     ],
-     "phoneme": "/s/"
     }
    ],
    "blendRounds": [
@@ -2210,13 +1546,6 @@
      "distractors": [
       "mass",
       "tin"
-     ]
-    },
-    {
-     "target": "cats",
-     "distractors": [
-      "bats",
-      "mops"
      ]
     }
    ]
@@ -2253,35 +1582,6 @@
       "d",
       "a",
       "t"
-     ]
-    },
-    {
-     "word": "pets",
-     "tiles": [
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      }
-     ],
-     "tilePool": [
-      "p",
-      "s",
-      "o",
-      "e",
-      "t",
-      "d"
      ]
     }
    ]
@@ -2329,14 +1629,6 @@
       "est"
      ],
      "phoneme": "/z/"
-    },
-    {
-     "correct": "s",
-     "distractors": [
-      "un",
-      "es"
-     ],
-     "phoneme": "/z/"
     }
    ],
    "blendRounds": [
@@ -2345,13 +1637,6 @@
      "distractors": [
       "bag",
       "cast"
-     ]
-    },
-    {
-     "target": "bugs",
-     "distractors": [
-      "bag",
-      "sat"
      ]
     }
    ]
@@ -2388,35 +1673,6 @@
       "d",
       "t",
       "g"
-     ]
-    },
-    {
-     "word": "bugs",
-     "tiles": [
-      {
-       "g": "b",
-       "p": "/b/"
-      },
-      {
-       "g": "u",
-       "p": "/ŭ/"
-      },
-      {
-       "g": "g",
-       "p": "/g/"
-      },
-      {
-       "g": "s",
-       "p": "/z/"
-      }
-     ],
-     "tilePool": [
-      "b",
-      "i",
-      "g",
-      "u",
-      "d",
-      "s"
      ]
     }
    ]
@@ -2463,14 +1719,6 @@
       "d"
      ],
      "phoneme": "/k/"
-    },
-    {
-     "correct": "k",
-     "distractors": [
-      "c",
-      "p"
-     ],
-     "phoneme": "/k/"
     }
    ],
    "blendRounds": [
@@ -2479,13 +1727,6 @@
      "distractors": [
       "kin",
       "pit"
-     ]
-    },
-    {
-     "target": "kid",
-     "distractors": [
-      "kin",
-      "kit"
      ]
     }
    ]
@@ -2517,30 +1758,6 @@
       "k",
       "i",
       "e"
-     ]
-    },
-    {
-     "word": "kid",
-     "tiles": [
-      {
-       "g": "k",
-       "p": "/k/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "k",
-      "c",
-      "d",
-      "o",
-      "i"
      ]
     }
    ]
@@ -2586,14 +1803,6 @@
       "p"
      ],
      "phoneme": "/h/"
-    },
-    {
-     "correct": "h",
-     "distractors": [
-      "o",
-      "c"
-     ],
-     "phoneme": "/h/"
     }
    ],
    "blendRounds": [
@@ -2602,13 +1811,6 @@
      "distractors": [
       "pat",
       "cat"
-     ]
-    },
-    {
-     "target": "hen",
-     "distractors": [
-      "ten",
-      "pen"
      ]
     }
    ]
@@ -2640,30 +1842,6 @@
       "e",
       "d",
       "h"
-     ]
-    },
-    {
-     "word": "hen",
-     "tiles": [
-      {
-       "g": "h",
-       "p": "/h/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      }
-     ],
-     "tilePool": [
-      "p",
-      "h",
-      "a",
-      "n",
-      "e"
      ]
     }
    ]
@@ -2714,14 +1892,6 @@
       "u"
      ],
      "phoneme": "/r/"
-    },
-    {
-     "correct": "r",
-     "distractors": [
-      "e",
-      "u"
-     ],
-     "phoneme": "/r/"
     }
    ],
    "blendRounds": [
@@ -2730,13 +1900,6 @@
      "distractors": [
       "mat",
       "fat"
-     ]
-    },
-    {
-     "target": "red",
-     "distractors": [
-      "fed",
-      "rod"
      ]
     }
    ]
@@ -2768,30 +1931,6 @@
       "a",
       "e",
       "c"
-     ]
-    },
-    {
-     "word": "red",
-     "tiles": [
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "d",
-      "m",
-      "u",
-      "r",
-      "e"
      ]
     }
    ]
@@ -2839,14 +1978,6 @@
       "t"
      ],
      "phoneme": "/r/"
-    },
-    {
-     "correct": "r",
-     "distractors": [
-      "g",
-      "u"
-     ],
-     "phoneme": "/r/"
     }
    ],
    "blendRounds": [
@@ -2855,13 +1986,6 @@
      "distractors": [
       "trap",
       "pin"
-     ]
-    },
-    {
-     "target": "frog",
-     "distractors": [
-      "kit",
-      "nut"
      ]
     }
    ]
@@ -2898,35 +2022,6 @@
       "b",
       "k",
       "c"
-     ]
-    },
-    {
-     "word": "drip",
-     "tiles": [
-      {
-       "g": "d",
-       "p": "/d/"
-      },
-      {
-       "g": "r",
-       "p": "/r/ in blends"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      }
-     ],
-     "tilePool": [
-      "r",
-      "u",
-      "i",
-      "e",
-      "d",
-      "p"
      ]
     }
    ]
@@ -2974,14 +2069,6 @@
       "m"
      ],
      "phoneme": "/l/"
-    },
-    {
-     "correct": "l",
-     "distractors": [
-      "o",
-      "i"
-     ],
-     "phoneme": "/l/"
     }
    ],
    "blendRounds": [
@@ -2990,13 +2077,6 @@
      "distractors": [
       "did",
       "lit"
-     ]
-    },
-    {
-     "target": "log",
-     "distractors": [
-      "lot",
-      "bog"
      ]
     }
    ]
@@ -3028,30 +2108,6 @@
       "a",
       "b",
       "l"
-     ]
-    },
-    {
-     "word": "lid",
-     "tiles": [
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "l",
-      "o",
-      "d",
-      "i",
-      "p"
      ]
     }
    ]
@@ -3099,14 +2155,6 @@
       "i"
      ],
      "phoneme": "/l/"
-    },
-    {
-     "correct": "l",
-     "distractors": [
-      "u",
-      "i"
-     ],
-     "phoneme": "/l/"
     }
    ],
    "blendRounds": [
@@ -3115,13 +2163,6 @@
      "distractors": [
       "clip",
       "bed"
-     ]
-    },
-    {
-     "target": "flag",
-     "distractors": [
-      "lap",
-      "crab"
      ]
     }
    ]
@@ -3158,35 +2199,6 @@
       "p",
       "k",
       "a"
-     ]
-    },
-    {
-     "word": "flag",
-     "tiles": [
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "l",
-       "p": "/l/ in blends"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "g",
-       "p": "/g/"
-      }
-     ],
-     "tilePool": [
-      "a",
-      "g",
-      "f",
-      "o",
-      "l",
-      "i"
      ]
     }
    ]
@@ -3235,14 +2247,6 @@
       "k"
      ],
      "phoneme": "/w/"
-    },
-    {
-     "correct": "w",
-     "distractors": [
-      "e",
-      "o"
-     ],
-     "phoneme": "/w/"
     }
    ],
    "blendRounds": [
@@ -3251,13 +2255,6 @@
      "distractors": [
       "fig",
       "win"
-     ]
-    },
-    {
-     "target": "web",
-     "distractors": [
-      "wet",
-      "hip"
      ]
     }
    ]
@@ -3289,30 +2286,6 @@
       "t",
       "w",
       "d"
-     ]
-    },
-    {
-     "word": "wig",
-     "tiles": [
-      {
-       "g": "w",
-       "p": "/w/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "g",
-       "p": "/g/"
-      }
-     ],
-     "tilePool": [
-      "k",
-      "g",
-      "i",
-      "w",
-      "u"
      ]
     }
    ]
@@ -3361,14 +2334,6 @@
       "a"
      ],
      "phoneme": "/j/"
-    },
-    {
-     "correct": "j",
-     "distractors": [
-      "g",
-      "f"
-     ],
-     "phoneme": "/j/"
     }
    ],
    "blendRounds": [
@@ -3377,13 +2342,6 @@
      "distractors": [
       "net",
       "met"
-     ]
-    },
-    {
-     "target": "jump",
-     "distractors": [
-      "lump",
-      "sat"
      ]
     }
    ]
@@ -3415,30 +2373,6 @@
       "a",
       "e",
       "g"
-     ]
-    },
-    {
-     "word": "jet",
-     "tiles": [
-      {
-       "g": "j",
-       "p": "/j/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "g",
-      "t",
-      "j",
-      "e",
-      "i"
      ]
     }
    ]
@@ -3484,14 +2418,6 @@
       "l"
      ],
      "phoneme": "/y/"
-    },
-    {
-     "correct": "y",
-     "distractors": [
-      "h",
-      "i"
-     ],
-     "phoneme": "/y/"
     }
    ],
    "blendRounds": [
@@ -3500,13 +2426,6 @@
      "distractors": [
       "yap",
       "drum"
-     ]
-    },
-    {
-     "target": "yes",
-     "distractors": [
-      "yet",
-      "sun"
      ]
     }
    ]
@@ -3538,30 +2457,6 @@
       "e",
       "s",
       "u"
-     ]
-    },
-    {
-     "word": "yet",
-     "tiles": [
-      {
-       "g": "y",
-       "p": "/y/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "y",
-      "u",
-      "j",
-      "t",
-      "e"
      ]
     }
    ]
@@ -3607,14 +2502,6 @@
       "t"
      ],
      "phoneme": "/ks/"
-    },
-    {
-     "correct": "x",
-     "distractors": [
-      "p",
-      "c"
-     ],
-     "phoneme": "/ks/"
     }
    ],
    "blendRounds": [
@@ -3623,13 +2510,6 @@
      "distractors": [
       "fox",
       "bog"
-     ]
-    },
-    {
-     "target": "fox",
-     "distractors": [
-      "box",
-      "fix"
      ]
     }
    ]
@@ -3661,30 +2541,6 @@
       "p",
       "o",
       "b"
-     ]
-    },
-    {
-     "word": "fox",
-     "tiles": [
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "x",
-       "p": "/ks/"
-      }
-     ],
-     "tilePool": [
-      "d",
-      "e",
-      "o",
-      "f",
-      "x"
      ]
     }
    ]
@@ -3736,14 +2592,6 @@
       "c"
      ],
      "phoneme": "/kw/"
-    },
-    {
-     "correct": "qu",
-     "distractors": [
-      "s",
-      "p"
-     ],
-     "phoneme": "/kw/"
     }
    ],
    "blendRounds": [
@@ -3753,20 +2601,12 @@
       "yelp",
       "snip"
      ]
-    },
-    {
-     "target": "quit",
-     "distractors": [
-      "quip",
-      "tubs"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "q",
-    "u"
+    "q"
    ],
    "buildWords": [
     {
@@ -3791,35 +2631,6 @@
       "a",
       "b",
       "t"
-     ]
-    },
-    {
-     "word": "quest",
-     "tiles": [
-      {
-       "g": "qu",
-       "p": "/kw/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "m",
-      "e",
-      "s",
-      "t",
-      "i",
-      "qu"
      ]
     }
    ]
@@ -3866,14 +2677,6 @@
       "c"
      ],
      "phoneme": "/v/"
-    },
-    {
-     "correct": "v",
-     "distractors": [
-      "f",
-      "a"
-     ],
-     "phoneme": "/v/"
     }
    ],
    "blendRounds": [
@@ -3882,13 +2685,6 @@
      "distractors": [
       "vat",
       "fan"
-     ]
-    },
-    {
-     "target": "vest",
-     "distractors": [
-      "rest",
-      "cab"
      ]
     }
    ]
@@ -3919,30 +2715,6 @@
       "f",
       "n",
       "a",
-      "e"
-     ]
-    },
-    {
-     "word": "vet",
-     "tiles": [
-      {
-       "g": "v",
-       "p": "/v/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "o",
-      "t",
-      "f",
-      "v",
       "e"
      ]
     }
@@ -3993,14 +2765,6 @@
       "v"
      ],
      "phoneme": "/z/"
-    },
-    {
-     "correct": "z",
-     "distractors": [
-      "s",
-      "qu"
-     ],
-     "phoneme": "/z/"
     }
    ],
    "blendRounds": [
@@ -4009,13 +2773,6 @@
      "distractors": [
       "dip",
       "rip"
-     ]
-    },
-    {
-     "target": "zap",
-     "distractors": [
-      "cap",
-      "zag"
      ]
     }
    ]
@@ -4046,30 +2803,6 @@
       "i",
       "s",
       "u",
-      "z"
-     ]
-    },
-    {
-     "word": "zap",
-     "tiles": [
-      {
-       "g": "z",
-       "p": "/z/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      }
-     ],
-     "tilePool": [
-      "s",
-      "u",
-      "a",
-      "p",
       "z"
      ]
     }
@@ -4134,13 +2867,6 @@
       "mam",
       "hat"
      ]
-    },
-    {
-     "target": "sand",
-     "distractors": [
-      "snug",
-      "cab"
-     ]
     }
    ]
   },
@@ -4171,35 +2897,6 @@
       "h",
       "a",
       "e"
-     ]
-    },
-    {
-     "word": "sand",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "z",
-      "i",
-      "d",
-      "s",
-      "a",
-      "n"
      ]
     }
    ]
@@ -4262,13 +2959,6 @@
       "stamp",
       "scrap"
      ]
-    },
-    {
-     "target": "twig",
-     "distractors": [
-      "twin",
-      "man"
-     ]
     }
    ]
   },
@@ -4314,35 +3004,6 @@
       "z",
       "n",
       "p"
-     ]
-    },
-    {
-     "word": "twig",
-     "tiles": [
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "w",
-       "p": "/w/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "g",
-       "p": "/g/"
-      }
-     ],
-     "tilePool": [
-      "d",
-      "j",
-      "i",
-      "t",
-      "g",
-      "w"
      ]
     }
    ]
@@ -4407,13 +3068,6 @@
       "fat",
       "squid"
      ]
-    },
-    {
-     "target": "frost",
-     "distractors": [
-      "quit",
-      "crop"
-     ]
     }
    ]
   },
@@ -4454,40 +3108,6 @@
       "v",
       "j",
       "o"
-     ]
-    },
-    {
-     "word": "stomp",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      }
-     ],
-     "tilePool": [
-      "p",
-      "o",
-      "m",
-      "s",
-      "z",
-      "t",
-      "d"
      ]
     }
    ]
@@ -4554,13 +3174,6 @@
       "spit",
       "spot"
      ]
-    },
-    {
-     "target": "spit",
-     "distractors": [
-      "spin",
-      "spot"
-     ]
     }
    ]
   },
@@ -4596,35 +3209,6 @@
       "p",
       "s",
       "d"
-     ]
-    },
-    {
-     "word": "spit",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "s",
-      "t",
-      "p",
-      "d",
-      "i",
-      "z"
      ]
     }
    ]
@@ -4686,13 +3270,6 @@
       "stomp",
       "stamp"
      ]
-    },
-    {
-     "target": "drum",
-     "distractors": [
-      "tan",
-      "box"
-     ]
     }
    ]
   },
@@ -4733,40 +3310,6 @@
       "t",
       "s",
       "f"
-     ]
-    },
-    {
-     "word": "crust",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "u",
-       "p": "/ŭ/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "u",
-      "s",
-      "t",
-      "x",
-      "c",
-      "r",
-      "k"
      ]
     }
    ]
@@ -4834,13 +3377,6 @@
       "rest",
       "vest"
      ]
-    },
-    {
-     "target": "slept",
-     "distractors": [
-      "trust",
-      "quip"
-     ]
     }
    ]
   },
@@ -4881,40 +3417,6 @@
       "l",
       "t",
       "z"
-     ]
-    },
-    {
-     "word": "spend",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "z",
-      "p",
-      "d",
-      "n",
-      "s",
-      "e",
-      "a"
      ]
     }
    ]
@@ -4975,13 +3477,6 @@
       "stomp",
       "stamp"
      ]
-    },
-    {
-     "target": "strap",
-     "distractors": [
-      "scrap",
-      "strip"
-     ]
     }
    ]
   },
@@ -5022,40 +3517,6 @@
       "t",
       "s",
       "a"
-     ]
-    },
-    {
-     "word": "strip",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      }
-     ],
-     "tilePool": [
-      "s",
-      "i",
-      "d",
-      "z",
-      "r",
-      "t",
-      "p"
      ]
     }
    ]
@@ -5125,19 +3586,11 @@
       "yell",
       "next"
      ]
-    },
-    {
-     "target": "hill",
-     "distractors": [
-      "sob",
-      "fans"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "f",
     "f"
    ],
    "buildWords": [
@@ -5168,35 +3621,6 @@
       "l",
       "i",
       "k"
-     ]
-    },
-    {
-     "word": "stuff",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "u",
-       "p": "/ŭ/"
-      },
-      {
-       "g": "ff",
-       "p": "/f/ /l/ /s/ /z/"
-      }
-     ],
-     "tilePool": [
-      "t",
-      "u",
-      "ff",
-      "s",
-      "z",
-      "d"
      ]
     }
    ]
@@ -5260,13 +3684,6 @@
       "tall",
       "call"
      ]
-    },
-    {
-     "target": "tall",
-     "distractors": [
-      "wall",
-      "ball"
-     ]
     }
    ]
   },
@@ -5297,30 +3714,6 @@
       "e",
       "p",
       "b"
-     ]
-    },
-    {
-     "word": "tall",
-     "tiles": [
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "ll",
-       "p": "/l/"
-      }
-     ],
-     "tilePool": [
-      "a",
-      "ll",
-      "t",
-      "d",
-      "u"
      ]
     }
    ]
@@ -5366,14 +3759,6 @@
       "c"
      ],
      "phoneme": "/k/"
-    },
-    {
-     "correct": "ck",
-     "distractors": [
-      "c",
-      "k"
-     ],
-     "phoneme": "/k/"
     }
    ],
    "blendRounds": [
@@ -5383,20 +3768,12 @@
       "skip",
       "tam"
      ]
-    },
-    {
-     "target": "rock",
-     "distractors": [
-      "spit",
-      "quit"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "c",
-    "k"
+    "c"
    ],
    "buildWords": [
     {
@@ -5421,30 +3798,6 @@
       "ck",
       "b",
       "p"
-     ]
-    },
-    {
-     "word": "duck",
-     "tiles": [
-      {
-       "g": "d",
-       "p": "/d/"
-      },
-      {
-       "g": "u",
-       "p": "/ŭ/"
-      },
-      {
-       "g": "ck",
-       "p": "/k/"
-      }
-     ],
-     "tilePool": [
-      "o",
-      "u",
-      "p",
-      "ck",
-      "d"
      ]
     }
    ]
@@ -5494,14 +3847,6 @@
       "s"
      ],
      "phoneme": "/sh/"
-    },
-    {
-     "correct": "sh",
-     "distractors": [
-      "s",
-      "z"
-     ],
-     "phoneme": "/sh/"
     }
    ],
    "blendRounds": [
@@ -5511,20 +3856,12 @@
       "shop",
       "slip"
      ]
-    },
-    {
-     "target": "fish",
-     "distractors": [
-      "fist",
-      "dish"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "s",
-    "h"
+    "s"
    ],
    "buildWords": [
     {
@@ -5549,30 +3886,6 @@
       "i",
       "z",
       "p"
-     ]
-    },
-    {
-     "word": "fish",
-     "tiles": [
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "sh",
-       "p": "/sh/"
-      }
-     ],
-     "tilePool": [
-      "sh",
-      "e",
-      "f",
-      "i",
-      "v"
      ]
     }
    ]
@@ -5617,14 +3930,6 @@
       "sh"
      ],
      "phoneme": "/th/"
-    },
-    {
-     "correct": "th",
-     "distractors": [
-      "f",
-      "v"
-     ],
-     "phoneme": "/th/"
     }
    ],
    "blendRounds": [
@@ -5634,20 +3939,12 @@
       "mist",
       "pond"
      ]
-    },
-    {
-     "target": "that",
-     "distractors": [
-      "than",
-      "stamp"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "t",
-    "h"
+    "t"
    ],
    "buildWords": [
     {
@@ -5672,30 +3969,6 @@
       "i",
       "u",
       "th"
-     ]
-    },
-    {
-     "word": "that",
-     "tiles": [
-      {
-       "g": "th",
-       "p": "/th/ (voiced)"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "t",
-      "a",
-      "i",
-      "th",
-      "sh"
      ]
     }
    ]
@@ -5737,14 +4010,6 @@
       "v"
      ],
      "phoneme": "/th/"
-    },
-    {
-     "correct": "th",
-     "distractors": [
-      "sh",
-      "v"
-     ],
-     "phoneme": "/th/"
     }
    ],
    "blendRounds": [
@@ -5754,20 +4019,12 @@
       "bath",
       "math"
      ]
-    },
-    {
-     "target": "bath",
-     "distractors": [
-      "path",
-      "math"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "t",
-    "h"
+    "t"
    ],
    "buildWords": [
     {
@@ -5792,30 +4049,6 @@
       "n",
       "th",
       "i"
-     ]
-    },
-    {
-     "word": "thick",
-     "tiles": [
-      {
-       "g": "th",
-       "p": "/th/ (unvoiced)"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "ck",
-       "p": "/k/"
-      }
-     ],
-     "tilePool": [
-      "i",
-      "sh",
-      "a",
-      "th",
-      "ck"
      ]
     }
    ]
@@ -5864,14 +4097,6 @@
       "th"
      ],
      "phoneme": "/ch/"
-    },
-    {
-     "correct": "ch",
-     "distractors": [
-      "th",
-      "sh"
-     ],
-     "phoneme": "/ch/"
     }
    ],
    "blendRounds": [
@@ -5881,20 +4106,12 @@
       "chin",
       "chop"
      ]
-    },
-    {
-     "target": "lunch",
-     "distractors": [
-      "pigs",
-      "spend"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "c",
-    "h"
+    "c"
    ],
    "buildWords": [
     {
@@ -5919,30 +4136,6 @@
       "a",
       "sh",
       "i"
-     ]
-    },
-    {
-     "word": "chop",
-     "tiles": [
-      {
-       "g": "ch",
-       "p": "/ch/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      }
-     ],
-     "tilePool": [
-      "e",
-      "th",
-      "ch",
-      "p",
-      "o"
      ]
     }
    ]
@@ -6007,20 +4200,12 @@
       "math",
       "past"
      ]
-    },
-    {
-     "target": "shed",
-     "distractors": [
-      "frost",
-      "hug"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "s",
-    "h"
+    "s"
    ],
    "buildWords": [
     {
@@ -6045,30 +4230,6 @@
       "sh",
       "s",
       "e"
-     ]
-    },
-    {
-     "word": "check",
-     "tiles": [
-      {
-       "g": "ch",
-       "p": "/ch/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "ck",
-       "p": "/k/"
-      }
-     ],
-     "tilePool": [
-      "sh",
-      "e",
-      "ck",
-      "ch",
-      "a"
      ]
     }
    ]
@@ -6131,20 +4292,12 @@
       "then",
       "troll"
      ]
-    },
-    {
-     "target": "which",
-     "distractors": [
-      "cats",
-      "stamp"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "w",
-    "h"
+    "w"
    ],
    "buildWords": [
     {
@@ -6169,30 +4322,6 @@
       "wh",
       "n",
       "i"
-     ]
-    },
-    {
-     "word": "which",
-     "tiles": [
-      {
-       "g": "wh",
-       "p": "/w/ /f/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "ch",
-       "p": "/ch/"
-      }
-     ],
-     "tilePool": [
-      "i",
-      "wh",
-      "ch",
-      "sh",
-      "e"
      ]
     }
    ]
@@ -6242,14 +4371,6 @@
       "r"
      ],
      "phoneme": "/ŋ/"
-    },
-    {
-     "correct": "ng",
-     "distractors": [
-      "c",
-      "x"
-     ],
-     "phoneme": "/ŋ/"
     }
    ],
    "blendRounds": [
@@ -6259,20 +4380,12 @@
       "sing",
       "king"
      ]
-    },
-    {
-     "target": "king",
-     "distractors": [
-      "sing",
-      "ring"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "n",
-    "g"
+    "n"
    ],
    "buildWords": [
     {
@@ -6297,30 +4410,6 @@
       "i",
       "r",
       "sh"
-     ]
-    },
-    {
-     "word": "sing",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "ng",
-       "p": "/ŋ/"
-      }
-     ],
-     "tilePool": [
-      "z",
-      "ng",
-      "i",
-      "s",
-      "e"
      ]
     }
    ]
@@ -6365,14 +4454,6 @@
       "ss"
      ],
      "phoneme": "/ŋk/"
-    },
-    {
-     "correct": "nk",
-     "distractors": [
-      "f",
-      "ck"
-     ],
-     "phoneme": "/ŋk/"
     }
    ],
    "blendRounds": [
@@ -6382,20 +4463,12 @@
       "sing",
       "pink"
      ]
-    },
-    {
-     "target": "pink",
-     "distractors": [
-      "sink",
-      "bell"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "n",
-    "k"
+    "n"
    ],
    "buildWords": [
     {
@@ -6420,30 +4493,6 @@
       "i",
       "nk",
       "e"
-     ]
-    },
-    {
-     "word": "sink",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "nk",
-       "p": "/ŋk/"
-      }
-     ],
-     "tilePool": [
-      "o",
-      "nk",
-      "i",
-      "s",
-      "sh"
      ]
     }
    ]
@@ -6508,20 +4557,12 @@
       "strip",
       "velvet"
      ]
-    },
-    {
-     "target": "thank",
-     "distractors": [
-      "think",
-      "yelp"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "s",
-    "h"
+    "s"
    ],
    "buildWords": [
     {
@@ -6551,30 +4592,6 @@
       "ch",
       "i",
       "wh"
-     ]
-    },
-    {
-     "word": "thank",
-     "tiles": [
-      {
-       "g": "th",
-       "p": "/th/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "nk",
-       "p": "/nk/"
-      }
-     ],
-     "tilePool": [
-      "th",
-      "nk",
-      "o",
-      "a",
-      "sh"
      ]
     }
    ]
@@ -6621,14 +4638,6 @@
       "i"
      ],
      "phoneme": "/ā/"
-    },
-    {
-     "correct": "a_e",
-     "distractors": [
-      "u",
-      "a"
-     ],
-     "phoneme": "/ā/"
     }
    ],
    "blendRounds": [
@@ -6638,20 +4647,12 @@
       "lake",
       "make"
      ]
-    },
-    {
-     "target": "game",
-     "distractors": [
-      "name",
-      "zag"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "a",
-    "e"
+    "a"
    ],
    "buildWords": [
     {
@@ -6683,37 +4684,6 @@
       "k",
       "x",
       "u"
-     ]
-    },
-    {
-     "word": "make",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "a",
-       "p": "/ā/",
-       "linkId": 1
-      },
-      {
-       "g": "k",
-       "p": "/k/"
-      },
-      {
-       "g": "e",
-       "p": "",
-       "linkId": 1
-      }
-     ],
-     "tilePool": [
-      "a",
-      "ck",
-      "e",
-      "n",
-      "k",
-      "m"
      ]
     }
    ]
@@ -6757,14 +4727,6 @@
       "u"
      ],
      "phoneme": "/ī/"
-    },
-    {
-     "correct": "i_e",
-     "distractors": [
-      "i",
-      "e"
-     ],
-     "phoneme": "/ī/"
     }
    ],
    "blendRounds": [
@@ -6774,20 +4736,12 @@
       "mam",
       "then"
      ]
-    },
-    {
-     "target": "kite",
-     "distractors": [
-      "bug",
-      "mops"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "i",
-    "e"
+    "i"
    ],
    "buildWords": [
     {
@@ -6819,37 +4773,6 @@
       "b",
       "e",
       "k"
-     ]
-    },
-    {
-     "word": "kite",
-     "tiles": [
-      {
-       "g": "k",
-       "p": "/k/"
-      },
-      {
-       "g": "i",
-       "p": "/ī/",
-       "linkId": 1
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "e",
-       "p": "",
-       "linkId": 1
-      }
-     ],
-     "tilePool": [
-      "e",
-      "a",
-      "k",
-      "t",
-      "c",
-      "i"
      ]
     }
    ]
@@ -6897,14 +4820,6 @@
       "i"
      ],
      "phoneme": "/ō/"
-    },
-    {
-     "correct": "o_e",
-     "distractors": [
-      "u",
-      "a"
-     ],
-     "phoneme": "/ō/"
     }
    ],
    "blendRounds": [
@@ -6914,20 +4829,12 @@
       "bats",
       "kit"
      ]
-    },
-    {
-     "target": "nose",
-     "distractors": [
-      "rest",
-      "fist"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "o",
-    "e"
+    "o"
    ],
    "buildWords": [
     {
@@ -6957,37 +4864,6 @@
       "h",
       "n",
       "m",
-      "o",
-      "e"
-     ]
-    },
-    {
-     "word": "rope",
-     "tiles": [
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "o",
-       "p": "/ō/",
-       "linkId": 1
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "e",
-       "p": "",
-       "linkId": 1
-      }
-     ],
-     "tilePool": [
-      "r",
-      "p",
-      "u",
-      "ng",
       "o",
       "e"
      ]
@@ -7038,14 +4914,6 @@
       "e"
      ],
      "phoneme": "/ē/"
-    },
-    {
-     "correct": "e_e",
-     "distractors": [
-      "e",
-      "o"
-     ],
-     "phoneme": "/ē/"
     }
    ],
    "blendRounds": [
@@ -7055,19 +4923,11 @@
       "those",
       "theme"
      ]
-    },
-    {
-     "target": "theme",
-     "distractors": [
-      "these",
-      "neck"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "e",
     "e"
    ],
    "buildWords": [
@@ -7100,37 +4960,6 @@
       "s",
       "th",
       "v"
-     ]
-    },
-    {
-     "word": "theme",
-     "tiles": [
-      {
-       "g": "th",
-       "p": "/th/"
-      },
-      {
-       "g": "e",
-       "p": "/ē/",
-       "linkId": 1
-      },
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "e",
-       "p": "",
-       "linkId": 1
-      }
-     ],
-     "tilePool": [
-      "th",
-      "e",
-      "v",
-      "e",
-      "o",
-      "m"
      ]
     }
    ]
@@ -7179,14 +5008,6 @@
       "a"
      ],
      "phoneme": "/yū/"
-    },
-    {
-     "correct": "u_e",
-     "distractors": [
-      "i",
-      "e"
-     ],
-     "phoneme": "/yū/"
     }
    ],
    "blendRounds": [
@@ -7196,20 +5017,12 @@
       "rule",
       "tune"
      ]
-    },
-    {
-     "target": "cube",
-     "distractors": [
-      "cute",
-      "skin"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "u",
-    "e"
+    "u"
    ],
    "buildWords": [
     {
@@ -7240,37 +5053,6 @@
       "i",
       "k",
       "c",
-      "e"
-     ]
-    },
-    {
-     "word": "mule",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "u",
-       "p": "/yū/ /ū/",
-       "linkId": 1
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "e",
-       "p": "",
-       "linkId": 1
-      }
-     ],
-     "tilePool": [
-      "a",
-      "l",
-      "u",
-      "m",
-      "n",
       "e"
      ]
     }
@@ -7332,13 +5114,6 @@
       "cute",
       "raft"
      ]
-    },
-    {
-     "target": "cape",
-     "distractors": [
-      "cake",
-      "tape"
-     ]
     }
    ]
   },
@@ -7376,37 +5151,6 @@
       "p",
       "e",
       "a"
-     ]
-    },
-    {
-     "word": "these",
-     "tiles": [
-      {
-       "g": "th",
-       "p": "/th/"
-      },
-      {
-       "g": "e",
-       "p": "/ē/",
-       "linkId": 1
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "e",
-       "p": "",
-       "linkId": 1
-      }
-     ],
-     "tilePool": [
-      "e",
-      "e",
-      "ch",
-      "o",
-      "th",
-      "s"
      ]
     }
    ]
@@ -7450,14 +5194,6 @@
       "ge"
      ],
      "phoneme": "/s/"
-    },
-    {
-     "correct": "ce",
-     "distractors": [
-      "ge",
-      "ke"
-     ],
-     "phoneme": "/s/"
     }
    ],
    "blendRounds": [
@@ -7467,20 +5203,12 @@
       "race",
       "grape"
      ]
-    },
-    {
-     "target": "rice",
-     "distractors": [
-      "race",
-      "nice"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "c",
-    "e"
+    "c"
    ],
    "buildWords": [
     {
@@ -7512,37 +5240,6 @@
       "i",
       "f",
       "a"
-     ]
-    },
-    {
-     "word": "race",
-     "tiles": [
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "a",
-       "p": "/ā/",
-       "linkId": 1
-      },
-      {
-       "g": "c",
-       "p": "/s/"
-      },
-      {
-       "g": "e",
-       "p": "",
-       "linkId": 1
-      }
-     ],
-     "tilePool": [
-      "a",
-      "s",
-      "r",
-      "c",
-      "e",
-      "u"
      ]
     }
    ]
@@ -7589,14 +5286,6 @@
       "se"
      ],
      "phoneme": "/j/"
-    },
-    {
-     "correct": "ge",
-     "distractors": [
-      "se",
-      "ce"
-     ],
-     "phoneme": "/j/"
     }
    ],
    "blendRounds": [
@@ -7606,20 +5295,12 @@
       "sage",
       "wage"
      ]
-    },
-    {
-     "target": "cage",
-     "distractors": [
-      "cake",
-      "sage"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "g",
-    "e"
+    "g"
    ],
    "buildWords": [
     {
@@ -7651,37 +5332,6 @@
       "i",
       "g",
       "e"
-     ]
-    },
-    {
-     "word": "cage",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "a",
-       "p": "/ā/",
-       "linkId": 1
-      },
-      {
-       "g": "g",
-       "p": "/j/"
-      },
-      {
-       "g": "e",
-       "p": "",
-       "linkId": 1
-      }
-     ],
-     "tilePool": [
-      "g",
-      "u",
-      "a",
-      "c",
-      "e",
-      "ck"
      ]
     }
    ]
@@ -7745,13 +5395,6 @@
       "live",
       "gave"
      ]
-    },
-    {
-     "target": "live",
-     "distractors": [
-      "give",
-      "line"
-     ]
     }
    ]
   },
@@ -7789,37 +5432,6 @@
       "v",
       "j",
       "e"
-     ]
-    },
-    {
-     "word": "live",
-     "tiles": [
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "i",
-       "p": "/ī/",
-       "linkId": 1
-      },
-      {
-       "g": "v",
-       "p": "/v/"
-      },
-      {
-       "g": "e",
-       "p": "",
-       "linkId": 1
-      }
-     ],
-     "tilePool": [
-      "l",
-      "v",
-      "e",
-      "th",
-      "u",
-      "i"
      ]
     }
    ]
@@ -7866,14 +5478,6 @@
       "er"
      ],
      "phoneme": "/ĭz/"
-    },
-    {
-     "correct": "es",
-     "distractors": [
-      "ly",
-      "ing"
-     ],
-     "phoneme": "/ĭz/"
     }
    ],
    "blendRounds": [
@@ -7882,13 +5486,6 @@
      "distractors": [
       "foxes",
       "brag"
-     ]
-    },
-    {
-     "target": "wishes",
-     "distractors": [
-      "dishes",
-      "space"
      ]
     }
    ]
@@ -7930,40 +5527,6 @@
       "p",
       "o",
       "e"
-     ]
-    },
-    {
-     "word": "wishes",
-     "tiles": [
-      {
-       "g": "w",
-       "p": "/w/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "sh",
-       "p": "/sh/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      }
-     ],
-     "tilePool": [
-      "e",
-      "sh",
-      "u",
-      "w",
-      "i",
-      "g",
-      "s"
      ]
     }
    ]
@@ -8010,14 +5573,6 @@
       "ing"
      ],
      "phoneme": "/ĕd/"
-    },
-    {
-     "correct": "ed",
-     "distractors": [
-      "ly",
-      "un"
-     ],
-     "phoneme": "/ĕd/"
     }
    ],
    "blendRounds": [
@@ -8026,13 +5581,6 @@
      "distractors": [
       "cliff",
       "chest"
-     ]
-    },
-    {
-     "target": "landed",
-     "distractors": [
-      "chess",
-      "slice"
      ]
     }
    ]
@@ -8080,45 +5628,6 @@
       "u",
       "j"
      ]
-    },
-    {
-     "word": "landed",
-     "tiles": [
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "n",
-      "d",
-      "d",
-      "a",
-      "k",
-      "l",
-      "e",
-      "o"
-     ]
     }
    ]
   },
@@ -8163,14 +5672,6 @@
       "less"
      ],
      "phoneme": "/ĭŋ/"
-    },
-    {
-     "correct": "ing",
-     "distractors": [
-      "ed",
-      "un"
-     ],
-     "phoneme": "/ĭŋ/"
     }
    ],
    "blendRounds": [
@@ -8179,13 +5680,6 @@
      "distractors": [
       "wishes",
       "dishes"
-     ]
-    },
-    {
-     "target": "singing",
-     "distractors": [
-      "wishes",
-      "velvet"
      ]
     }
    ]
@@ -8231,40 +5725,6 @@
       "u",
       "i",
       "p",
-      "ng"
-     ]
-    },
-    {
-     "word": "singing",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "ng",
-       "p": "/ng/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "ng",
-       "p": "/ng/"
-      }
-     ],
-     "tilePool": [
-      "s",
-      "ng",
-      "i",
-      "i",
-      "z",
-      "a",
       "ng"
      ]
     }
@@ -8328,13 +5788,6 @@
       "grunt",
       "singing"
      ]
-    },
-    {
-     "target": "basket",
-     "distractors": [
-      "stomp",
-      "sniff"
-     ]
     }
    ]
   },
@@ -8380,45 +5833,6 @@
       "n",
       "k",
       "u"
-     ]
-    },
-    {
-     "word": "basket",
-     "tiles": [
-      {
-       "g": "b",
-       "p": "/b/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "k",
-       "p": "/k/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "b",
-      "p",
-      "k",
-      "i",
-      "t",
-      "a",
-      "s",
-      "e"
      ]
     }
    ]
@@ -8483,13 +5897,6 @@
       "strut",
       "crust"
      ]
-    },
-    {
-     "target": "catfish",
-     "distractors": [
-      "rested",
-      "string"
-     ]
     }
    ]
   },
@@ -8535,45 +5942,6 @@
       "t",
       "u",
       "e"
-     ]
-    },
-    {
-     "word": "catfish",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "sh",
-       "p": "/sh/"
-      }
-     ],
-     "tilePool": [
-      "f",
-      "d",
-      "c",
-      "i",
-      "k",
-      "t",
-      "sh",
-      "a"
      ]
     }
    ]
@@ -8636,13 +6004,6 @@
       "yell",
       "lift"
      ]
-    },
-    {
-     "target": "music",
-     "distractors": [
-      "moth",
-      "mist"
-     ]
     }
    ]
   },
@@ -8683,40 +6044,6 @@
       "b",
       "o",
       "o_e"
-     ]
-    },
-    {
-     "word": "music",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "u",
-       "p": "/ŭ/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "c",
-       "p": "/k/"
-      }
-     ],
-     "tilePool": [
-      "c",
-      "s",
-      "n",
-      "o",
-      "i",
-      "u",
-      "m"
      ]
     }
    ]
@@ -8763,14 +6090,6 @@
       "l"
      ],
      "phoneme": "/ch/"
-    },
-    {
-     "correct": "tch",
-     "distractors": [
-      "l",
-      "ch"
-     ],
-     "phoneme": "/ch/"
     }
    ],
    "blendRounds": [
@@ -8780,21 +6099,12 @@
       "patch",
       "match"
      ]
-    },
-    {
-     "target": "match",
-     "distractors": [
-      "catch",
-      "patch"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "t",
-    "c",
-    "h"
+    "t"
    ],
    "buildWords": [
     {
@@ -8818,30 +6128,6 @@
       "ck",
       "a",
       "o",
-      "tch"
-     ]
-    },
-    {
-     "word": "match",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "tch",
-       "p": "/ch/"
-      }
-     ],
-     "tilePool": [
-      "i",
-      "m",
-      "a",
-      "n",
       "tch"
      ]
     }
@@ -8891,14 +6177,6 @@
       "o"
      ],
      "phoneme": "/j/"
-    },
-    {
-     "correct": "dge",
-     "distractors": [
-      "e_e",
-      "a"
-     ],
-     "phoneme": "/j/"
     }
    ],
    "blendRounds": [
@@ -8908,21 +6186,12 @@
       "plate",
       "dull"
      ]
-    },
-    {
-     "target": "bridge",
-     "distractors": [
-      "squint",
-      "student"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "d",
-    "g",
-    "e"
+    "d"
    ],
    "buildWords": [
     {
@@ -8942,30 +6211,6 @@
       "u",
       "dge",
       "e"
-     ]
-    },
-    {
-     "word": "badge",
-     "tiles": [
-      {
-       "g": "b",
-       "p": "/b/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "dge",
-       "p": "/j/"
-      }
-     ],
-     "tilePool": [
-      "a",
-      "p",
-      "dge",
-      "b",
-      "u"
      ]
     }
    ]
@@ -9030,21 +6275,12 @@
       "witch",
       "pitch"
      ]
-    },
-    {
-     "target": "ridge",
-     "distractors": [
-      "hunted",
-      "bike"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "t",
-    "c",
-    "h"
+    "t"
    ],
    "buildWords": [
     {
@@ -9069,30 +6305,6 @@
       "i",
       "p",
       "u"
-     ]
-    },
-    {
-     "word": "ridge",
-     "tiles": [
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "dge",
-       "p": "/ch/ /j/"
-      }
-     ],
-     "tilePool": [
-      "u",
-      "dge",
-      "r",
-      "i",
-      "ng"
      ]
     }
    ]
@@ -9163,20 +6375,12 @@
       "chill",
       "gold"
      ]
-    },
-    {
-     "target": "gold",
-     "distractors": [
-      "cold",
-      "lid"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "c",
-    "h"
+    "c"
    ],
    "buildWords": [
     {
@@ -9206,35 +6410,6 @@
       "i",
       "ch",
       "o"
-     ]
-    },
-    {
-     "word": "wild",
-     "tiles": [
-      {
-       "g": "w",
-       "p": "/w/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "a",
-      "d",
-      "w",
-      "i",
-      "l",
-      "th"
      ]
     }
    ]
@@ -9281,14 +6456,6 @@
       "i"
      ],
      "phoneme": "/ī/"
-    },
-    {
-     "correct": "y",
-     "distractors": [
-      "p",
-      "l"
-     ],
-     "phoneme": "/ī/"
     }
    ],
    "blendRounds": [
@@ -9297,13 +6464,6 @@
      "distractors": [
       "dry",
       "fry"
-     ]
-    },
-    {
-     "target": "fly",
-     "distractors": [
-      "fry",
-      "cry"
      ]
     }
    ]
@@ -9335,30 +6495,6 @@
       "c",
       "r",
       "k"
-     ]
-    },
-    {
-     "word": "fly",
-     "tiles": [
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "y",
-       "p": "/ī/"
-      }
-     ],
-     "tilePool": [
-      "l",
-      "y",
-      "v",
-      "f",
-      "t"
      ]
     }
    ]
@@ -9406,14 +6542,6 @@
       "qu"
      ],
      "phoneme": "/ē/"
-    },
-    {
-     "correct": "y",
-     "distractors": [
-      "ph",
-      "u_e"
-     ],
-     "phoneme": "/ē/"
     }
    ],
    "blendRounds": [
@@ -9422,13 +6550,6 @@
      "distractors": [
       "cast",
       "velvet"
-     ]
-    },
-    {
-     "target": "puppy",
-     "distractors": [
-      "rice",
-      "catch"
      ]
     }
    ]
@@ -9470,40 +6591,6 @@
       "p",
       "y",
       "u"
-     ]
-    },
-    {
-     "word": "puppy",
-     "tiles": [
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "u",
-       "p": "/ŭ/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "y",
-       "p": "/ē/"
-      }
-     ],
-     "tilePool": [
-      "p",
-      "u",
-      "p",
-      "y",
-      "b",
-      "p",
-      "o"
      ]
     }
    ]
@@ -9555,14 +6642,6 @@
       "ing"
      ],
      "phoneme": "/əl/"
-    },
-    {
-     "correct": "le",
-     "distractors": [
-      "s",
-      "ing"
-     ],
-     "phoneme": "/əl/"
     }
    ],
    "blendRounds": [
@@ -9571,13 +6650,6 @@
      "distractors": [
       "strut",
       "tune"
-     ]
-    },
-    {
-     "target": "candle",
-     "distractors": [
-      "chest",
-      "lunches"
      ]
     }
    ]
@@ -9619,45 +6691,6 @@
       "p",
       "a",
       "p"
-     ]
-    },
-    {
-     "word": "candle",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      }
-     ],
-     "tilePool": [
-      "l",
-      "a",
-      "k",
-      "i",
-      "n",
-      "d",
-      "c",
-      "e"
      ]
     }
    ]
@@ -9720,13 +6753,6 @@
       "wedge",
       "ledge"
      ]
-    },
-    {
-     "target": "crutch",
-     "distractors": [
-      "clutch",
-      "plonk"
-     ]
     }
    ]
   },
@@ -9757,35 +6783,6 @@
       "h",
       "dge",
       "ph"
-     ]
-    },
-    {
-     "word": "crutch",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "u",
-       "p": "/ŭ/"
-      },
-      {
-       "g": "tch",
-       "p": "/ch/"
-      }
-     ],
-     "tilePool": [
-      "u",
-      "tch",
-      "a_e",
-      "r",
-      "c",
-      "ck"
      ]
     }
    ]
@@ -9838,14 +6835,6 @@
       "t"
      ],
      "phoneme": "/ar/"
-    },
-    {
-     "correct": "ar",
-     "distractors": [
-      "y",
-      "f"
-     ],
-     "phoneme": "/ar/"
     }
    ],
    "blendRounds": [
@@ -9855,20 +6844,12 @@
       "can",
       "cab"
      ]
-    },
-    {
-     "target": "star",
-     "distractors": [
-      "frisk",
-      "cliff"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "a",
-    "r"
+    "a"
    ],
    "buildWords": [
     {
@@ -9888,30 +6869,6 @@
       "ck",
       "ar",
       "c"
-     ]
-    },
-    {
-     "word": "star",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "ar",
-       "p": "/ar/"
-      }
-     ],
-     "tilePool": [
-      "s",
-      "sh",
-      "t",
-      "d",
-      "ar"
      ]
     }
    ]
@@ -9977,20 +6934,12 @@
       "gold",
       "thank"
      ]
-    },
-    {
-     "target": "fork",
-     "distractors": [
-      "mitt",
-      "bed"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "o",
-    "r"
+    "o"
    ],
    "buildWords": [
     {
@@ -10015,30 +6964,6 @@
       "or",
       "ar",
       "n"
-     ]
-    },
-    {
-     "word": "fork",
-     "tiles": [
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "or",
-       "p": "/or/"
-      },
-      {
-       "g": "k",
-       "p": "/k/"
-      }
-     ],
-     "tilePool": [
-      "or",
-      "ar",
-      "v",
-      "f",
-      "k"
      ]
     }
    ]
@@ -10107,20 +7032,12 @@
       "flag",
       "tubs"
      ]
-    },
-    {
-     "target": "porch",
-     "distractors": [
-      "pass",
-      "glove"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "a",
-    "r"
+    "a"
    ],
    "buildWords": [
     {
@@ -10145,30 +7062,6 @@
       "b",
       "n",
       "or"
-     ]
-    },
-    {
-     "word": "porch",
-     "tiles": [
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "or",
-       "p": "/ar/ /or/"
-      },
-      {
-       "g": "ch",
-       "p": "/ch/"
-      }
-     ],
-     "tilePool": [
-      "d",
-      "ch",
-      "p",
-      "or",
-      "ar"
      ]
     }
    ]
@@ -10217,14 +7110,6 @@
       "or"
      ],
      "phoneme": "/er/"
-    },
-    {
-     "correct": "er",
-     "distractors": [
-      "ar",
-      "or"
-     ],
-     "phoneme": "/er/"
     }
    ],
    "blendRounds": [
@@ -10234,20 +7119,12 @@
       "cry",
       "long"
      ]
-    },
-    {
-     "target": "her",
-     "distractors": [
-      "hen",
-      "bed"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "e",
-    "r"
+    "e"
    ],
    "buildWords": [
     {
@@ -10267,30 +7144,6 @@
       "er",
       "o",
       "or"
-     ]
-    },
-    {
-     "word": "fern",
-     "tiles": [
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "er",
-       "p": "/er/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      }
-     ],
-     "tilePool": [
-      "er",
-      "th",
-      "n",
-      "f",
-      "ar"
      ]
     }
    ]
@@ -10355,20 +7208,12 @@
       "music",
       "yum"
      ]
-    },
-    {
-     "target": "girl",
-     "distractors": [
-      "patch",
-      "cut"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "i",
-    "r"
+    "i"
    ],
    "buildWords": [
     {
@@ -10393,30 +7238,6 @@
       "d",
       "ir",
       "ur"
-     ]
-    },
-    {
-     "word": "girl",
-     "tiles": [
-      {
-       "g": "g",
-       "p": "/g/"
-      },
-      {
-       "g": "ir",
-       "p": "/er/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      }
-     ],
-     "tilePool": [
-      "g",
-      "ir",
-      "er",
-      "l",
-      "j"
      ]
     }
    ]
@@ -10483,20 +7304,12 @@
       "worm",
       "work"
      ]
-    },
-    {
-     "target": "work",
-     "distractors": [
-      "fork",
-      "worm"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "e",
-    "r"
+    "e"
    ],
    "buildWords": [
     {
@@ -10520,30 +7333,6 @@
       "ng",
       "d",
       "ar",
-      "or"
-     ]
-    },
-    {
-     "word": "work",
-     "tiles": [
-      {
-       "g": "w",
-       "p": "/w/"
-      },
-      {
-       "g": "or",
-       "p": "/er/"
-      },
-      {
-       "g": "k",
-       "p": "/k/"
-      }
-     ],
-     "tilePool": [
-      "w",
-      "u_e",
-      "ar",
-      "k",
       "or"
      ]
     }
@@ -10607,20 +7396,12 @@
       "clutch",
       "kicking"
      ]
-    },
-    {
-     "target": "forget",
-     "distractors": [
-      "basket",
-      "ledge"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "a",
-    "r"
+    "a"
    ],
    "buildWords": [
     {
@@ -10655,40 +7436,6 @@
       "d",
       "or",
       "t"
-     ]
-    },
-    {
-     "word": "forget",
-     "tiles": [
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "or",
-       "p": "/or/"
-      },
-      {
-       "g": "g",
-       "p": "/g/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "e",
-      "er",
-      "or",
-      "g",
-      "t",
-      "v",
-      "f"
      ]
     }
    ]
@@ -10758,20 +7505,12 @@
       "pipe",
       "try"
      ]
-    },
-    {
-     "target": "train",
-     "distractors": [
-      "yell",
-      "tune"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "a",
-    "i"
+    "a"
    ],
    "buildWords": [
     {
@@ -10796,35 +7535,6 @@
       "r",
       "ore",
       "a_e"
-     ]
-    },
-    {
-     "word": "train",
-     "tiles": [
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "ai",
-       "p": "/ā/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      }
-     ],
-     "tilePool": [
-      "n",
-      "r",
-      "or",
-      "ai",
-      "t",
-      "d"
      ]
     }
    ]
@@ -10892,19 +7602,11 @@
       "kin",
       "penny"
      ]
-    },
-    {
-     "target": "sheep",
-     "distractors": [
-      "upset",
-      "puzzle"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "e",
     "e"
    ],
    "buildWords": [
@@ -10930,30 +7632,6 @@
       "t",
       "r",
       "ee"
-     ]
-    },
-    {
-     "word": "sheep",
-     "tiles": [
-      {
-       "g": "sh",
-       "p": "/sh/"
-      },
-      {
-       "g": "ee",
-       "p": "/ē/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      }
-     ],
-     "tilePool": [
-      "sh",
-      "ey",
-      "p",
-      "ee",
-      "ch"
      ]
     }
    ]
@@ -11025,20 +7703,12 @@
       "bolt",
       "coat"
      ]
-    },
-    {
-     "target": "coat",
-     "distractors": [
-      "boat",
-      "hutch"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "o",
-    "a"
+    "o"
    ],
    "buildWords": [
     {
@@ -11063,30 +7733,6 @@
       "b",
       "oe",
       "oa"
-     ]
-    },
-    {
-     "word": "coat",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "oa",
-       "p": "/ō/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "t",
-      "ck",
-      "oa",
-      "c",
-      "oe"
      ]
     }
    ]
@@ -11156,20 +7802,12 @@
       "tie",
       "lie"
      ]
-    },
-    {
-     "target": "tie",
-     "distractors": [
-      "tin",
-      "toe"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "i",
-    "e"
+    "i"
    ],
    "buildWords": [
     {
@@ -11189,25 +7827,6 @@
       "igh",
       "p",
       "b"
-     ]
-    },
-    {
-     "word": "tie",
-     "tiles": [
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "ie",
-       "p": "/ī/"
-      }
-     ],
-     "tilePool": [
-      "d",
-      "igh",
-      "t",
-      "ie"
      ]
     }
    ]
@@ -11268,13 +7887,6 @@
       "shirt",
       "ten"
      ]
-    },
-    {
-     "target": "sweet",
-     "distractors": [
-      "pink",
-      "zigzag"
-     ]
     }
    ]
   },
@@ -11305,35 +7917,6 @@
       "s",
       "z",
       "ay"
-     ]
-    },
-    {
-     "word": "sweet",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "w",
-       "p": "/w/"
-      },
-      {
-       "g": "ee",
-       "p": "/ē/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "t",
-      "g",
-      "w",
-      "z",
-      "ee",
-      "s"
      ]
     }
    ]
@@ -11400,13 +7983,6 @@
       "hook",
       "cook"
      ]
-    },
-    {
-     "target": "foot",
-     "distractors": [
-      "scold",
-      "cup"
-     ]
     }
    ]
   },
@@ -11436,30 +8012,6 @@
       "i_e",
       "b",
       "oo",
-      "d"
-     ]
-    },
-    {
-     "word": "good",
-     "tiles": [
-      {
-       "g": "g",
-       "p": "/g/"
-      },
-      {
-       "g": "oo",
-       "p": "/oo/ (as in book)"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "g",
-      "e_e",
-      "oo",
-      "j",
       "d"
      ]
     }
@@ -11512,14 +8064,6 @@
       "ay"
      ],
      "phoneme": "/ū/"
-    },
-    {
-     "correct": "oo",
-     "distractors": [
-      "n",
-      "o_e"
-     ],
-     "phoneme": "/ū/"
     }
    ],
    "blendRounds": [
@@ -11529,19 +8073,11 @@
       "fox",
       "whisk"
      ]
-    },
-    {
-     "target": "zoo",
-     "distractors": [
-      "skip",
-      "most"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "o",
     "o"
    ],
    "buildWords": [
@@ -11567,30 +8103,6 @@
       "t",
       "m",
       "oo"
-     ]
-    },
-    {
-     "word": "food",
-     "tiles": [
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "oo",
-       "p": "/ū/ (as in moon)"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "v",
-      "sh",
-      "f",
-      "oo",
-      "d"
      ]
     }
    ]
@@ -11656,20 +8168,12 @@
       "net",
       "fork"
      ]
-    },
-    {
-     "target": "grew",
-     "distractors": [
-      "grow",
-      "did"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "e",
-    "w"
+    "e"
    ],
    "buildWords": [
     {
@@ -11689,30 +8193,6 @@
       "n",
       "d",
       "ew"
-     ]
-    },
-    {
-     "word": "grew",
-     "tiles": [
-      {
-       "g": "g",
-       "p": "/g/"
-      },
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "ew",
-       "p": "/ū/"
-      }
-     ],
-     "tilePool": [
-      "ew",
-      "r",
-      "zz",
-      "j",
-      "g"
      ]
     }
    ]
@@ -11775,13 +8255,6 @@
       "step",
       "moon"
      ]
-    },
-    {
-     "target": "crook",
-     "distractors": [
-      "ditch",
-      "dress"
-     ]
     }
    ]
   },
@@ -11812,35 +8285,6 @@
       "t",
       "s",
       "ew"
-     ]
-    },
-    {
-     "word": "crook",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "oo",
-       "p": "/oo/"
-      },
-      {
-       "g": "k",
-       "p": "/k/"
-      }
-     ],
-     "tilePool": [
-      "r",
-      "k",
-      "oo",
-      "n",
-      "c",
-      "ss"
      ]
     }
    ]
@@ -11908,20 +8352,12 @@
       "sat",
       "sap"
      ]
-    },
-    {
-     "target": "haul",
-     "distractors": [
-      "page",
-      "path"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "a",
-    "u"
+    "a"
    ],
    "buildWords": [
     {
@@ -11946,35 +8382,6 @@
       "or",
       "h",
       "l"
-     ]
-    },
-    {
-     "word": "cause",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "au",
-       "p": "/aw/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      }
-     ],
-     "tilePool": [
-      "k",
-      "oo",
-      "e",
-      "au",
-      "c",
-      "s"
      ]
     }
    ]
@@ -12040,20 +8447,12 @@
       "match",
       "patch"
      ]
-    },
-    {
-     "target": "head",
-     "distractors": [
-      "held",
-      "herd"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "e",
-    "a"
+    "e"
    ],
    "buildWords": [
     {
@@ -12077,35 +8476,6 @@
       "ph",
       "ea",
       "h",
-      "ey"
-     ]
-    },
-    {
-     "word": "bread",
-     "tiles": [
-      {
-       "g": "b",
-       "p": "/b/"
-      },
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "ea",
-       "p": "/ĕ/ (ea), /ŏ/ (a)"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "r",
-      "zz",
-      "ea",
-      "d",
-      "b",
       "ey"
      ]
     }
@@ -12178,20 +8548,12 @@
       "chin",
       "join"
      ]
-    },
-    {
-     "target": "boy",
-     "distractors": [
-      "bog",
-      "box"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "o",
-    "i"
+    "o"
    ],
    "buildWords": [
     {
@@ -12216,25 +8578,6 @@
       "k",
       "c",
       "n"
-     ]
-    },
-    {
-     "word": "oil",
-     "tiles": [
-      {
-       "g": "oi",
-       "p": "/oi/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      }
-     ],
-     "tilePool": [
-      "tch",
-      "oi",
-      "l",
-      "oy"
      ]
     }
    ]
@@ -12299,20 +8642,12 @@
       "horse",
       "train"
      ]
-    },
-    {
-     "target": "cloud",
-     "distractors": [
-      "troll",
-      "stop"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "o",
-    "u"
+    "o"
    ],
    "buildWords": [
     {
@@ -12332,35 +8667,6 @@
       "ow",
       "d",
       "ou"
-     ]
-    },
-    {
-     "word": "house",
-     "tiles": [
-      {
-       "g": "h",
-       "p": "/h/"
-      },
-      {
-       "g": "ou",
-       "p": "/ow/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      }
-     ],
-     "tilePool": [
-      "h",
-      "f",
-      "s",
-      "ou",
-      "e",
-      "ow"
      ]
     }
    ]
@@ -12425,13 +8731,6 @@
       "crown",
       "stuck"
      ]
-    },
-    {
-     "target": "crowd",
-     "distractors": [
-      "crown",
-      "head"
-     ]
     }
    ]
   },
@@ -12472,35 +8771,6 @@
       "d",
       "ie",
       "g"
-     ]
-    },
-    {
-     "word": "crowd",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "ow",
-       "p": "/ō/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "ow",
-      "k",
-      "r",
-      "d",
-      "oe",
-      "c"
      ]
     }
    ]
@@ -12567,20 +8837,12 @@
       "mint",
       "edge"
      ]
-    },
-    {
-     "target": "wrist",
-     "distractors": [
-      "corn",
-      "town"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "k",
-    "n"
+    "k"
    ],
    "buildWords": [
     {
@@ -12600,30 +8862,6 @@
       "ee",
       "ey",
       "kn"
-     ]
-    },
-    {
-     "word": "knot",
-     "tiles": [
-      {
-       "g": "kn",
-       "p": "/n/ /r/ /m/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "kn",
-      "u",
-      "ar",
-      "t",
-      "o"
      ]
     }
    ]
@@ -12690,13 +8928,6 @@
       "brim",
       "wash"
      ]
-    },
-    {
-     "target": "dogs",
-     "distractors": [
-      "place",
-      "six"
-     ]
     }
    ]
   },
@@ -12737,35 +8968,6 @@
       "l",
       "m",
       "ck"
-     ]
-    },
-    {
-     "word": "dogs",
-     "tiles": [
-      {
-       "g": "d",
-       "p": "/d/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "g",
-       "p": "/g/"
-      },
-      {
-       "g": "s",
-       "p": "/s/ /z/ /ĭz/"
-      }
-     ],
-     "tilePool": [
-      "g",
-      "b",
-      "o",
-      "s",
-      "u",
-      "d"
      ]
     }
    ]
@@ -12830,13 +9032,6 @@
       "world",
       "shrink"
      ]
-    },
-    {
-     "target": "fastest",
-     "distractors": [
-      "stitch",
-      "tallest"
-     ]
     }
    ]
   },
@@ -12877,50 +9072,6 @@
       "s",
       "t",
       "er"
-     ]
-    },
-    {
-     "word": "fastest",
-     "tiles": [
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "s",
-      "t",
-      "th",
-      "f",
-      "e",
-      "s",
-      "t",
-      "a",
-      "u"
      ]
     }
    ]
@@ -12972,14 +9123,6 @@
       "est"
      ],
      "phoneme": "/lē/"
-    },
-    {
-     "correct": "ly",
-     "distractors": [
-      "s",
-      "re"
-     ],
-     "phoneme": "/lē/"
     }
    ],
    "blendRounds": [
@@ -12989,20 +9132,12 @@
       "giggle",
       "hurting"
      ]
-    },
-    {
-     "target": "softly",
-     "distractors": [
-      "artist",
-      "jumping"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "q",
-    "u"
+    "q"
    ],
    "buildWords": [
     {
@@ -13037,45 +9172,6 @@
       "u",
       "ui",
       "ck"
-     ]
-    },
-    {
-     "word": "softly",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "y",
-       "p": "/y/"
-      }
-     ],
-     "tilePool": [
-      "f",
-      "y",
-      "a",
-      "o",
-      "s",
-      "t",
-      "l",
-      "sh"
      ]
     }
    ]
@@ -13142,13 +9238,6 @@
       "resting",
       "perfect"
      ]
-    },
-    {
-     "target": "endless",
-     "distractors": [
-      "clutch",
-      "rested"
-     ]
     }
    ]
   },
@@ -13200,45 +9289,6 @@
       "l",
       "l"
      ]
-    },
-    {
-     "word": "endless",
-     "tiles": [
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "ss",
-       "p": "/s/"
-      }
-     ],
-     "tilePool": [
-      "d",
-      "n",
-      "l",
-      "e",
-      "i",
-      "m",
-      "e",
-      "ss"
-     ]
     }
    ]
   },
@@ -13285,14 +9335,6 @@
       "er"
      ],
      "phoneme": "/ŭn/"
-    },
-    {
-     "correct": "un",
-     "distractors": [
-      "less",
-      "es"
-     ],
-     "phoneme": "/ŭn/"
     }
    ],
    "blendRounds": [
@@ -13301,13 +9343,6 @@
      "distractors": [
       "lamps",
       "strut"
-     ]
-    },
-    {
-     "target": "unpack",
-     "distractors": [
-      "silent",
-      "fudge"
      ]
     }
    ]
@@ -13349,40 +9384,6 @@
       "l",
       "u",
       "m"
-     ]
-    },
-    {
-     "word": "unpack",
-     "tiles": [
-      {
-       "g": "u",
-       "p": "/ŭ/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "ck",
-       "p": "/k/"
-      }
-     ],
-     "tilePool": [
-      "u",
-      "m",
-      "ck",
-      "a",
-      "n",
-      "o",
-      "p"
      ]
     }
    ]
@@ -13447,13 +9448,6 @@
       "glasses",
       "squint"
      ]
-    },
-    {
-     "target": "preschool",
-     "distractors": [
-      "helpless",
-      "backpack"
-     ]
     }
    ]
   },
@@ -13499,50 +9493,6 @@
       "ea",
       "w",
       "d"
-     ]
-    },
-    {
-     "word": "preschool",
-     "tiles": [
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "ch",
-       "p": "/ch/"
-      },
-      {
-       "g": "oo",
-       "p": "/oo/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      }
-     ],
-     "tilePool": [
-      "e",
-      "d",
-      "oo",
-      "ch",
-      "s",
-      "i_e",
-      "l",
-      "p",
-      "r"
      ]
     }
    ]
@@ -13591,14 +9541,6 @@
       "s"
      ],
      "phoneme": "/dĭs/"
-    },
-    {
-     "correct": "dis",
-     "distractors": [
-      "ed",
-      "ful"
-     ],
-     "phoneme": "/dĭs/"
     }
    ],
    "blendRounds": [
@@ -13607,13 +9549,6 @@
      "distractors": [
       "landed",
       "unlock"
-     ]
-    },
-    {
-     "target": "dishonest",
-     "distractors": [
-      "preschool",
-      "standing"
      ]
     }
    ]
@@ -13666,55 +9601,6 @@
       "a",
       "d",
       "t",
-      "i"
-     ]
-    },
-    {
-     "word": "dishonest",
-     "tiles": [
-      {
-       "g": "d",
-       "p": "/d/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "sh",
-       "p": "/sh/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "o",
-      "t",
-      "b",
-      "a",
-      "d",
-      "n",
-      "e",
-      "sh",
-      "s",
       "i"
      ]
     }
@@ -13776,13 +9662,6 @@
       "standing",
       "disagree"
      ]
-    },
-    {
-     "target": "replaying",
-     "distractors": [
-      "discounted",
-      "thinking"
-     ]
     }
    ]
   },
@@ -13843,50 +9722,6 @@
       "e",
       "l",
       "p"
-     ]
-    },
-    {
-     "word": "replaying",
-     "tiles": [
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "ay",
-       "p": "/ā/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "ng",
-       "p": "/ng/"
-      }
-     ],
-     "tilePool": [
-      "e",
-      "ay",
-      "i",
-      "p",
-      "r",
-      "l",
-      "u",
-      "j",
-      "ng"
      ]
     }
    ]
@@ -13951,13 +9786,6 @@
       "night",
       "unplug"
      ]
-    },
-    {
-     "target": "running",
-     "distractors": [
-      "pledge",
-      "lunches"
-     ]
     }
    ]
   },
@@ -14003,45 +9831,6 @@
       "h",
       "a",
       "o"
-     ]
-    },
-    {
-     "word": "running",
-     "tiles": [
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "u",
-       "p": "/ŭ/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "ng",
-       "p": "/ng/"
-      }
-     ],
-     "tilePool": [
-      "i",
-      "o",
-      "n",
-      "n",
-      "o_e",
-      "r",
-      "ng",
-      "u"
      ]
     }
    ]
@@ -14107,13 +9896,6 @@
       "chess",
       "kidnap"
      ]
-    },
-    {
-     "target": "biggest",
-     "distractors": [
-      "little",
-      "unkind"
-     ]
     }
    ]
   },
@@ -14154,50 +9936,6 @@
       "er",
       "b",
       "g"
-     ]
-    },
-    {
-     "word": "biggest",
-     "tiles": [
-      {
-       "g": "b",
-       "p": "/b/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "g",
-       "p": "/g/"
-      },
-      {
-       "g": "g",
-       "p": "/g/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "i",
-      "p",
-      "b",
-      "g",
-      "e",
-      "g",
-      "s",
-      "j",
-      "t"
      ]
     }
    ]
@@ -14260,13 +9998,6 @@
       "baking",
       "unzip"
      ]
-    },
-    {
-     "target": "baking",
-     "distractors": [
-      "making",
-      "catch"
-     ]
     }
    ]
   },
@@ -14306,40 +10037,6 @@
       "k",
       "n",
       "ng",
-      "a"
-     ]
-    },
-    {
-     "word": "baking",
-     "tiles": [
-      {
-       "g": "b",
-       "p": "/b/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "k",
-       "p": "/k/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "ng",
-       "p": "/ng/"
-      }
-     ],
-     "tilePool": [
-      "i",
-      "b",
-      "k",
-      "ng",
-      "p",
-      "ck",
       "a"
      ]
     }
@@ -14408,13 +10105,6 @@
       "tried",
       "badge"
      ]
-    },
-    {
-     "target": "tried",
-     "distractors": [
-      "cried",
-      "store"
-     ]
     }
    ]
   },
@@ -14450,35 +10140,6 @@
       "c",
       "r",
       "ie"
-     ]
-    },
-    {
-     "word": "tried",
-     "tiles": [
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "ie",
-       "p": "/ī/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      }
-     ],
-     "tilePool": [
-      "ie",
-      "igh",
-      "r",
-      "t",
-      "d",
-      "i"
      ]
     }
    ]
@@ -14549,20 +10210,12 @@
       "dollar",
       "cellar"
      ]
-    },
-    {
-     "target": "dollar",
-     "distractors": [
-      "collar",
-      "chill"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "a",
-    "r"
+    "a"
    ],
    "buildWords": [
     {
@@ -14592,35 +10245,6 @@
       "e",
       "o",
       "c"
-     ]
-    },
-    {
-     "word": "dollar",
-     "tiles": [
-      {
-       "g": "d",
-       "p": "/d/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "ll",
-       "p": "/l/"
-      },
-      {
-       "g": "ar",
-       "p": "/er/"
-      }
-     ],
-     "tilePool": [
-      "e",
-      "ar",
-      "b",
-      "ll",
-      "o",
-      "d"
      ]
     }
    ]
@@ -14688,21 +10312,12 @@
       "trot",
       "chore"
      ]
-    },
-    {
-     "target": "bear",
-     "distractors": [
-      "wear",
-      "swap"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "a",
-    "i",
-    "r"
+    "a"
    ],
    "buildWords": [
     {
@@ -14722,25 +10337,6 @@
       "air",
       "wr",
       "u"
-     ]
-    },
-    {
-     "word": "chair",
-     "tiles": [
-      {
-       "g": "ch",
-       "p": "/ch/"
-      },
-      {
-       "g": "air",
-       "p": "/air/"
-      }
-     ],
-     "tilePool": [
-      "air",
-      "o",
-      "ch",
-      "th"
      ]
     }
    ]
@@ -14786,14 +10382,6 @@
       "ck"
      ],
      "phoneme": "/ear/"
-    },
-    {
-     "correct": "ear",
-     "distractors": [
-      "i_e",
-      "u"
-     ],
-     "phoneme": "/ear/"
     }
    ],
    "blendRounds": [
@@ -14803,21 +10391,12 @@
       "car",
       "huge"
      ]
-    },
-    {
-     "target": "hear",
-     "distractors": [
-      "year",
-      "head"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "e",
-    "a",
-    "r"
+    "e"
    ],
    "buildWords": [
     {
@@ -14837,25 +10416,6 @@
       "y",
       "ee",
       "h"
-     ]
-    },
-    {
-     "word": "near",
-     "tiles": [
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "ear",
-       "p": "/ear/"
-      }
-     ],
-     "tilePool": [
-      "x",
-      "m",
-      "n",
-      "ear"
      ]
     }
    ]
@@ -14925,20 +10485,12 @@
       "light",
       "night"
      ]
-    },
-    {
-     "target": "sleigh",
-     "distractors": [
-      "morning",
-      "garden"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "e",
-    "i"
+    "e"
    ],
    "buildWords": [
     {
@@ -14963,25 +10515,6 @@
       "m",
       "ei",
       "th"
-     ]
-    },
-    {
-     "word": "eight",
-     "tiles": [
-      {
-       "g": "eigh",
-       "p": "/ā/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "eigh",
-      "t",
-      "d",
-      "p"
      ]
     }
    ]
@@ -15048,20 +10581,12 @@
       "fed",
       "new"
      ]
-    },
-    {
-     "target": "nephew",
-     "distractors": [
-      "watch",
-      "those"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "e",
-    "w"
+    "e"
    ],
    "buildWords": [
     {
@@ -15081,35 +10606,6 @@
       "ew",
       "f",
       "th"
-     ]
-    },
-    {
-     "word": "nephew",
-     "tiles": [
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "ph",
-       "p": "/f/"
-      },
-      {
-       "g": "ew",
-       "p": "/yū/ (ew, eu, ue), /ū/ (ou)"
-      }
-     ],
-     "tilePool": [
-      "o",
-      "ew",
-      "m",
-      "ph",
-      "n",
-      "e"
      ]
     }
    ]
@@ -15157,14 +10653,6 @@
       "u"
      ],
      "phoneme": "/aw/"
-    },
-    {
-     "correct": "ough",
-     "distractors": [
-      "t",
-      "l"
-     ],
-     "phoneme": "/aw/"
     }
    ],
    "blendRounds": [
@@ -15174,21 +10662,12 @@
       "fought",
       "untie"
      ]
-    },
-    {
-     "target": "thought",
-     "distractors": [
-      "catnip",
-      "sandbox"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "o",
-    "u",
-    "g"
+    "o"
    ],
    "buildWords": [
     {
@@ -15213,30 +10692,6 @@
       "t",
       "ough",
       "p"
-     ]
-    },
-    {
-     "word": "thought",
-     "tiles": [
-      {
-       "g": "th",
-       "p": "/th/"
-      },
-      {
-       "g": "ough",
-       "p": "/aw/ /ō/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "f",
-      "k",
-      "t",
-      "th",
-      "ough"
      ]
     }
    ]
@@ -15298,13 +10753,6 @@
       "shiny",
       "mitt"
      ]
-    },
-    {
-     "target": "cent",
-     "distractors": [
-      "dent",
-      "went"
-     ]
     }
    ]
   },
@@ -15340,35 +10788,6 @@
       "c",
       "i",
       "o"
-     ]
-    },
-    {
-     "word": "cent",
-     "tiles": [
-      {
-       "g": "c",
-       "p": "/k/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "e",
-      "k",
-      "n",
-      "a",
-      "t",
-      "c"
      ]
     }
    ]
@@ -15434,20 +10853,12 @@
       "chew",
       "more"
      ]
-    },
-    {
-     "target": "machine",
-     "distractors": [
-      "perfect",
-      "fright"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "c",
-    "h"
+    "c"
    ],
    "buildWords": [
     {
@@ -15472,47 +10883,6 @@
       "ch",
       "sh",
       "i"
-     ]
-    },
-    {
-     "word": "machine",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "ch",
-       "p": "/sh/ /k/ /n/ /g/ + silent t"
-      },
-      {
-       "g": "i",
-       "p": "/ī/",
-       "linkId": 1
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "e",
-       "p": "",
-       "linkId": 1
-      }
-     ],
-     "tilePool": [
-      "th",
-      "e",
-      "i",
-      "n",
-      "m",
-      "u",
-      "a",
-      "ch"
      ]
     }
    ]
@@ -15581,13 +10951,6 @@
       "robot",
       "tension"
      ]
-    },
-    {
-     "target": "motion",
-     "distractors": [
-      "square",
-      "singing"
-     ]
     }
    ]
   },
@@ -15633,45 +10996,6 @@
       "c",
       "n",
       "k"
-     ]
-    },
-    {
-     "word": "motion",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      }
-     ],
-     "tilePool": [
-      "u",
-      "n",
-      "i",
-      "o",
-      "m",
-      "t",
-      "o",
-      "d"
      ]
     }
    ]
@@ -15722,14 +11046,6 @@
       "ing"
      ],
      "phoneme": "/chər/"
-    },
-    {
-     "correct": "ture",
-     "distractors": [
-      "s",
-      "ly"
-     ],
-     "phoneme": "/chər/"
     }
    ],
    "blendRounds": [
@@ -15738,13 +11054,6 @@
      "distractors": [
       "silent",
       "basket"
-     ]
-    },
-    {
-     "target": "nature",
-     "distractors": [
-      "point",
-      "fixes"
      ]
     }
    ]
@@ -15791,40 +11100,6 @@
       "t",
       "i",
       "e"
-     ]
-    },
-    {
-     "word": "nature",
-     "tiles": [
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "ur",
-       "p": "/er/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      }
-     ],
-     "tilePool": [
-      "a",
-      "n",
-      "u",
-      "ur",
-      "t",
-      "e",
-      "m"
      ]
     }
    ]
@@ -15893,13 +11168,6 @@
       "useful",
       "silent"
      ]
-    },
-    {
-     "target": "painter",
-     "distractors": [
-      "visitor",
-      "giggle"
-     ]
     }
    ]
   },
@@ -15935,40 +11203,6 @@
       "er",
       "ee",
       "ea"
-     ]
-    },
-    {
-     "word": "painter",
-     "tiles": [
-      {
-       "g": "p",
-       "p": "/p/"
-      },
-      {
-       "g": "ai",
-       "p": "/ā/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      },
-      {
-       "g": "er",
-       "p": "/er/ /er/ /ĭst/ (agent)"
-      }
-     ],
-     "tilePool": [
-      "d",
-      "ay",
-      "p",
-      "n",
-      "er",
-      "t",
-      "ai"
      ]
     }
    ]
@@ -16017,14 +11251,6 @@
       "est"
      ],
      "phoneme": "/ĭsh/"
-    },
-    {
-     "correct": "ish",
-     "distractors": [
-      "un",
-      "er"
-     ],
-     "phoneme": "/ĭsh/"
     }
    ],
    "blendRounds": [
@@ -16034,20 +11260,12 @@
       "standing",
       "straight"
      ]
-    },
-    {
-     "target": "foolish",
-     "distractors": [
-      "unkind",
-      "preview"
-     ]
     }
    ]
   },
   "game2TraceBuild": {
    "traceLetters": [
-    "c",
-    "h"
+    "c"
    ],
    "buildWords": [
     {
@@ -16087,40 +11305,6 @@
       "d",
       "ch",
       "i"
-     ]
-    },
-    {
-     "word": "foolish",
-     "tiles": [
-      {
-       "g": "f",
-       "p": "/f/"
-      },
-      {
-       "g": "oo",
-       "p": "/oo/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "sh",
-       "p": "/sh/"
-      }
-     ],
-     "tilePool": [
-      "l",
-      "v",
-      "oo",
-      "f",
-      "o",
-      "i",
-      "sh"
      ]
     }
    ]
@@ -16167,14 +11351,6 @@
       "re"
      ],
      "phoneme": "/ē/"
-    },
-    {
-     "correct": "y",
-     "distractors": [
-      "un",
-      "ed"
-     ],
-     "phoneme": "/ē/"
     }
    ],
    "blendRounds": [
@@ -16183,13 +11359,6 @@
      "distractors": [
       "rescue",
       "soup"
-     ]
-    },
-    {
-     "target": "sandy",
-     "distractors": [
-      "candy",
-      "sift"
      ]
     }
    ]
@@ -16226,40 +11395,6 @@
       "y",
       "a_e",
       "n"
-     ]
-    },
-    {
-     "word": "sandy",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      },
-      {
-       "g": "y",
-       "p": "/ē/"
-      }
-     ],
-     "tilePool": [
-      "s",
-      "n",
-      "y",
-      "e",
-      "d",
-      "a",
-      "sh"
      ]
     }
    ]
@@ -16304,14 +11439,6 @@
       "ing"
      ],
      "phoneme": "/nĕs/"
-    },
-    {
-     "correct": "ness",
-     "distractors": [
-      "es",
-      "er"
-     ],
-     "phoneme": "/nĕs/"
     }
    ],
    "blendRounds": [
@@ -16320,13 +11447,6 @@
      "distractors": [
       "singing",
       "tension"
-     ]
-    },
-    {
-     "target": "sadness",
-     "distractors": [
-      "wettest",
-      "flatter"
      ]
     }
    ]
@@ -16379,45 +11499,6 @@
       "ss",
       "d"
      ]
-    },
-    {
-     "word": "sadness",
-     "tiles": [
-      {
-       "g": "s",
-       "p": "/s/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "d",
-       "p": "/d/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "ss",
-       "p": "/s/"
-      }
-     ],
-     "tilePool": [
-      "d",
-      "a",
-      "i",
-      "ss",
-      "s",
-      "n",
-      "e",
-      "sh"
-     ]
     }
    ]
   },
@@ -16461,14 +11542,6 @@
       "er"
      ],
      "phoneme": "/mənt/"
-    },
-    {
-     "correct": "ment",
-     "distractors": [
-      "less",
-      "ly"
-     ],
-     "phoneme": "/mənt/"
     }
    ],
    "blendRounds": [
@@ -16477,13 +11550,6 @@
      "distractors": [
       "bruise",
       "morning"
-     ]
-    },
-    {
-     "target": "movement",
-     "distractors": [
-      "thinner",
-      "dentist"
      ]
     }
    ]
@@ -16530,55 +11596,6 @@
       "t",
       "ay",
       "m"
-     ]
-    },
-    {
-     "word": "movement",
-     "tiles": [
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "o",
-       "p": "/ŏ/"
-      },
-      {
-       "g": "v",
-       "p": "/v/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "m",
-       "p": "/m/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "n",
-       "p": "/n/"
-      },
-      {
-       "g": "t",
-       "p": "/t/"
-      }
-     ],
-     "tilePool": [
-      "o",
-      "m",
-      "e",
-      "f",
-      "m",
-      "t",
-      "e",
-      "u",
-      "n",
-      "v"
      ]
     }
    ]
@@ -16643,13 +11660,6 @@
       "likable",
       "restless"
      ]
-    },
-    {
-     "target": "washable",
-     "distractors": [
-      "stopped",
-      "helpless"
-     ]
     }
    ]
   },
@@ -16700,50 +11710,6 @@
       "a",
       "c",
       "d"
-     ]
-    },
-    {
-     "word": "washable",
-     "tiles": [
-      {
-       "g": "w",
-       "p": "/w/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "sh",
-       "p": "/sh/"
-      },
-      {
-       "g": "a",
-       "p": "/ă/"
-      },
-      {
-       "g": "b",
-       "p": "/b/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      }
-     ],
-     "tilePool": [
-      "b",
-      "w",
-      "sh",
-      "a",
-      "dge",
-      "l",
-      "a",
-      "e",
-      "i"
      ]
     }
    ]
@@ -16809,13 +11775,6 @@
       "happiest",
       "jumping"
      ]
-    },
-    {
-     "target": "triangle",
-     "distractors": [
-      "brought",
-      "lunches"
-     ]
     }
    ]
   },
@@ -16866,50 +11825,6 @@
       "y",
       "c",
       "c"
-     ]
-    },
-    {
-     "word": "biweekly",
-     "tiles": [
-      {
-       "g": "b",
-       "p": "/b/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "w",
-       "p": "/w/"
-      },
-      {
-       "g": "ee",
-       "p": "/ē/"
-      },
-      {
-       "g": "k",
-       "p": "/k/"
-      },
-      {
-       "g": "l",
-       "p": "/l/"
-      },
-      {
-       "g": "y",
-       "p": "/y/"
-      }
-     ],
-     "tilePool": [
-      "ee",
-      "a",
-      "b",
-      "p",
-      "i",
-      "k",
-      "w",
-      "l",
-      "y"
      ]
     }
    ]
@@ -16971,13 +11886,6 @@
      "distractors": [
       "rethinking",
       "discounted"
-     ]
-    },
-    {
-     "target": "rethinking",
-     "distractors": [
-      "refilling",
-      "dishonestly"
      ]
     }
    ]
@@ -17044,50 +11952,6 @@
       "a",
       "e",
       "k"
-     ]
-    },
-    {
-     "word": "rethinking",
-     "tiles": [
-      {
-       "g": "r",
-       "p": "/r/"
-      },
-      {
-       "g": "e",
-       "p": "/ĕ/"
-      },
-      {
-       "g": "th",
-       "p": "/th/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "nk",
-       "p": "/nk/"
-      },
-      {
-       "g": "i",
-       "p": "/ĭ/"
-      },
-      {
-       "g": "ng",
-       "p": "/ng/"
-      }
-     ],
-     "tilePool": [
-      "i",
-      "i",
-      "ng",
-      "nk",
-      "e",
-      "th",
-      "r",
-      "s",
-      "o"
      ]
     }
    ]

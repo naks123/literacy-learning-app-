@@ -7,8 +7,8 @@ import { phonemeText, say, sfx } from "../src/lib/audio/audio";
 import { HEART_WORDS, lesson, picture } from "../src/lib/curriculum/data";
 import { useActive } from "../src/store/profiles";
 import { candy, font, ink, party, role, shade } from "../src/theme/tokens";
+import { pipLine } from "../src/lib/copy/pip";
 
-const LINE = "Look at all the sounds you know! Tap one to hear it.";
 const show = (g: string) => g.replace(/^[-_]/, "").replace(/_/, "‿");
 
 /** Kid dashboard: sounds and words they have learned, plus a "show a grown-up" brag mode. */
@@ -34,7 +34,9 @@ export default function MySounds() {
   const bragLine = sounds.length
     ? `I know ${sounds.length} ${sounds.length === 1 ? "sound" : "sounds"}! I can read ${words.slice(0, 3).join(", ") || "lots of words"}! I played ${p?.daysPlayed.length ?? 0} ${p?.daysPlayed.length === 1 ? "day" : "days"}!`
     : "I am just starting to read! Watch me learn!";
-  const line = brag ? bragLine : sounds.length ? LINE : "Play a lesson to fill this page with sounds!";
+  const [hello] = useState(() => pipLine("soundsHello"));
+  const [empty] = useState(() => pipLine("soundsEmpty"));
+  const line = brag ? bragLine : sounds.length ? hello : empty;
 
   useEffect(() => { say(line); if (brag) sfx("levelUp"); }, [line, brag]);
   if (!p) return <Redirect href="/" />;

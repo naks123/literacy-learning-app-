@@ -49,8 +49,64 @@ export const STROKES: Record<string, Stroke[]> = {
   z: [poly([34, 45], [66, 45], [34, 80], [66, 80])],
 };
 
-/** Tracing tolerance in box units by age band (Section 7.5, 400px box). */
+/** Tracing tolerance in box units by age band (Section 7.5, 400px box). Generous: kids are 4 to 7. */
 export function toleranceFor(age: number | null): number {
-  const px = age === 4 ? 28 : age === 5 ? 24 : age === 7 ? 18 : 20;
-  return (px / 400) * 100 + 4;
+  const px = age === 4 ? 32 : age === 5 ? 28 : age === 7 ? 22 : 24;
+  return (px / 400) * 100 + 5;
+}
+
+/** How far ahead of the reached point a touch may land, in points (about 2 units each). */
+export const LOOK_AHEAD = 14;
+/** How far behind the reached point a touch still counts as on the path. */
+export const LOOK_BEHIND = 4;
+/** Share of a stroke that counts as finished. */
+export const COMPLETE_AT = 0.8;
+
+const lengthOf = (pts: Pt[]): number => pts.slice(1).reduce((a, p, i) => a + Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1]), 0);
+
+/** True for tiny strokes (the dots of i and j): a single touch finishes them. */
+export function isDot(pts: Pt[]): boolean {
+  return lengthOf(pts) < 6;
+}
+
+/** Point index at which a stroke counts as finished. */
+export function completeIndex(pts: Pt[]): number {
+  return isDot(pts) ? 0 : Math.ceil((pts.length - 1) * COMPLETE_AT);
+}
+
+/**
+ * Advance along a stroke from the reached index for one touch sample. Only points inside a short
+ * window around the reached index are candidates, so on a closed letter (o, a, d...) a touch at the
+ * start can never jump to the coinciding end. Progress never goes backwards.
+ */
+export function advance(pts: Pt[], progress: number, u: Pt, tol: number): { progress: number; onPath: boolean; done: boolean } {
+  if (!pts.length) return { progress, onPath: false, done: false };
+  if (isDot(pts)) {
+    const near = pts.some((p) => Math.hypot(p[0] - u[0], p[1] - u[1]) <= tol);
+    return { progress: near ? pts.length - 1 : progress, onPath: near, done: near };
+  }
+  let best = -1;
+  let bestD = Infinity;
+  const hi = Math.min(pts.length - 1, progress + LOOK_AHEAD);
+  for (let j = Math.max(0, progress - LOOK_BEHIND); j <= hi; j++) {
+    const d = Math.hypot(pts[j][0] - u[0], pts[j][1] - u[1]);
+    if (d < bestD) { bestD = d; best = j; }
+  }
+  if (bestD > tol) return { progress, onPath: false, done: false };
+  const np = Math.max(progress, best);
+  return { progress: np, onPath: true, done: np >= completeIndex(pts) };
+}
+
+/** Smooth SVG path through points using midpoint quadratic curves. */
+export function smoothPath(pts: Pt[]): string {
+  const f = (n: number) => n.toFixed(1);
+  if (!pts.length) return "";
+  if (pts.length < 3) return pts.map((p, i) => `${i ? "L" : "M"}${f(p[0])},${f(p[1])}`).join(" ");
+  let d = `M${f(pts[0][0])},${f(pts[0][1])}`;
+  for (let i = 1; i < pts.length - 1; i++) {
+    const m: Pt = [(pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2];
+    d += ` Q${f(pts[i][0])},${f(pts[i][1])} ${f(m[0])},${f(m[1])}`;
+  }
+  const z = pts[pts.length - 1];
+  return `${d} L${f(z[0])},${f(z[1])}`;
 }

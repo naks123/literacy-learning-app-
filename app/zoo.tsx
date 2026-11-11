@@ -1,19 +1,20 @@
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { Redirect, router } from "expo-router";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { ScrollView, Text, View } from "react-native";
 import { AvatarBadge, IconSquare, Pip, Screen, Squish, TopBar, styles, tierShortName, useScale } from "../src/components/kit";
 import { say, sfx } from "../src/lib/audio/audio";
 import { TIERS, tierForLesson } from "../src/lib/progression/xp";
 import { useActive } from "../src/store/profiles";
 import { font, gold, ink, role, surface } from "../src/theme/tokens";
+import { pipLine } from "../src/lib/copy/pip";
 
-const LINE = "These are your zoo friends! Tap a friend to say hi.";
 
 export default function Zoo() {
   const p = useActive();
   const s = useScale();
-  useEffect(() => { say(LINE); }, []);
+  const [LINE] = useState(() => pipLine("zooHello"));
+  useEffect(() => { say(LINE); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   if (!p) return <Redirect href="/" />;
   const current = tierForLesson(p.currentLesson).level;
 

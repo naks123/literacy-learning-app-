@@ -16,6 +16,15 @@ const OUT = path.join(ROOT, "src", "data");
 const report: string[] = [];
 const warn = (m: string) => report.push(`- ${m}`);
 
+// Lesson length caps (data/overrides/lesson-length.json). Applied by slicing AFTER generation so the seeded
+// random stream, and every surviving round's distractors, stay identical.
+const LengthSchema = z.object({
+  soundRounds: z.number().int().min(1).default(2), blendRounds: z.number().int().min(1).default(1),
+  traceLetters: z.number().int().min(1).default(1), buildWords: z.number().int().min(1).default(1),
+}).strict();
+const LENGTH_PATH = path.join(ROOT, "data", "overrides", "lesson-length.json");
+const LEN = LengthSchema.parse(fs.existsSync(LENGTH_PATH) ? JSON.parse(fs.readFileSync(LENGTH_PATH, "utf8")) : {});
+
 // ---------- helpers ----------
 type Row = Record<string, unknown>;
 const str = (v: unknown) => (v === null || v === undefined ? "" : String(v)).trim();
@@ -271,7 +280,7 @@ for (const l of lessons) {
     const distractors = uniq([...shuffle(minimal, rnd), ...shuffle(similar, rnd), ...shuffle(pool.filter((w) => w !== t), rnd)]).slice(0, 2);
     if (distractors.length) blendRounds.push({ target, distractors });
   }
-  if (!l.soundOnly && blendRounds.length < 2) warn(`Lesson ${n}: only ${blendRounds.length} blend round(s)`);
+  if (!l.soundOnly && blendRounds.length < LEN.blendRounds) warn(`Lesson ${n}: only ${blendRounds.length} blend round(s)`);
 
   // Trace letters
   let traceSource = l.targetGraphemes.find((g) => !g.includes("-")) ?? "";
@@ -312,8 +321,11 @@ for (const l of lessons) {
   games.push({
     lessonNumber: n, lessonId: l.id, avatarLevel: tier, unitName: l.unitName, targetGraphemes: l.targetGraphemes,
     targetPhoneme: l.phoneme, activityType: l.activityType, heartWords: l.heartWords,
-    game1Audio: { soundRounds, blendRounds },
-    game2TraceBuild: { traceLetters, buildWords },
+    game1Audio: {
+      soundRounds: soundRounds.filter((r, i) => soundRounds.findIndex((x) => x.correct === r.correct) === i).slice(0, LEN.soundRounds),
+      blendRounds: blendRounds.slice(0, LEN.blendRounds),
+    },
+    game2TraceBuild: { traceLetters: traceLetters.slice(0, LEN.traceLetters), buildWords: buildWords.slice(0, LEN.buildWords) },
     game3Bubbles: game3,
   });
   wordsSoFar.push(...words);

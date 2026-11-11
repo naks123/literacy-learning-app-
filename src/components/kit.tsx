@@ -5,7 +5,8 @@ import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from 
 import { isSpeaking, say, sfx } from "../lib/audio/audio";
 import { TIERS } from "../lib/progression/xp";
 import { useSettings } from "../store/settings";
-import { border, candy, font, gold, ink, party, radius, role, type Role, shade, size, surface } from "../theme/tokens";
+import { SuccessFlash, useBounce } from "./feedback";
+import { border, candy, font, gold, ink, party, radius, role, type Role, shade, size, sky, surface } from "../theme/tokens";
 
 export type IconName = keyof typeof MaterialCommunityIcons.glyphMap;
 
@@ -69,7 +70,7 @@ function Scenery({ party: festive }: { party?: boolean }) {
         <Defs>
           <LinearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
             <Stop offset="0" stopColor={festive ? "#FFD6F0" : "#8FD8FF"} />
-            <Stop offset="0.55" stopColor={festive ? "#FFF1C9" : "#D9F2FF"} />
+            <Stop offset="0.55" stopColor={festive ? "#FFF1C9" : sky} />
             <Stop offset="1" stopColor="#FFF7DF" />
           </LinearGradient>
         </Defs>
@@ -100,6 +101,7 @@ export function Screen({ children, glow, style }: { children: ReactNode; glow?: 
     <View style={[styles.screen, style]}>
       <Scenery party={glow} />
       {children}
+      <SuccessFlash />
     </View>
   );
 }
@@ -209,16 +211,18 @@ export function BigButton({ label, icon, r = "action", onPress, quiet, disabled 
 export function StepDots({ total, current }: { total: number; current: number }) {
   const s = useScale();
   const d = 34 * s;
+  const bounce = useBounce(current); // the dot just finished pops
+  const next = useBounce(`n${current}`); // the new current dot answers
   return (
     <View style={[styles.row, { marginLeft: 16 * s, gap: 10 * s }]}>
       {Array.from({ length: total }, (_, i) => (
-        <View key={i} style={[styles.circle, {
+        <Animated.View key={i} style={[styles.circle, { transform: [{ scale: i === current - 1 ? bounce : i === current ? next : 1 }] }, {
           width: d, height: d, borderWidth: 3 * s,
           borderColor: i < current ? role.success.stroke : i === current ? role.action.stroke : surface.line,
           borderStyle: i > current ? "dashed" : "solid", backgroundColor: i < current ? role.success.fill : "#fff",
         }]}>
           {i < current && <MaterialCommunityIcons name="check" size={20 * s} color={role.success.stroke} />}
-        </View>
+        </Animated.View>
       ))}
     </View>
   );
@@ -506,8 +510,8 @@ export function Sparkles({ d }: { d: number }) {
   );
 }
 
-/** Confetti burst for big wins. Skipped in calm mode. */
-export function Confetti({ count = 28 }: { count?: number }) {
+/** Confetti burst for big wins (`quick`: a small burst under 1s). Skipped in calm mode. */
+export function Confetti({ count = 28, quick }: { count?: number; quick?: boolean }) {
   const { width, height } = useWindowDimensions();
   const calm = useSettings((st) => st.calmMode);
   const bits = useRef(Array.from({ length: count }, (_, i) => ({
@@ -516,7 +520,7 @@ export function Confetti({ count = 28 }: { count?: number }) {
   }))).current;
   useEffect(() => {
     if (calm) return;
-    Animated.parallel(bits.map((b) => Animated.timing(b.v, { toValue: 1, duration: 1800 + Math.random() * 900, delay: b.delay, easing: Easing.out(Easing.quad), useNativeDriver: false }))).start();
+    Animated.parallel(bits.map((b) => Animated.timing(b.v, { toValue: 1, duration: quick ? 650 + Math.random() * 250 : 1800 + Math.random() * 900, delay: quick ? b.delay * 0.2 : b.delay, easing: Easing.out(Easing.quad), useNativeDriver: false }))).start();
   }, [bits, calm]);
   if (calm) return null;
   return (
@@ -526,7 +530,7 @@ export function Confetti({ count = 28 }: { count?: number }) {
           position: "absolute", left: b.x * width, top: -30, width: b.w, height: b.round ? b.w : b.w * 0.5, borderRadius: b.round ? b.w : 2, backgroundColor: b.c,
           opacity: b.v.interpolate({ inputRange: [0, 0.8, 1], outputRange: [1, 1, 0] }),
           transform: [
-            { translateY: b.v.interpolate({ inputRange: [0, 1], outputRange: [0, height * 0.9] }) },
+            { translateY: b.v.interpolate({ inputRange: [0, 1], outputRange: [0, height * (quick ? 0.5 : 0.9)] }) },
             { translateX: b.v.interpolate({ inputRange: [0, 1], outputRange: [0, b.drift] }) },
             { rotate: b.v.interpolate({ inputRange: [0, 1], outputRange: ["0deg", `${b.spin}deg`] }) },
           ],
@@ -554,7 +558,7 @@ export function PurdueStamp() {
 }
 
 export const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: "#D9F2FF", overflow: "hidden" },
+  screen: { flex: 1, backgroundColor: sky, overflow: "hidden" },
   topBar: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", zIndex: 5 },
   row: { flexDirection: "row", alignItems: "center" },
   circle: { borderRadius: 999, alignItems: "center", justifyContent: "center" },
