@@ -28,7 +28,11 @@ export function SuccessFlash() {
   const [big, setBig] = useState(false);
   useEffect(() => {
     if (calm) return;
-    return onCelebrate((size) => {
+    let lastAt = 0;
+    const off = onCelebrate((size) => {
+      // One gentle pulse at a time: quick taps in a row keep the sound but never strobe.
+      if (Date.now() - lastAt < 700) return;
+      lastAt = Date.now();
       setBig(size === "big");
       v.stopAnimation();
       Animated.sequence([
@@ -36,11 +40,12 @@ export function SuccessFlash() {
         Animated.timing(v, { toValue: 0, duration: size === "big" ? 600 : 450, easing: Easing.in(Easing.quad), useNativeDriver: false }),
       ]).start();
     });
+    return () => { off(); v.stopAnimation(); v.setValue(0); };
   }, [calm, v]);
   if (calm) return null;
   const peak = big ? 0.28 : 0.2;
   return (
-    <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { zIndex: 50, opacity: v }]}>
+    <Animated.View pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden style={[StyleSheet.absoluteFill, { zIndex: 50, opacity: v }]}>
       <Animated.View style={[StyleSheet.absoluteFill, { backgroundColor: candy.success, opacity: peak }]} />
       <Animated.View style={[StyleSheet.absoluteFill, { borderWidth: big ? 22 : 16, borderColor: candy.success, opacity: big ? 0.75 : 0.6 }]} />
       <Animated.View style={[StyleSheet.absoluteFill, { margin: big ? 22 : 16, borderWidth: big ? 14 : 10, borderColor: candy.success, opacity: 0.3 }]} />

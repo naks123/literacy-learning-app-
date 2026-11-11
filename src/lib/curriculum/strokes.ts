@@ -59,6 +59,8 @@ export function toleranceFor(age: number | null): number {
 export const LOOK_AHEAD = 14;
 /** How far behind the reached point a touch still counts as on the path. */
 export const LOOK_BEHIND = 4;
+/** A stroke has to begin near its green dot: before any progress, only the first few points count. */
+export const START_AHEAD = 3;
 /** Share of a stroke that counts as finished. */
 export const COMPLETE_AT = 0.8;
 
@@ -87,7 +89,7 @@ export function advance(pts: Pt[], progress: number, u: Pt, tol: number): { prog
   }
   let best = -1;
   let bestD = Infinity;
-  const hi = Math.min(pts.length - 1, progress + LOOK_AHEAD);
+  const hi = Math.min(pts.length - 1, progress + (progress === 0 ? START_AHEAD : LOOK_AHEAD));
   for (let j = Math.max(0, progress - LOOK_BEHIND); j <= hi; j++) {
     const d = Math.hypot(pts[j][0] - u[0], pts[j][1] - u[1]);
     if (d < bestD) { bestD = d; best = j; }

@@ -7,6 +7,7 @@
 export type LineKind =
   | "praise"          // a right answer in any game
   | "tryAgain"        // a miss; warm, then invite another listen
+  | "listenAgain"     // a miss, right before the word or words are said again
   | "traceStart"      // vars: letter
   | "traceNextStroke" // one stroke finished, more to go
   | "traceNudge"      // finger drifted off the path
@@ -38,6 +39,7 @@ export const PIP_LINES: Record<LineKind, readonly string[]> = {
     "So close! Let's listen again.", "Good try! Listen one more time.", "Almost! Let's hear it again.",
     "Nice try! Take another look.", "Ooh, close! Let's try once more.", "Good thinking! Listen again with me.",
   ],
+  listenAgain: ["So close! Listen:", "Good try! Listen again:", "Almost! Hear it once more:", "Nice try! Listen with me:"],
   traceStart: [
     "Let's trace {letter}! Start at the green dot and follow the arrow.",
     "Start at the green dot and follow the arrow. Let's make {letter}!",
@@ -47,14 +49,14 @@ export const PIP_LINES: Record<LineKind, readonly string[]> = {
   ],
   traceNextStroke: [
     "Great! Now the next line.", "Nice line! On to the next one.", "Good! Find the next green dot.",
-    "Lovely! One more part to go.", "Super tracing! Keep going.", "You did that part! Next line.",
+    "Lovely! Keep going.", "Super tracing! Keep going.", "You did that part! Next line.",
   ],
   traceNudge: [
     "Stay on the path. You can do it!", "Follow the path with me.", "Slide back onto the path.",
     "Keep your finger on the path.", "Let's stay on the line. You got this!", "Back to the path, nice and easy.",
   ],
   traceDone: [
-    "You traced {letter}!", "Wow! A perfect {letter}!", "Look at that {letter}! Great tracing!",
+    "You traced {letter}!", "Wow! What a great {letter}!", "Look at that {letter}! Great tracing!",
     "You made {letter}! The animals love it!", "Beautiful {letter}! Roar-some!", "Hooray! You drew {letter}!",
   ],
   buildStart: [

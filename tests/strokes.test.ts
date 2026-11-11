@@ -30,6 +30,14 @@ describe("tracing geometry", () => {
     }
   });
 
+  it("a stroke has to begin near its start: a tap at the far end does nothing", () => {
+    for (const [ch, k] of [["t", 1], ["f", 1], ["r", 1], ["a", 1]] as const) {
+      const pts = STROKES[ch][k];
+      const r = advance(pts, 0, pts[pts.length - 1], 1);
+      expect([ch, r.done, r.progress]).toEqual([ch, false, 0]);
+    }
+  });
+
   it("dots finish on a single touch", () => {
     expect(advance(STROKES.i[1], 0, STROKES.i[1][1], tol).done).toBe(true);
   });

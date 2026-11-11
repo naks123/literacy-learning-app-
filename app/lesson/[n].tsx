@@ -85,7 +85,7 @@ export default function LessonScreen() {
       sfx("levelUp");
       const nextTier = TIERS[tier.level];
       const left = tier.endingLesson - num;
-      talk(nextTier && left > 0 ? `${pipLine("lessonDone")} ${left} more ${left === 1 ? "stop" : "stops"} until you meet ${tierShortName(nextTier.level)}!` : `${pipLine("lessonDone")} ${pipLine("praise")}`, "cheering");
+      talk(nextTier && left > 0 ? `${pipLine("lessonDone")} ${left} more ${left === 1 ? "stop" : "stops"} until you meet ${tierShortName(nextTier.level)}!` : pipLine("lessonDone"), "cheering");
     }
   }, [idx]); // eslint-disable-line react-hooks/exhaustive-deps
 

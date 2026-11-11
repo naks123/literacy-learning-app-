@@ -11,8 +11,9 @@ function context(): Ctx | null {
   const Ctor = W.AudioContext ?? W.webkitAudioContext;
   if (!Ctor) return null;
   ctx = ctx ?? new Ctor();
-  // iPad Safari and Chrome start the context suspended until a tap; sfx always follow a tap.
-  if (ctx.state === "suspended") void ctx.resume().catch(() => undefined);
+  // iPad Safari and Chrome start the context suspended until a tap, and Safari reports
+  // "interrupted" after a screen lock or tab switch; sfx always follow a tap, so resume here.
+  if (ctx.state !== "running") void ctx.resume().catch(() => undefined);
   return ctx;
 }
 

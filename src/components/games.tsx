@@ -7,6 +7,7 @@ import { DEFAULT_PHONEMES, PHONEME_INFO } from "../lib/curriculum/phonemes";
 import { pipLine } from "../lib/copy/pip";
 import { segment } from "../lib/curriculum/segment";
 import { useProfiles, type Skill } from "../store/profiles";
+import { useSettings } from "../store/settings";
 import { font, gold, heart, ink, readingSize, role, surface } from "../theme/tokens";
 import type { BlendRound, BuildWord, HeartWord, LessonGame, SoundRound } from "../types/curriculum";
 import { celebrate, PopIn, useBounce } from "./feedback";
@@ -35,7 +36,7 @@ const displayG = (g: string) => g.replace(/^_/, "").replace(/_/, "‿");
 
 // ---------- shared choice card ----------
 type CardState = "rest" | "correct" | "faded" | "glow";
-/** Correct cards bounce and send out a green halo that grows and fades (the halo stays in calm mode). `order` staggers the entrance. */
+/** Correct cards bounce and send out a green halo that grows and fades (calm mode: the halo only fades). `order` staggers the entrance. */
 function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey, order = 0 }: { state: CardState; onPress: () => void; children: React.ReactNode; w: number; h: number; label: string; wobbleKey: number; order?: number }) {
   const [x, wobble] = useWobble();
   const [flash, setFlash] = useState(false);
@@ -48,6 +49,7 @@ function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey, order = 
   }, [wobbleKey]); // eslint-disable-line react-hooks/exhaustive-deps
   const bc = flash ? role.focus.stroke : state === "correct" ? role.success.stroke : state === "glow" ? role.action.stroke : "#BFD6FF";
   const bounce = useBounce(state === "correct");
+  const calm = useSettings((st) => st.calmMode);
   const halo = useRef(new Animated.Value(0)).current;
   useEffect(() => {
     if (state !== "correct") return;
@@ -58,7 +60,7 @@ function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey, order = 
     <PopIn delay={order * 70}>
     <Animated.View style={{ transform: [{ translateX: x }, { scale: bounce }], opacity: state === "faded" ? 0.4 : 1 }}>
       {state === "correct" && <Animated.View pointerEvents="none" style={{ position: "absolute", left: 0, top: 0, width: w, height: h, borderRadius: 34, borderWidth: 10, borderColor: role.success.stroke,
-        opacity: halo.interpolate({ inputRange: [0, 1], outputRange: [0.7, 0] }), transform: [{ scale: halo.interpolate({ inputRange: [0, 1], outputRange: [1, 1.35] }) }] }} />}
+        opacity: halo.interpolate({ inputRange: [0, 1], outputRange: [0.7, 0] }), transform: [{ scale: calm ? 1 : halo.interpolate({ inputRange: [0, 1], outputRange: [1, 1.35] }) }] }} />}
       <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress}
         style={[styles.card, { width: w, height: h, borderRadius: 30, alignItems: "center", justifyContent: "center", borderWidth: state === "rest" && !flash ? 4 : 6, borderBottomWidth: 10, borderColor: bc,
           backgroundColor: state === "correct" ? "#EAFBEA" : state === "glow" ? "#EAF2FF" : "#FFFFFF" }]}>
@@ -118,7 +120,7 @@ export function HearIt({ cfg, talk, onDone }: { cfg: LessonGame; talk: Talk; onD
       if (round.kind === "sound") {
         const op = DEFAULT_PHONEMES[o] ?? `/${o}/`;
         talk(`Hmm, that one says ${phonemeText(op)}. Listen again: ${phonemeText(round.r.phoneme)}.`, "thinking");
-      } else talk(`${pipLine("tryAgain")} ${round.r.target}.`, "thinking");
+      } else talk(`${pipLine("listenAgain")} ${round.r.target}.`, "thinking");
     }
   };
 
@@ -336,7 +338,7 @@ export function Bubbles({ cfg, heartWords, talk, onDone }: { cfg: Extract<Lesson
       sfx("tryAgain");
       setMisses(misses + 1);
       setWob({ ...wob, [pi]: (wob[pi] ?? 0) + 1 });
-      const l = pipLine("tryAgain");
+      const l = pipLine("listenAgain");
       talk(`${l} ${cfg.tokens.slice(0, filled.length + 1).join("... ")}`, "thinking", [l, ...cfg.tokens.slice(0, filled.length + 1).map((t) => ({ text: t, pauseMs: 250 }))]);
     }
   };
@@ -371,11 +373,11 @@ export function Bubbles({ cfg, heartWords, talk, onDone }: { cfg: Extract<Lesson
         </View>
       ) : (
         <View style={[styles.row, { gap: 16 * s, marginTop: 20 * s, flexWrap: "wrap" }]}>
-          <Confetti count={18} quick />
           <BigButton label="Read it to me" icon="volume-high" onPress={readAloud} />
           <BigButton label="I read it!" icon="check-bold" r="success" onPress={() => { sfx("star"); onDone(); }} />
         </View>
       )}
+      {done && <Confetti count={18} quick />}
     </View>
   );
 }

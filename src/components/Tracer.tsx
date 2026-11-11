@@ -20,6 +20,9 @@ const noSelect = { userSelect: "none", WebkitUserSelect: "none", touchAction: "n
 const NUDGE_MS = 7000;
 /** Only keep a new ink sample once the finger has moved this far (box units): fewer renders, smoother line. */
 const INK_STEP = 1.2;
+/** Caps on the child's own ink so long scribbles never slow a low-end Chromebook. */
+const MAX_INK = 300;
+const MAX_LINES = 12;
 
 /** Idle guide: a pulsing start dot and a demo dot gliding along the current stroke. Native-driver free, no re-renders. */
 function IdleGuide({ pts, B }: { pts: Pt[]; B: number }) {
@@ -83,8 +86,12 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
   const committed = useRef<Pt[][]>([]);
   // fresh: a stroke just finished in this drag, so the finger is not yet on the next one. That is fine, not off-path.
   const st = useRef({ strokeIdx: 0, progress: 0, off: false, done: false, fresh: false });
-  const lastNudge = useRef(0);
-  const bounce = useBounce(done);
+  // Start the clock now so the first nudge never cuts off Pip's opening instructions.
+  const lastNudge = useRef(Date.now());
+  const [wins, setWins] = useState(0);
+  const bounce = useBounce(wins);
+  const recorded = useRef(false);
+  const touchId = useRef<string | number | null>(null);
 
   const totalPts = strokes.reduce((a, x) => a + x.length, 0);
   const donePts = strokes.slice(0, strokeIdx).reduce((a, x) => a + x.length, 0) + progress;
@@ -95,7 +102,7 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
 
   const reset = () => {
     st.current = { strokeIdx: 0, progress: 0, off: false, done: false, fresh: false };
-    committed.current = []; cur.current = []; lastU.current = null;
+    committed.current = []; cur.current = []; lastU.current = null; lastNudge.current = Date.now();
     setStrokeIdx(0); setProgress(0); setInkLines([]); setOff(false); setDone(false); setStarted(false);
   };
 
@@ -104,8 +111,9 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
     st.current.done = true;
     setDone(true);
     setOff(false);
+    setWins((n) => n + 1);
     celebrate("big");
-    record("handwriting", true);
+    if (!recorded.current) { recorded.current = true; record("handwriting", true); }
     const sound = phonemeText(DEFAULT_PHONEMES[letter] ?? "");
     const line = pipLine("traceDone", { letter });
     talk(line, "cheering", sound ? [line, { text: sound, pauseMs: 300 }] : undefined);
@@ -129,6 +137,10 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
   // Interpolate between pointer samples so fast trackpad drags still follow the path.
   const move = (e: GestureResponderEvent, grant = false) => {
     if (st.current.done) return;
+    // Follow one finger only, so a resting palm or second finger cannot drag progress along (iPad).
+    const id = e.nativeEvent.identifier ?? null;
+    if (grant) touchId.current = id;
+    else if (id !== null && touchId.current !== null && id !== touchId.current) return;
     // Use page coordinates against the box's measured origin: locationX is relative to whichever
     // child (start dot, label) is under the pointer, which breaks mouse/trackpad input on web.
     const o = origin.current;
@@ -145,7 +157,7 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
     // Child's own line, kept across finger lifts. Skip tiny moves so low-end devices stay smooth.
     const last = cur.current[cur.current.length - 1];
     if (!last || Math.hypot(u[0] - last[0], u[1] - last[1]) >= INK_STEP) {
-      if (last) cur.current = [...cur.current, u];
+      if (last && cur.current.length < MAX_INK) cur.current = [...cur.current, u];
       setInkLines([...committed.current, cur.current]);
     }
     if (st.current.strokeIdx !== before.i || st.current.progress !== before.p) setProgress(st.current.progress);
@@ -155,9 +167,10 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
     const pts = strokes[st.current.strokeIdx];
     if (!pts) return;
     const r = advance(pts, st.current.progress, u, tol);
-    setOffState(!r.onPath && !st.current.fresh);
+    // After a stroke finishes, the next one starts with a fresh touch at its green dot.
+    if (st.current.fresh) return;
+    setOffState(!r.onPath);
     if (!r.onPath) return;
-    st.current.fresh = false;
     st.current.progress = r.progress;
     if (r.done) {
       const ni = st.current.strokeIdx + 1;
@@ -172,7 +185,7 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
   };
 
   const release = () => {
-    if (cur.current.length > 1) committed.current = [...committed.current, cur.current];
+    if (cur.current.length > 1) committed.current = [...committed.current, cur.current].slice(-MAX_LINES);
     cur.current = [];
     lastU.current = null;
     setOffState(false);
@@ -195,7 +208,7 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
     <View style={{ flex: 1, flexDirection: "row", paddingLeft: 480 * s, paddingTop: 10 * s, gap: 32 * s }}>
       <Animated.View style={{ transform: [{ scale: bounce }] }}>
         <View
-          ref={boxRef} onLayout={measure}
+          ref={boxRef} onLayout={measure} accessibilityLabel={`Trace the letter ${letter}`}
           style={[styles.card, noSelect, { width: B, height: B, borderRadius: 40 * s }]}
           onStartShouldSetResponder={() => { measure(); return true; }} onMoveShouldSetResponder={() => true}
           onResponderGrant={(e) => { measure(); move(e, true); }} onResponderMove={(e) => move(e)}
