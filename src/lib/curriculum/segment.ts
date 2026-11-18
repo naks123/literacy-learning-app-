@@ -34,6 +34,10 @@ export function segment(word: string, o: SegmentOptions = {}): Tile[] {
   while (i < lower.length) {
     let match = lower[i];
     for (const g of MULTI_GRAPHEMES) {
+      if (g === "le" && i + 2 !== lower.length) continue; // consonant-le is a word ending ("table", never "glen")
+      if ((g === "kn" || g === "wr") && i !== 0) continue; // only at the start: knot, wrap (never dar|kn|ess)
+      if (g === "mb" && i + 2 !== lower.length) continue; // only at the end: lamb, thumb
+      if (g === "gn" && i !== 0 && i + 2 !== lower.length) continue; // gnat, sign
       if (lower.startsWith(g, i) && isTaught(g, o)) { match = g; break; }
     }
     tiles.push({ g: word.slice(i, i + match.length), p: phon(match) });

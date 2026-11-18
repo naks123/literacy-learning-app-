@@ -1,0 +1,4 @@
+{
+ "_note": "Word pairs that may share one picture because they mean the same thing. Any other shared picture fails data:validate.",
+ "pairs": [["bath", "tub"], ["lamb", "sheep"], ["sled", "sleigh"], ["bike", "bicycle"], ["kid", "child"], ["home", "house"]]
+}

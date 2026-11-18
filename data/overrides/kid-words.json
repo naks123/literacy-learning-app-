@@ -1,0 +1,19 @@
+{
+ "_note": "Words kept out of kidWords and every kid round (blend, read, build, bubbles distractors), each with a reason. They stay in decodableWords for grown-ups. Denied words (denylist.json) are already gone from both.",
+ "exclude": {
+  "mam": "not a word",
+  "ma": "not a word for this age",
+  "tat": "obscure",
+  "tam": "obscure (a hat)",
+  "sod": "obscure, and rude in some places",
+  "vim": "obscure",
+  "brig": "obscure (a ship's jail)",
+  "quip": "obscure",
+  "plonk": "obscure",
+  "kin": "obscure",
+  "frisk": "police search",
+  "feud": "a long fight",
+  "gene": "abstract",
+  "scat": "obscure, and also means animal droppings"
+ }
+}

@@ -6,18 +6,21 @@
   "scripts": {
     "start": "expo start",
     "web": "expo start --web",
-    "build:web": "expo export -p web",
+    "build:web": "expo export -p web && tsx scripts/build-audio.ts sw dist",
     "data:build": "tsx scripts/build-curriculum.ts",
     "data:validate": "tsx scripts/validate-data.ts",
     "typecheck": "tsc --noEmit",
     "lint": "expo lint",
     "test": "jest",
-    "tts": "node scripts/tts-server.mjs",
-    "demo": "node scripts/tts-server.mjs & expo start --web"
+    "demo": "expo start --web",
+    "art:coverage": "tsx scripts/art-coverage.ts",
+    "audio:build": "tsx scripts/build-audio.ts build",
+    "audio:check": "tsx scripts/build-audio.ts check"
   },
   "dependencies": {
     "@expo-google-fonts/andika": "^0.4.1",
-    "@expo-google-fonts/fredoka": "^0.4.1",
+    "@expo-google-fonts/atkinson-hyperlegible": "^0.4.1",
+    "@expo-google-fonts/grandstander": "^0.4.1",
     "@expo/vector-icons": "^15.0.2",
     "@react-native-async-storage/async-storage": "2.2.0",
     "@supabase/supabase-js": "^2.118.0",

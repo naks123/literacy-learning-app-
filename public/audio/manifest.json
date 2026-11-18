@@ -1,0 +1,7849 @@
+{
+ "version": 1,
+ "clips": {
+  "\"Sit!\"": {
+   "file": "3aff339245b6e734.m4a?v=9c45ebd3",
+   "ms": 385,
+   "precache": true
+  },
+  "A": {
+   "file": "2430ff83539d6249.m4a?v=d2f4ef40",
+   "ms": 801
+  },
+  "A dog has four legs.": {
+   "file": "15dcaf83acd53c1e.m4a?v=3177ba84",
+   "ms": 1343
+  },
+  "A few kids in the group had soup.": {
+   "file": "715533bf93b14831.m4a?v=51dce560",
+   "ms": 1773
+  },
+  "A little puzzle is on the table.": {
+   "file": "5b5f6414da348d2b.m4a?v=3d056e0c",
+   "ms": 1634
+  },
+  "A loud crowd made noise in the town.": {
+   "file": "cac185fa6b922ec1.m4a?v=4faae6ea",
+   "ms": 1901
+  },
+  "A pig dug in the mud.": {
+   "file": "70dd911023c46714.m4a?v=6f8399ca",
+   "ms": 1123
+  },
+  "A red rat ran on the rug.": {
+   "file": "4be90a33c9914506.m4a?v=1bf7e5e9",
+   "ms": 1460
+  },
+  "A whole sentence!": {
+   "file": "d5b82903574d0c1d.m4a?v=068b7da6",
+   "ms": 1018,
+   "precache": true
+  },
+  "Adventure time!": {
+   "file": "e60a276cb2f458ac.m4a?v=9d406dc0",
+   "ms": 1088,
+   "precache": true
+  },
+  "Adventure time! First, tap the big star.": {
+   "file": "f0c3b4e1cd7adb8e.m4a?v=e9073cfd",
+   "ms": 3120,
+   "precache": true
+  },
+  "Almost!": {
+   "file": "39cb60328fe57231.m4a?v=9ce683ec",
+   "ms": 653,
+   "precache": true
+  },
+  "Almost! Hear it once more:": {
+   "file": "7134ecf45b00161f.m4a?v=09d35f7f",
+   "ms": 1873,
+   "precache": true
+  },
+  "Almost! Let's hear it again.": {
+   "file": "d0b71d6f4776dd9e.m4a?v=3f1fb677",
+   "ms": 1896,
+   "precache": true
+  },
+  "Almost! The light bulb has a hint for you.": {
+   "file": "fa4644f01ab77d85.m4a?v=10ace2fb",
+   "ms": 2383,
+   "precache": true
+  },
+  "Amazing reading!": {
+   "file": "a057f9c25ba9369b.m4a?v=2e2bc72f",
+   "ms": 925,
+   "precache": true
+  },
+  "Are you sure it is time?": {
+   "file": "ff0566a62a1680aa.m4a?v=6481a175",
+   "ms": 1308
+  },
+  "Back to the path, nice and easy.": {
+   "file": "a7603d2d96710020.m4a?v=b23725fe",
+   "ms": 2059,
+   "precache": true
+  },
+  "Bob": {
+   "file": "ceaaa443eb6b3d40.m4a?v=f2dde08e",
+   "ms": 348
+  },
+  "Bob got a big bug in a tub.": {
+   "file": "2e1adc0049016c95.m4a?v=f4a39b62",
+   "ms": 1583
+  },
+  "Bob will be on the bus.": {
+   "file": "a0bd2473b1a965ef.m4a?v=9ebd027c",
+   "ms": 1223
+  },
+  "Brad": {
+   "file": "8700779dae82500b.m4a?v=e8f140c5",
+   "ms": 406
+  },
+  "Brad and Liz swim, jog, and jump at camp.": {
+   "file": "46144a4746bded03.m4a?v=95e5dbbd",
+   "ms": 2803
+  },
+  "Build the sentence!": {
+   "file": "f360c4c5f825ae50.m4a?v=81206efc",
+   "ms": 991,
+   "precache": true
+  },
+  "Can I have some milk?": {
+   "file": "3fa350e57a2cc007.m4a?v=c1a5e478",
+   "ms": 1126
+  },
+  "Can you hop?": {
+   "file": "0adcb226064f19da.m4a?v=013ad3f0",
+   "ms": 731
+  },
+  "Chad": {
+   "file": "f5d6501a68659af6.m4a?v=a75226cf",
+   "ms": 426
+  },
+  "Chad and Seth check the shed.": {
+   "file": "f47c8e51107777ba.m4a?v=4c7ff7ca",
+   "ms": 1496
+  },
+  "Chad had a chip at lunch on the bench.": {
+   "file": "fceb8a084ce3c996.m4a?v=d7239c59",
+   "ms": 1960
+  },
+  "Come and sit with us.": {
+   "file": "328a9d083e0deecb.m4a?v=556953fb",
+   "ms": 1103
+  },
+  "Come sit here.": {
+   "file": "3ad336c7012d465c.m4a?v=0b4879e3",
+   "ms": 789
+  },
+  "Could you help me?": {
+   "file": "8e887266ea9954b4.m4a?v=4ddec623",
+   "ms": 938
+  },
+  "Dad": {
+   "file": "5ca640d9732687ab.m4a?v=911e72b4",
+   "ms": 354
+  },
+  "Dad did mop the spot.": {
+   "file": "422da7f27e93523b.m4a?v=4d5a5b96",
+   "ms": 1296
+  },
+  "Dad hugs me.": {
+   "file": "3c0e6c3726193591.m4a?v=1bfea42b",
+   "ms": 809
+  },
+  "Dave.": {
+   "file": "f080303fee32b88b.m4a?v=8385c61b",
+   "ms": 363
+  },
+  "Did": {
+   "file": "e53b6e37f4f6e483.m4a?v=6e759625",
+   "ms": 342
+  },
+  "Did the frog slip on the spot?": {
+   "file": "100ecc3509a8097c.m4a?v=f70c180b",
+   "ms": 1640
+  },
+  "Do not tap it.": {
+   "file": "6636952e75905e38.m4a?v=8bb1c8a7",
+   "ms": 921
+  },
+  "Does the dog like to swim?": {
+   "file": "5140ac9df3f4b743.m4a?v=d80a468d",
+   "ms": 1399
+  },
+  "Drew": {
+   "file": "c60a58bdc693cd6b.m4a?v=03b914a2",
+   "ms": 382
+  },
+  "Drew shook the stew with a scoop.": {
+   "file": "fb658a118ea94ca8.m4a?v=3407655d",
+   "ms": 1664
+  },
+  "Eight": {
+   "file": "15ff89e52373a399.m4a?v=47ddb485",
+   "ms": 357
+  },
+  "Eight reindeer pull the sleigh straight up.": {
+   "file": "3d94550c876e6a9d.m4a?v=07025302",
+   "ms": 1889
+  },
+  "Eve": {
+   "file": "38e501ae302f1ffc.m4a?v=2ca99339",
+   "ms": 333
+  },
+  "Find the green dot and follow the arrow.": {
+   "file": "4a89ef166d47c577.m4a?v=374fa7e2",
+   "ms": 2161,
+   "precache": true
+  },
+  "Find the next green dot.": {
+   "file": "608521bce6f233e8.m4a?v=f7c7fc0f",
+   "ms": 1464,
+   "precache": true
+  },
+  "Find the next word.": {
+   "file": "4bac1c52a4b3c493.m4a?v=50f1ec05",
+   "ms": 1174,
+   "precache": true
+  },
+  "First, tap the big star.": {
+   "file": "d54e62473f92e317.m4a?v=2b9053b8",
+   "ms": 1824,
+   "precache": true
+  },
+  "Follow the path with me.": {
+   "file": "bb1ec97cd709e5a9.m4a?v=e2d00227",
+   "ms": 1418,
+   "precache": true
+  },
+  "Gage": {
+   "file": "9df4821726657c90.m4a?v=c41c462d",
+   "ms": 471
+  },
+  "Get": {
+   "file": "04879ecc4fb22150.m4a?v=80435eee",
+   "ms": 343
+  },
+  "Get ready: wash your hands, then spread jam on the bread.": {
+   "file": "1d55de13a6eb281a.m4a?v=9884d576",
+   "ms": 3335
+  },
+  "Give the pup a bath.": {
+   "file": "35fc5f9a68da613a.m4a?v=450ce7bb",
+   "ms": 1060
+  },
+  "Glen": {
+   "file": "08da9d0f0ef74668.m4a?v=4350982f",
+   "ms": 463
+  },
+  "Glen is glad to clap and flip.": {
+   "file": "1518dcc7c268d5d9.m4a?v=f9f4268c",
+   "ms": 1675
+  },
+  "Glen slept in his tent.": {
+   "file": "4a193768fa012182.m4a?v=a6656d7c",
+   "ms": 1316
+  },
+  "Good thinking!": {
+   "file": "23df5a95516a3bc7.m4a?v=f6cb1d6c",
+   "ms": 747,
+   "precache": true
+  },
+  "Good thinking! Listen again with me.": {
+   "file": "20fde40b051f7902.m4a?v=86d6e053",
+   "ms": 2151,
+   "precache": true
+  },
+  "Good try!": {
+   "file": "be8855c27382f021.m4a?v=beae2852",
+   "ms": 669,
+   "precache": true
+  },
+  "Good try! Listen again:": {
+   "file": "f43220b25ecd1d42.m4a?v=edb953f3",
+   "ms": 1714,
+   "precache": true
+  },
+  "Good try! Listen one more time.": {
+   "file": "bb16b59f43c8d26c.m4a?v=8378e824",
+   "ms": 2213,
+   "precache": true
+  },
+  "Good try! Tap the light bulb for help.": {
+   "file": "7ef517e0cfc56201.m4a?v=4d32c14f",
+   "ms": 2330,
+   "precache": true
+  },
+  "Good!": {
+   "file": "670fed73812fc83c.m4a?v=db52b86b",
+   "ms": 296,
+   "precache": true
+  },
+  "Good! Find the next green dot.": {
+   "file": "645aedd507eadf8a.m4a?v=b1274b2e",
+   "ms": 1956,
+   "precache": true
+  },
+  "Good! Now the next word.": {
+   "file": "ec4e2f1b414ff557.m4a?v=42410132",
+   "ms": 1573,
+   "precache": true
+  },
+  "Grace": {
+   "file": "6c15df613b08b30e.m4a?v=687ec8fe",
+   "ms": 487
+  },
+  "Grace ate a nice slice of rice cake.": {
+   "file": "d810546b0fa129e3.m4a?v=44512be4",
+   "ms": 2035
+  },
+  "Great job!": {
+   "file": "f08fe2eabe846811.m4a?v=48275690",
+   "ms": 658,
+   "precache": true
+  },
+  "Great job! I found the perfect spot for you!": {
+   "file": "9d1e3c42a572659c.m4a?v=2e27f509",
+   "ms": 2620,
+   "precache": true
+  },
+  "Great reading!": {
+   "file": "d2a3cd575a353341.m4a?v=a4d2ad31",
+   "ms": 700,
+   "precache": true
+  },
+  "Great reading! You did it!": {
+   "file": "908cea569d9f721e.m4a?v=e8a08ffc",
+   "ms": 1420,
+   "precache": true
+  },
+  "Great tracing!": {
+   "file": "3c2b7b0e8ee7a3a7.m4a?v=76a5b1a7",
+   "ms": 839,
+   "precache": true
+  },
+  "Great!": {
+   "file": "19073b5259d7cbcb.m4a?v=5e2d1fbc",
+   "ms": 417,
+   "precache": true
+  },
+  "Great! Now the next line.": {
+   "file": "d951d0c683c811e3.m4a?v=0d1c78a1",
+   "ms": 1787,
+   "precache": true
+  },
+  "He": {
+   "file": "69d7b5e31ff38285.m4a?v=3cafb964",
+   "ms": 340
+  },
+  "He hid his hat in a hut.": {
+   "file": "a68eeb6309cb6c65.m4a?v=35f31125",
+   "ms": 1261
+  },
+  "He sat on the cot.": {
+   "file": "022d5e7f81d9f1ac.m4a?v=e9d710f5",
+   "ms": 1099
+  },
+  "Hear it once more:": {
+   "file": "064cb10155b479c1.m4a?v=59201f7e",
+   "ms": 1018,
+   "precache": true
+  },
+  "Hello, reader!": {
+   "file": "bf8ac7cab65d537d.m4a?v=9376fd8b",
+   "ms": 1134,
+   "precache": true
+  },
+  "Hello, reader! Tap the paw to play.": {
+   "file": "53af254f9238e36f.m4a?v=7b96c51d",
+   "ms": 2597,
+   "precache": true
+  },
+  "Her": {
+   "file": "3c9e3ff717fc90a9.m4a?v=912c4078",
+   "ms": 342
+  },
+  "Her kindness lit up the darkness.": {
+   "file": "ae2f957c9666e3a8.m4a?v=2b5fbd9e",
+   "ms": 1807
+  },
+  "Her sister hid under the fern.": {
+   "file": "6316f6e33344324a.m4a?v=866689c7",
+   "ms": 1551
+  },
+  "Here are your animal pals!": {
+   "file": "509a897ce0c5c3a6.m4a?v=acd43826",
+   "ms": 1424,
+   "precache": true
+  },
+  "Here are your animal pals! Tap a friend to say hi.": {
+   "file": "1a85a68729effe7a.m4a?v=44e0be36",
+   "ms": 3049,
+   "precache": true
+  },
+  "Here are your sounds and words!": {
+   "file": "cc1aa9acba9bfe21.m4a?v=4eca242a",
+   "ms": 1447,
+   "precache": true
+  },
+  "Here are your sounds and words! Tap one to hear it.": {
+   "file": "85842670d50f36bc.m4a?v=072a5ce8",
+   "ms": 2771,
+   "precache": true
+  },
+  "Hi friend! I'm Pip. Let's read together!": {
+   "file": "7836fff808528571.m4a?v=ef6b8682",
+   "ms": 2678,
+   "precache": true
+  },
+  "Hi!": {
+   "file": "d29504ae141296ff.m4a?v=e73bc697",
+   "ms": 424,
+   "precache": true
+  },
+  "Hi! I'm Pip, the zookeeper. Let's find a grown-up to help set up your reader!": {
+   "file": "213310701bfba505.m4a?v=e7d9bc98",
+   "ms": 4754,
+   "precache": true
+  },
+  "Hi, friend!": {
+   "file": "951c0b4f92d79109.m4a?v=1acedc39",
+   "ms": 1085,
+   "precache": true
+  },
+  "Hi, friend! Tap the paw to play.": {
+   "file": "9280e4aa6b044cdf.m4a?v=82674643",
+   "ms": 2560,
+   "precache": true
+  },
+  "His": {
+   "file": "a25bc3e67418cf59.m4a?v=29af3209",
+   "ms": 375
+  },
+  "His dogs dig in the beds.": {
+   "file": "99cedcb1c057ad51.m4a?v=3438135c",
+   "ms": 1436
+  },
+  "Hooray!": {
+   "file": "6a376094aaec50ee.m4a?v=0ef821be",
+   "ms": 577,
+   "precache": true
+  },
+  "Hooray! I found just the right spot for you!": {
+   "file": "1309553e1b018550.m4a?v=051eb449",
+   "ms": 2701,
+   "precache": true
+  },
+  "Hooray! The sentence is done!": {
+   "file": "01c821526a938723.m4a?v=3f7b2731",
+   "ms": 1981,
+   "precache": true
+  },
+  "Hooray, you did it!": {
+   "file": "410685d98d235276.m4a?v=2e4ec47c",
+   "ms": 1273,
+   "precache": true
+  },
+  "I": {
+   "file": "67a75507614835e2.m4a?v=50f70271",
+   "ms": 824,
+   "precache": true
+  },
+  "I am Sam.": {
+   "file": "f1af00a2a01c2a56.m4a?v=9092c83b",
+   "ms": 797,
+   "precache": true
+  },
+  "I am just starting to read!": {
+   "file": "8549610e38e0b868.m4a?v=66cfd57c",
+   "ms": 1529,
+   "precache": true
+  },
+  "I am just starting to read! Watch me learn!": {
+   "file": "e44e1e143aab59ce.m4a?v=2c1a9120",
+   "ms": 2585,
+   "precache": true
+  },
+  "I am.": {
+   "file": "3275519cc009a24d.m4a?v=6ff2be7c",
+   "ms": 565,
+   "precache": true
+  },
+  "I ate the whole pie.": {
+   "file": "7b82d853cef9e200.m4a?v=ef80e341",
+   "ms": 1192
+  },
+  "I can hear the deer near the clear lake.": {
+   "file": "15bf8d4089960531.m4a?v=f122fcf0",
+   "ms": 1946
+  },
+  "I dislike it when we disagree.": {
+   "file": "81848a369263c357.m4a?v=380dba0d",
+   "ms": 1737
+  },
+  "I found just the right spot for you!": {
+   "file": "95e93794f9cbef8f.m4a?v=7964c023",
+   "ms": 1923,
+   "precache": true
+  },
+  "I found the perfect spot for you!": {
+   "file": "20a1910315ab05fb.m4a?v=0ef0ce66",
+   "ms": 1772,
+   "precache": true
+  },
+  "I have a red hat.": {
+   "file": "7ed543bf0ed569ac.m4a?v=eaf8db4a",
+   "ms": 960
+  },
+  "I have been at camp.": {
+   "file": "731bf7d580a7fdcb.m4a?v=50a26d3b",
+   "ms": 1146
+  },
+  "I have one red pen.": {
+   "file": "a085706f28c38cba.m4a?v=8799b945",
+   "ms": 1239
+  },
+  "I have only one dime.": {
+   "file": "d9696bb5be5164af.m4a?v=b88347fb",
+   "ms": 1331
+  },
+  "I have two pets.": {
+   "file": "397c842fbceecc95.m4a?v=dd9743d7",
+   "ms": 1099
+  },
+  "I hope these kites can rise.": {
+   "file": "94b5f4555935e76f.m4a?v=9f1ec837",
+   "ms": 1680
+  },
+  "I know the perfect spot for you!": {
+   "file": "3f176fd033794f1c.m4a?v=7082c2c9",
+   "ms": 1668,
+   "precache": true
+  },
+  "I like to learn new words.": {
+   "file": "f9f4b21497cbc19c.m4a?v=9f27ed63",
+   "ms": 1378
+  },
+  "I live on a big hill.": {
+   "file": "15870e020e3bbcc6.m4a?v=a45e4bcb",
+   "ms": 1134
+  },
+  "I read it!": {
+   "file": "794ab3fd8479fa2b.m4a?v=104f1bb2",
+   "ms": 577,
+   "precache": true
+  },
+  "I see a big pig.": {
+   "file": "7208ae134fa39e6f.m4a?v=ba239cd9",
+   "ms": 1053
+  },
+  "I see the cat.": {
+   "file": "600328a5d0f3f726.m4a?v=e4c7cfb3",
+   "ms": 960,
+   "precache": true
+  },
+  "I shut one eye.": {
+   "file": "c61d70acc37d6d99.m4a?v=60535ec3",
+   "ms": 1041
+  },
+  "I smile because I am glad.": {
+   "file": "13d4e72225431026.m4a?v=d25abe53",
+   "ms": 1633
+  },
+  "I think the junk is in the trunk.": {
+   "file": "3be48578c5e27bdb.m4a?v=ee8d4b32",
+   "ms": 1680
+  },
+  "I thought we bought the dough.": {
+   "file": "e101d0d09dc3f868.m4a?v=e607c002",
+   "ms": 1296
+  },
+  "I try to fly in the sky.": {
+   "file": "e412bf41931fa4ae.m4a?v=9a57014b",
+   "ms": 1575
+  },
+  "I want a red cup.": {
+   "file": "7e51c247ac761b8f.m4a?v=1d7c9d89",
+   "ms": 1134
+  },
+  "I'm Pip, the zookeeper.": {
+   "file": "d51c4713feba9ce5.m4a?v=45ec0d94",
+   "ms": 1494,
+   "precache": true
+  },
+  "Is it a cat or a rat?": {
+   "file": "5e7fd9d3a622337d.m4a?v=fb5c311f",
+   "ms": 1170
+  },
+  "Is there any jam?": {
+   "file": "2d663c0cfe39137d.m4a?v=c435b145",
+   "ms": 972
+  },
+  "Is this your hat?": {
+   "file": "7ee28a091653404d.m4a?v=4128abed",
+   "ms": 914
+  },
+  "It": {
+   "file": "d25af6335c25e811.m4a?v=4b75cc39",
+   "ms": 241
+  },
+  "It is cold, though it is sunny.": {
+   "file": "25e6eb5315715777.m4a?v=8044189a",
+   "ms": 1669
+  },
+  "It is possible the ink is washable.": {
+   "file": "f97cea4c9045ace2.m4a?v=26359854",
+   "ms": 1831
+  },
+  "It is reading time!": {
+   "file": "f14147736bc3d08f.m4a?v=c0a21b2e",
+   "ms": 1088,
+   "precache": true
+  },
+  "It is reading time! Let's go!": {
+   "file": "f57ddad769a36e2f.m4a?v=2f668b70",
+   "ms": 1994,
+   "precache": true
+  },
+  "Jake": {
+   "file": "6dbef4a2cd42e30d.m4a?v=64c7b785",
+   "ms": 448
+  },
+  "Jake ate cake at the lake.": {
+   "file": "f511e295894d8b1a.m4a?v=42cd5450",
+   "ms": 1364
+  },
+  "Jen": {
+   "file": "8a69fa0fc615f653.m4a?v=ee353984",
+   "ms": 409
+  },
+  "Jen had jam in a jug.": {
+   "file": "c0c5633c5d6f9075.m4a?v=fe33b9a9",
+   "ms": 1259
+  },
+  "July": {
+   "file": "f241642103d2a27c.m4a?v=a9fac6e6",
+   "ms": 597
+  },
+  "June": {
+   "file": "b1566d6e637b9a85.m4a?v=690bfc00",
+   "ms": 409
+  },
+  "Kate": {
+   "file": "940bae97bbcf774f.m4a?v=3bdd998b",
+   "ms": 431
+  },
+  "Kate jumped and landed on the mat.": {
+   "file": "bfcf026f24ec6059.m4a?v=fe1ff729",
+   "ms": 1670
+  },
+  "Keep going!": {
+   "file": "e4613426c8de8ec8.m4a?v=e69c177f",
+   "ms": 706,
+   "precache": true
+  },
+  "Keep going! What is next?": {
+   "file": "8d8d7da527de870d.m4a?v=4db75757",
+   "ms": 1786,
+   "precache": true
+  },
+  "Keep going, or start over?": {
+   "file": "902865ca6e1b8ed7.m4a?v=9e85ca91",
+   "ms": 1774,
+   "precache": true
+  },
+  "Keep going.": {
+   "file": "f87dd73062fff426.m4a?v=86d25126",
+   "ms": 706,
+   "precache": true
+  },
+  "Keep your finger on the path.": {
+   "file": "30375a0fc49aacd7.m4a?v=f6a5e0af",
+   "ms": 1519,
+   "precache": true
+  },
+  "Ken": {
+   "file": "62f3bad1757e8b6d.m4a?v=f4733c64",
+   "ms": 420
+  },
+  "Ken got his cap.": {
+   "file": "54a208ce02cbd044.m4a?v=ea4b7a3d",
+   "ms": 997
+  },
+  "Kev": {
+   "file": "7ab10536d89b82ab.m4a?v=aa2e0863",
+   "ms": 373
+  },
+  "Kim": {
+   "file": "00b3bcbf273546dc.m4a?v=1ed50f2c",
+   "ms": 361
+  },
+  "Kim did a sprint to the twig.": {
+   "file": "ac77661d5a8d0eaf.m4a?v=947c7d92",
+   "ms": 1380
+  },
+  "Let": {
+   "file": "2ef1c1ea31c44d6f.m4a?v=7a3ef766",
+   "ms": 387
+  },
+  "Let the lid sit on the pot.": {
+   "file": "666d3da086a26590.m4a?v=d9018718",
+   "ms": 1444
+  },
+  "Let's build a sentence together!": {
+   "file": "b9969a69304b6302.m4a?v=70d2963a",
+   "ms": 1653,
+   "precache": true
+  },
+  "Let's buy a toy.": {
+   "file": "607cc2950ec66d79.m4a?v=9d86403a",
+   "ms": 1096
+  },
+  "Let's explore the zoo together!": {
+   "file": "1070b68a2aeaa190.m4a?v=caa2ef23",
+   "ms": 1618,
+   "precache": true
+  },
+  "Let's explore the zoo together! First, tap the big star.": {
+   "file": "d4b03015a2f36e53.m4a?v=bb45aa0c",
+   "ms": 3650,
+   "precache": true
+  },
+  "Let's find a grown-up to help set up your reader!": {
+   "file": "3be3642115c1c8bd.m4a?v=2c06bc01",
+   "ms": 2454,
+   "precache": true
+  },
+  "Let's go on a reading adventure!": {
+   "file": "123bc92d8ef08efb.m4a?v=726cc3a9",
+   "ms": 1781,
+   "precache": true
+  },
+  "Let's go on a reading adventure! First, tap the big star.": {
+   "file": "6dc96754de72f2ab.m4a?v=7d6cadbd",
+   "ms": 3812,
+   "precache": true
+  },
+  "Let's go!": {
+   "file": "d497dcce3baed774.m4a?v=4a649192",
+   "ms": 701,
+   "precache": true
+  },
+  "Let's hear it again.": {
+   "file": "b9dbf2e723cf4cad.m4a?v=3bead08b",
+   "ms": 1038,
+   "precache": true
+  },
+  "Let's listen again.": {
+   "file": "3cd52fb8dbd02268.m4a?v=98da9bd4",
+   "ms": 1096,
+   "precache": true
+  },
+  "Let's make a sentence!": {
+   "file": "79273846a9871a88.m4a?v=327a9b9b",
+   "ms": 1281,
+   "precache": true
+  },
+  "Let's play a lesson and fill this page!": {
+   "file": "7104223a54907f6f.m4a?v=cf8680a9",
+   "ms": 2059,
+   "precache": true
+  },
+  "Let's read some words today!": {
+   "file": "caba3d21d321ca3a.m4a?v=b267f0d6",
+   "ms": 1548,
+   "precache": true
+  },
+  "Let's read words!": {
+   "file": "f27d150a87a0710c.m4a?v=1f1f7fd1",
+   "ms": 1003,
+   "precache": true
+  },
+  "Let's sing that song again.": {
+   "file": "38cd47a8e1ef7a5d.m4a?v=389faa48",
+   "ms": 1421
+  },
+  "Let's stay on the line.": {
+   "file": "09d6d8e23ac54800.m4a?v=7db3e684",
+   "ms": 1270,
+   "precache": true
+  },
+  "Let's stay on the line. You got this!": {
+   "file": "61cad38af8aa6199.m4a?v=ff3e246f",
+   "ms": 2268,
+   "precache": true
+  },
+  "Let's try once more.": {
+   "file": "08435b5e7f414153.m4a?v=6f4614fb",
+   "ms": 1270,
+   "precache": true
+  },
+  "Let's walk to the pond.": {
+   "file": "5f8e55cbda5e4f56.m4a?v=a2d4e91e",
+   "ms": 1212
+  },
+  "Listen again with me.": {
+   "file": "70ee138d2477d57c.m4a?v=7a960aa6",
+   "ms": 1212,
+   "precache": true
+  },
+  "Listen again:": {
+   "file": "2efbd95c59168ad4.m4a?v=aab3ee8c",
+   "ms": 840,
+   "precache": true
+  },
+  "Listen one more time.": {
+   "file": "2430cedb5596cc98.m4a?v=198a550e",
+   "ms": 1340,
+   "precache": true
+  },
+  "Listen with me:": {
+   "file": "7844fc507795b753.m4a?v=413cefd5",
+   "ms": 933,
+   "precache": true
+  },
+  "Listen!": {
+   "file": "11591d34bd51b29b.m4a?v=30294eb2",
+   "ms": 504,
+   "precache": true
+  },
+  "Listen:": {
+   "file": "0a247db1c8b6977c.m4a?v=7d2d1524",
+   "ms": 504,
+   "precache": true
+  },
+  "Liz": {
+   "file": "81da8ab338bee9d7.m4a?v=c9ebe4d6",
+   "ms": 399
+  },
+  "Look": {
+   "file": "de625b193b6a26c7.m4a?v=4f4e841a",
+   "ms": 411
+  },
+  "Look at all the sounds you know!": {
+   "file": "df34ed3dd93cf304.m4a?v=c2851a49",
+   "ms": 1537,
+   "precache": true
+  },
+  "Look at all the sounds you know! Tap one to hear it.": {
+   "file": "253bc28b07ee780b.m4a?v=c79dfce8",
+   "ms": 2860,
+   "precache": true
+  },
+  "Look at the good book by the wood.": {
+   "file": "e2df268345fc4323.m4a?v=627340ef",
+   "ms": 1467
+  },
+  "Look at the red bug.": {
+   "file": "b293a65cff57f89f.m4a?v=71644d09",
+   "ms": 1072
+  },
+  "Look for the wiggly one!": {
+   "file": "f6ab408810b67785.m4a?v=70ca66ff",
+   "ms": 1223,
+   "precache": true
+  },
+  "Look who lives here!": {
+   "file": "fe53adff97b14413.m4a?v=edd900e3",
+   "ms": 991,
+   "precache": true
+  },
+  "Look who lives here! Tap a friend to say hi.": {
+   "file": "cf30728db4fec95d.m4a?v=b7c8c830",
+   "ms": 2617,
+   "precache": true
+  },
+  "Look!": {
+   "file": "fb25b95a4516cca9.m4a?v=aaaf1e5e",
+   "ms": 411,
+   "precache": true
+  },
+  "Look! Who could that be?": {
+   "file": "071ff47792e35bab.m4a?v=f68e210d",
+   "ms": 1479,
+   "precache": true
+  },
+  "Lovely!": {
+   "file": "cb307e4c48c41bae.m4a?v=7830dfda",
+   "ms": 492,
+   "precache": true
+  },
+  "Lovely! Keep going.": {
+   "file": "7ae3061d4f4af1d9.m4a?v=d6762890",
+   "ms": 1398,
+   "precache": true
+  },
+  "Madge": {
+   "file": "95e19c65743f09e3.m4a?v=70d5f33e",
+   "ms": 481
+  },
+  "Madge can sketch the bridge and the ditch.": {
+   "file": "4f1049a2e1ba5c0f.m4a?v=57af9363",
+   "ms": 1943
+  },
+  "Many kids swim.": {
+   "file": "7293c4f44003a451.m4a?v=d1c820a2",
+   "ms": 980
+  },
+  "Many people came to the game.": {
+   "file": "847a53bcbd787cf7.m4a?v=73605428",
+   "ms": 1606
+  },
+  "March": {
+   "file": "88c8355b3e396ebd.m4a?v=fae1c399",
+   "ms": 515
+  },
+  "March.": {
+   "file": "e063bd1b8a52f098.m4a?v=239c5cdf",
+   "ms": 515
+  },
+  "Matt": {
+   "file": "1e06fdedbf20bd4d.m4a?v=71a60872",
+   "ms": 399,
+   "precache": true
+  },
+  "Meet your zoo friends!": {
+   "file": "386238e72fcd3be3.m4a?v=4ebd91de",
+   "ms": 1142,
+   "precache": true
+  },
+  "Meet your zoo friends! Tap a friend to say hi.": {
+   "file": "6abb68950da39976.m4a?v=380b4b42",
+   "ms": 2779,
+   "precache": true
+  },
+  "Meg has a pet rat.": {
+   "file": "98b3108bb0ce689e.m4a?v=2a11b791",
+   "ms": 1142
+  },
+  "Meg,": {
+   "file": "3b7e76b01540544f.m4a?v=e38b5bed",
+   "ms": 364
+  },
+  "Meg, see the big bug on the pot!": {
+   "file": "1aa943b95474f151.m4a?v=4f4f878f",
+   "ms": 2036
+  },
+  "Mike": {
+   "file": "b517f480c0195a17.m4a?v=a03f6054",
+   "ms": 399
+  },
+  "Mike can ride his bike at nine.": {
+   "file": "1b5ea5ce4b3bac42.m4a?v=d135b085",
+   "ms": 1746
+  },
+  "Mitch": {
+   "file": "f1f3209e668a1caf.m4a?v=fe5010cd",
+   "ms": 411
+  },
+  "Mitch can catch and fetch the pitch.": {
+   "file": "67aba2693a77b2f6.m4a?v=0da3db1f",
+   "ms": 1815
+  },
+  "Mom says it is hot.": {
+   "file": "5665b527838365f1.m4a?v=93ad090e",
+   "ms": 1177
+  },
+  "Move the chair to the desk.": {
+   "file": "5d5c70d8bd047033.m4a?v=bf9317e2",
+   "ms": 1328
+  },
+  "My": {
+   "file": "f7aa1aee031ffe9d.m4a?v=4c98aa60",
+   "ms": 423
+  },
+  "My brother can ride a bike.": {
+   "file": "517f2d6b253e8dbe.m4a?v=651d9e56",
+   "ms": 1456
+  },
+  "My dog can dig.": {
+   "file": "c6bde0ad98e53dce.m4a?v=c7784f7d",
+   "ms": 1038
+  },
+  "My dog is faster, but your cat is the fastest.": {
+   "file": "87ca36d910f1cfd0.m4a?v=db532b85",
+   "ms": 2883
+  },
+  "My friend has a pet frog.": {
+   "file": "d66f0b70420d8bad.m4a?v=ab27d03c",
+   "ms": 1479
+  },
+  "My mother likes to bake.": {
+   "file": "588c17e20d6eb5d6.m4a?v=8cef08da",
+   "ms": 1328
+  },
+  "Next line.": {
+   "file": "7b4210fd8b9bb119.m4a?v=63201fce",
+   "ms": 819,
+   "precache": true
+  },
+  "Nice line!": {
+   "file": "94926fac5c1d8bf4.m4a?v=776bd2f4",
+   "ms": 806,
+   "precache": true
+  },
+  "Nice line! On to the next one.": {
+   "file": "39a2a341bbc42dcc.m4a?v=dee823ba",
+   "ms": 2164,
+   "precache": true
+  },
+  "Nice try!": {
+   "file": "059107971c8822d7.m4a?v=628ed263",
+   "ms": 817,
+   "precache": true
+  },
+  "Nice try! Listen with me:": {
+   "file": "6be8147f292e8502.m4a?v=42f78d4a",
+   "ms": 1944,
+   "precache": true
+  },
+  "Nice try! Take another look.": {
+   "file": "069a102e9d248b13.m4a?v=ce0cdf54",
+   "ms": 2025,
+   "precache": true
+  },
+  "Nice!": {
+   "file": "d4e9c2406077f252.m4a?v=6eb94e23",
+   "ms": 507,
+   "precache": true
+  },
+  "Nice! Find the next word.": {
+   "file": "40b180be61dd0adf.m4a?v=8693d0b2",
+   "ms": 1888,
+   "precache": true
+  },
+  "Now the next line.": {
+   "file": "6293c54621b03b0f.m4a?v=555289a3",
+   "ms": 1179,
+   "precache": true
+  },
+  "Now the next word.": {
+   "file": "c2ccca024f75fb09.m4a?v=d2c8596c",
+   "ms": 1075,
+   "precache": true
+  },
+  "Now you can sound it out!": {
+   "file": "ad4f04328bdd99e1.m4a?v=ece8f8bb",
+   "ms": 1411,
+   "precache": true
+  },
+  "On to the next one.": {
+   "file": "36d2ee7741e65fc6.m4a?v=34e47851",
+   "ms": 1156,
+   "precache": true
+  },
+  "Once, a fox got lost.": {
+   "file": "39f83f31d83f4fab.m4a?v=dd6257ba",
+   "ms": 1895
+  },
+  "Ooh!": {
+   "file": "1a614173dfac8478.m4a?v=273f87c9",
+   "ms": 330,
+   "precache": true
+  },
+  "Ooh! Someone is coming!": {
+   "file": "f0650b4987ae4ddb.m4a?v=4e431ef3",
+   "ms": 1561,
+   "precache": true
+  },
+  "Ooh! Who is that?": {
+   "file": "e79420656c6866bd.m4a?v=fea8a7a2",
+   "ms": 1294,
+   "precache": true
+  },
+  "Ooh, close!": {
+   "file": "e579e8c49c0ab1a7.m4a?v=0d213c73",
+   "ms": 1096,
+   "precache": true
+  },
+  "Ooh, close! Let's try once more.": {
+   "file": "5a3b6bdd16a30256.m4a?v=00c284ce",
+   "ms": 2559,
+   "precache": true
+  },
+  "Pam": {
+   "file": "5d3aef757644531c.m4a?v=2f3fb68b",
+   "ms": 427,
+   "precache": true
+  },
+  "Pam is as fast as Tim.": {
+   "file": "7344c0bc7fc00a4b.m4a?v=65ede9c7",
+   "ms": 1346,
+   "precache": true
+  },
+  "Pam is at the map.": {
+   "file": "ac311044a59547ec.m4a?v=1d07d3e3",
+   "ms": 963,
+   "precache": true
+  },
+  "Pam said, \"Sit!\"": {
+   "file": "f306a93800a22d03.m4a?v=a4b9cd33",
+   "ms": 1230,
+   "precache": true
+  },
+  "Pam.": {
+   "file": "6efd8840d74819c4.m4a?v=d647081d",
+   "ms": 427,
+   "precache": true
+  },
+  "Pat": {
+   "file": "79d10918d3f26046.m4a?v=ee8c4ba8",
+   "ms": 403,
+   "precache": true
+  },
+  "Pat and Tim sit to sip.": {
+   "file": "a23d3de3b194be80.m4a?v=4a05859c",
+   "ms": 1381
+  },
+  "Pat is as fast as Pam.": {
+   "file": "6c35af54c47bb3bb.m4a?v=fef23d11",
+   "ms": 1439,
+   "precache": true
+  },
+  "Paul": {
+   "file": "1fc67a4ec08afe03.m4a?v=2f60f486",
+   "ms": 381
+  },
+  "Paul saw the cat draw with a claw.": {
+   "file": "ac9ce9d707b75617.m4a?v=2274e74e",
+   "ms": 1881
+  },
+  "Pete": {
+   "file": "00286fbd7ce32439.m4a?v=f0003d05",
+   "ms": 404
+  },
+  "Pete and Steve made these at home.": {
+   "file": "45b9409ea31dbfbb.m4a?v=d2b8b416",
+   "ms": 1681
+  },
+  "Phil": {
+   "file": "6df63e78abe20533.m4a?v=9b8e8897",
+   "ms": 385
+  },
+  "Play a lesson to fill this page with sounds!": {
+   "file": "2e6dafc03b5cc5cf.m4a?v=a5dd5aca",
+   "ms": 2274,
+   "precache": true
+  },
+  "Play a lesson to start.": {
+   "file": "dde6f7901881e0a6.m4a?v=76c58208",
+   "ms": 1275,
+   "precache": true
+  },
+  "Preheat": {
+   "file": "7602c6e352ce5a2d.m4a?v=e70062e7",
+   "ms": 567
+  },
+  "Preheat the oven, then refill the cup.": {
+   "file": "de82b3971d55bf6f.m4a?v=232d8513",
+   "ms": 2216
+  },
+  "Pull the sled up the hill.": {
+   "file": "01865fc98f37eda1.m4a?v=c40e32e4",
+   "ms": 1205
+  },
+  "Push the cart to the shop.": {
+   "file": "4544aec281aeef7d.m4a?v=f19f40c6",
+   "ms": 1322
+  },
+  "Put the dish in the sink.": {
+   "file": "334aada817f760bc.m4a?v=520436ff",
+   "ms": 1194
+  },
+  "Put the words in order!": {
+   "file": "ad669504495b05ad.m4a?v=2671598f",
+   "ms": 1136,
+   "precache": true
+  },
+  "Put your finger on the green dot and follow the arrow.": {
+   "file": "0fdcdcd31974906f.m4a?v=becf6225",
+   "ms": 2726,
+   "precache": true
+  },
+  "Put your hand on your heart.": {
+   "file": "8c6b826fcdbaab53.m4a?v=34bd71c0",
+   "ms": 1345
+  },
+  "Raise your hand to answer.": {
+   "file": "b67c2628166be5b7.m4a?v=4331ff1d",
+   "ms": 1342
+  },
+  "Ralph": {
+   "file": "4361c4b35e500768.m4a?v=8e78a70e",
+   "ms": 483
+  },
+  "Read it to me": {
+   "file": "dda333e6bf06cc3c.m4a?v=043bfa35",
+   "ms": 773,
+   "precache": true
+  },
+  "Ready to read?": {
+   "file": "1a6c80dc0d822c9d.m4a?v=2ff9b44a",
+   "ms": 820,
+   "precache": true
+  },
+  "Ready to read? Tap the paw to play.": {
+   "file": "cc8d0af9bdf99afb.m4a?v=d7f704c8",
+   "ms": 2294,
+   "precache": true
+  },
+  "Ready, reader?": {
+   "file": "094d9a90e002b424.m4a?v=6de4dce9",
+   "ms": 1005,
+   "precache": true
+  },
+  "Ready, reader? Let's read words!": {
+   "file": "14175593d03f9d0c.m4a?v=7695044c",
+   "ms": 2201,
+   "precache": true
+  },
+  "Rex goes to the den.": {
+   "file": "14d77e13f9097d04.m4a?v=5364aff2",
+   "ms": 1226
+  },
+  "Roar-some work today!": {
+   "file": "64724a7fb06d7439.m4a?v=1d66da64",
+   "ms": 1261,
+   "precache": true
+  },
+  "Roar-some!": {
+   "file": "59e10d232c374017.m4a?v=0a70375c",
+   "ms": 750,
+   "precache": true
+  },
+  "Sam": {
+   "file": "d7b162371270d0b0.m4a?v=38d59076",
+   "ms": 490,
+   "precache": true
+  },
+  "Sam and Pam fan the man.": {
+   "file": "5f79aae171faab47.m4a?v=4b16cff1",
+   "ms": 1501
+  },
+  "Sam and Tam sat.": {
+   "file": "2ae2adc1d74a2eda.m4a?v=135ba8b2",
+   "ms": 1199,
+   "precache": true
+  },
+  "Sam is at the mat.": {
+   "file": "c2cf6ae61974f65d.m4a?v=48b7c8be",
+   "ms": 1059,
+   "precache": true
+  },
+  "Sam sat at a mat.": {
+   "file": "a4cee5f00d1d7619.m4a?v=846bbbfe",
+   "ms": 1187,
+   "precache": true
+  },
+  "Sam sat on a mat.": {
+   "file": "2d50c7fd2557f7b7.m4a?v=e5259007",
+   "ms": 1210,
+   "precache": true
+  },
+  "Sam.": {
+   "file": "e1ae3f1b173705e2.m4a?v=72f1557f",
+   "ms": 490,
+   "precache": true
+  },
+  "Seth": {
+   "file": "acfbde67e8142f6a.m4a?v=bc3ab1e3",
+   "ms": 466
+  },
+  "She": {
+   "file": "6f5e21236f7a8496.m4a?v=03623b64",
+   "ms": 407
+  },
+  "She can run fast.": {
+   "file": "41ca7164433babcc.m4a?v=c798ce28",
+   "ms": 1194
+  },
+  "She was hoping to go riding with the bravest rider.": {
+   "file": "79fef94ab052c9a9.m4a?v=ffdb4b8e",
+   "ms": 2611
+  },
+  "Sit by me.": {
+   "file": "ae942dae00715d1f.m4a?v=a0df00a5",
+   "ms": 758
+  },
+  "Sit on top of the mat.": {
+   "file": "1cbd315956dfd0ad.m4a?v=69b28dd2",
+   "ms": 1292
+  },
+  "Slide back onto the path.": {
+   "file": "daf86084f7c28939.m4a?v=053a94d1",
+   "ms": 1535,
+   "precache": true
+  },
+  "So close!": {
+   "file": "08b3a1cb759da26c.m4a?v=4df2adad",
+   "ms": 827,
+   "precache": true
+  },
+  "So close! Let's listen again.": {
+   "file": "e6312d3ab049f6ce.m4a?v=6a7d53a1",
+   "ms": 2116,
+   "precache": true
+  },
+  "So close! Listen:": {
+   "file": "d794ac28f1df406e.m4a?v=a641d2ab",
+   "ms": 1535,
+   "precache": true
+  },
+  "So close! The light bulb can help.": {
+   "file": "cc732dc9ee1a5710.m4a?v=f1963721",
+   "ms": 2209,
+   "precache": true
+  },
+  "Someone is coming!": {
+   "file": "9394247fc27d0252.m4a?v=47e02f3f",
+   "ms": 1036,
+   "precache": true
+  },
+  "Stan": {
+   "file": "4d7f3add6d7e1adc.m4a?v=ab2d67b6",
+   "ms": 549
+  },
+  "Stan sat in the sand at camp.": {
+   "file": "aab49a2d9c0ee204.m4a?v=2375ed0f",
+   "ms": 1813
+  },
+  "Start at the green dot and follow the arrow.": {
+   "file": "c0319df4b4bbd558.m4a?v=a9bee87c",
+   "ms": 2301,
+   "precache": true
+  },
+  "Start at the green dot, then follow the arrow.": {
+   "file": "0215684e768a2d7a.m4a?v=4a733004",
+   "ms": 2649,
+   "precache": true
+  },
+  "Stay on the path.": {
+   "file": "7d55b0b0d1a04e45.m4a?v=830cfc5b",
+   "ms": 1083,
+   "precache": true
+  },
+  "Stay on the path. You can do it!": {
+   "file": "1380d0e2da0722ac.m4a?v=0ec530ca",
+   "ms": 2069,
+   "precache": true
+  },
+  "Steve": {
+   "file": "95001d02b025fa8f.m4a?v=6d967f67",
+   "ms": 502
+  },
+  "Steve will give his glove to Dave.": {
+   "file": "31e43f1c06b9147e.m4a?v=a017a894",
+   "ms": 1662
+  },
+  "Super listening!": {
+   "file": "17ac253150708db7.m4a?v=29318a2b",
+   "ms": 966,
+   "precache": true
+  },
+  "Super tracing!": {
+   "file": "acdf945e87c25121.m4a?v=5070e0c1",
+   "ms": 1059,
+   "precache": true
+  },
+  "Super tracing! Keep going.": {
+   "file": "1b8a6bcb6d3ae49d.m4a?v=aa3db0cd",
+   "ms": 1965,
+   "precache": true
+  },
+  "Take another look.": {
+   "file": "21ca3b9d7c0e81b8.m4a?v=e2730c7e",
+   "ms": 987,
+   "precache": true
+  },
+  "Tam": {
+   "file": "db8e83c9bd357a46.m4a?v=85dd3afc",
+   "ms": 444,
+   "precache": true
+  },
+  "Tam sat.": {
+   "file": "7c74bdf1962e4b82.m4a?v=c742274b",
+   "ms": 720,
+   "precache": true
+  },
+  "Tam sat. Sam is at the mat.": {
+   "file": "f9db51459d922881.m4a?v=f887e84b",
+   "ms": 1985,
+   "precache": true
+  },
+  "Tap a friend to say hi.": {
+   "file": "57581e98a91e0b20.m4a?v=99e2db33",
+   "ms": 1416,
+   "precache": true
+  },
+  "Tap every one that says it.": {
+   "file": "d9954bb0c05803ae.m4a?v=3b8082f9",
+   "ms": 1428,
+   "precache": true
+  },
+  "Tap one to hear it.": {
+   "file": "d89593739d2e25a1.m4a?v=0e34d8b8",
+   "ms": 1103,
+   "precache": true
+  },
+  "Tap the light bulb for help.": {
+   "file": "c1160bb548b1fc5b.m4a?v=848a8ef3",
+   "ms": 1451,
+   "precache": true
+  },
+  "Tap the one that says it.": {
+   "file": "d34c8872fb52c320.m4a?v=febde3c3",
+   "ms": 1265,
+   "precache": true
+  },
+  "Tap the paw to play.": {
+   "file": "7d21f65db7d86bdd.m4a?v=f5c9d6da",
+   "ms": 1254,
+   "precache": true
+  },
+  "Ted": {
+   "file": "96a3ec17c7116d38.m4a?v=8ff05f27",
+   "ms": 386
+  },
+  "Ted fed the pet in a pen.": {
+   "file": "f4efb56edd6318b2.m4a?v=ada714c1",
+   "ms": 1428
+  },
+  "Thank": {
+   "file": "a339a3e60f3f92ff.m4a?v=92593618",
+   "ms": 502
+  },
+  "Thank Phil for the fresh fish.": {
+   "file": "0a0f0446e2b136f1.m4a?v=c2b33869",
+   "ms": 1557
+  },
+  "That was just right!": {
+   "file": "31cbb673b6c397a2.m4a?v=5fd7393d",
+   "ms": 1066,
+   "precache": true
+  },
+  "That's action!": {
+   "file": "5410c85962577398.m4a?v=bbb63a9f",
+   "ms": 741
+  },
+  "That's am!": {
+   "file": "c201587dbb79e2b6.m4a?v=b044b639",
+   "ms": 617,
+   "precache": true
+  },
+  "That's apple!": {
+   "file": "ae188ae1505f55de.m4a?v=c204d5e6",
+   "ms": 707
+  },
+  "That's artist!": {
+   "file": "5e99d2e50b9b2e64.m4a?v=6c0c41ca",
+   "ms": 753
+  },
+  "That's at!": {
+   "file": "a9f8a84c7174abbb.m4a?v=7a1fb569",
+   "ms": 594,
+   "precache": true
+  },
+  "That's badge!": {
+   "file": "b53e99b82a03ca80.m4a?v=173ad348",
+   "ms": 756
+  },
+  "That's bag!": {
+   "file": "35e88a751eed2015.m4a?v=0c424f6b",
+   "ms": 664
+  },
+  "That's ball!": {
+   "file": "fe9564b16b50ade3.m4a?v=2e949982",
+   "ms": 652
+  },
+  "That's barn!": {
+   "file": "b3a264435eb49f69.m4a?v=049735c6",
+   "ms": 722
+  },
+  "That's bat!": {
+   "file": "0c4dba8916184ff7.m4a?v=3c5e7ba5",
+   "ms": 675
+  },
+  "That's bed!": {
+   "file": "52bde1be7cbe61bd.m4a?v=4e8d810f",
+   "ms": 640
+  },
+  "That's bell!": {
+   "file": "2eb61adde94578e1.m4a?v=37656f16",
+   "ms": 640
+  },
+  "That's bicycle!": {
+   "file": "343b3f41b9644578.m4a?v=249d7fd4",
+   "ms": 939
+  },
+  "That's bigger!": {
+   "file": "e6a0f616eb344f7e.m4a?v=3f43bfd2",
+   "ms": 683
+  },
+  "That's bike!": {
+   "file": "5385bb5b4af2a678.m4a?v=43777931",
+   "ms": 675
+  },
+  "That's bird!": {
+   "file": "197d6d6a0902c0a6.m4a?v=e7b79f51",
+   "ms": 640
+  },
+  "That's boat!": {
+   "file": "8b68359521811d2a.m4a?v=507ea63b",
+   "ms": 675
+  },
+  "That's book!": {
+   "file": "adc72a57cf9fe7a0.m4a?v=9ef28478",
+   "ms": 629
+  },
+  "That's bought!": {
+   "file": "6efd4b517bee96ff.m4a?v=8ca0ee2c",
+   "ms": 675
+  },
+  "That's box!": {
+   "file": "3fff8ee84eb1537f.m4a?v=d5eb17aa",
+   "ms": 815
+  },
+  "That's boxes!": {
+   "file": "64529387bb097565.m4a?v=6c991d96",
+   "ms": 892
+  },
+  "That's cake!": {
+   "file": "184ae0c30ad76314.m4a?v=2db891c4",
+   "ms": 710
+  },
+  "That's car!": {
+   "file": "a2fb7eb9f0ad1596.m4a?v=39358153",
+   "ms": 629
+  },
+  "That's cat!": {
+   "file": "7aa49c5e93bec310.m4a?v=12a02ad3",
+   "ms": 675
+  },
+  "That's catch!": {
+   "file": "6da34b1c212b2f82.m4a?v=7f4ae128",
+   "ms": 768
+  },
+  "That's chair!": {
+   "file": "0be923df1511bf54.m4a?v=95462d89",
+   "ms": 617
+  },
+  "That's chef!": {
+   "file": "35364f4d8d6adff8.m4a?v=186251a8",
+   "ms": 733
+  },
+  "That's child!": {
+   "file": "8b62f13c03cb03af.m4a?v=79c5fc22",
+   "ms": 826
+  },
+  "That's city!": {
+   "file": "f6061eb2e4c15b59.m4a?v=dbc67d0f",
+   "ms": 602
+  },
+  "That's clap!": {
+   "file": "ba0cb698b7844894.m4a?v=6a17188c",
+   "ms": 698
+  },
+  "That's coin!": {
+   "file": "6bf7d50bf141ff2d.m4a?v=d86888a5",
+   "ms": 698
+  },
+  "That's collar!": {
+   "file": "49523b21621c5a6c.m4a?v=a44c753b",
+   "ms": 730
+  },
+  "That's corn!": {
+   "file": "259e06b1c03d5f41.m4a?v=6395ed5d",
+   "ms": 733
+  },
+  "That's crab!": {
+   "file": "ba96fc2e8b949e0c.m4a?v=10a675a6",
+   "ms": 698
+  },
+  "That's cried!": {
+   "file": "57c39876e95bce4c.m4a?v=b8da2339",
+   "ms": 733
+  },
+  "That's cry!": {
+   "file": "edfcddecc3dcf27f.m4a?v=c04a5377",
+   "ms": 756
+  },
+  "That's cup!": {
+   "file": "2f8592713900dc4f.m4a?v=f72819de",
+   "ms": 675
+  },
+  "That's dad!": {
+   "file": "fb81076e23b0b102.m4a?v=5dbbc5d9",
+   "ms": 640
+  },
+  "That's dislike!": {
+   "file": "7cfe25b5b56fcae0.m4a?v=51c066bb",
+   "ms": 869
+  },
+  "That's ditch!": {
+   "file": "54e6b1ba17d84a6e.m4a?v=f707ffc7",
+   "ms": 733
+  },
+  "That's dogs!": {
+   "file": "24f3aa3b85dae12d.m4a?v=f67cc956",
+   "ms": 791
+  },
+  "That's duck!": {
+   "file": "1cf5ffbe36305e32.m4a?v=82161aac",
+   "ms": 675
+  },
+  "That's ear!": {
+   "file": "0031c38a4ce0a047.m4a?v=fba7828d",
+   "ms": 571
+  },
+  "That's eight!": {
+   "file": "7b1e3f1bd8cd227f.m4a?v=4dfe6c0d",
+   "ms": 606
+  },
+  "That's face!": {
+   "file": "e3e4edd71a6107b9.m4a?v=bcba2911",
+   "ms": 745
+  },
+  "That's faster!": {
+   "file": "c91537dc977201ea.m4a?v=06faba68",
+   "ms": 788
+  },
+  "That's fern!": {
+   "file": "3026bc863e0e3eb4.m4a?v=c0dde6d9",
+   "ms": 664
+  },
+  "That's few!": {
+   "file": "4f2ff9b5a2843c4e.m4a?v=e1f74f5c",
+   "ms": 640
+  },
+  "That's frog!": {
+   "file": "411bf81d926bb306.m4a?v=c2bb1fdf",
+   "ms": 687
+  },
+  "That's give!": {
+   "file": "bb1a994293d540b1.m4a?v=a15780d3",
+   "ms": 617
+  },
+  "That's ground!": {
+   "file": "53e4b32d3793ba13.m4a?v=9e8cd029",
+   "ms": 780
+  },
+  "That's ham!": {
+   "file": "1abc7244addc63b4.m4a?v=649a5747",
+   "ms": 664
+  },
+  "That's happy!": {
+   "file": "0eabc1a94979193b.m4a?v=61951d59",
+   "ms": 718
+  },
+  "That's hat!": {
+   "file": "6175459952b3e2da.m4a?v=c0179ef7",
+   "ms": 640
+  },
+  "That's hedge!": {
+   "file": "8ee769561b4b3d85.m4a?v=149b3ed8",
+   "ms": 698
+  },
+  "That's helpless!": {
+   "file": "5750376f7574fb13.m4a?v=55181574",
+   "ms": 881
+  },
+  "That's home!": {
+   "file": "05e6ac7f28f8d2af.m4a?v=35afaf64",
+   "ms": 664
+  },
+  "That's hopped!": {
+   "file": "f179d97efea98520.m4a?v=942c1682",
+   "ms": 710
+  },
+  "That's house!": {
+   "file": "1e06175a7f59a409.m4a?v=4252db1d",
+   "ms": 710
+  },
+  "That's it!": {
+   "file": "919282dda7ef4d45.m4a?v=46f9cdaa",
+   "ms": 489,
+   "precache": true
+  },
+  "That's jet!": {
+   "file": "66febe4cc7cf111f.m4a?v=84f9ebdb",
+   "ms": 664
+  },
+  "That's jumped!": {
+   "file": "ff178bccd8e21cb4.m4a?v=68971b10",
+   "ms": 780
+  },
+  "That's jumping!": {
+   "file": "efd33188c021ddfa.m4a?v=5222f330",
+   "ms": 788
+  },
+  "That's kindness!": {
+   "file": "d875e92b0eb87d84.m4a?v=119d8e37",
+   "ms": 904
+  },
+  "That's knot!": {
+   "file": "ff65079884d50c4f.m4a?v=5cc7fd6f",
+   "ms": 652
+  },
+  "That's lamps!": {
+   "file": "bee49d371c787d47.m4a?v=ab91c3e7",
+   "ms": 791
+  },
+  "That's making!": {
+   "file": "836431094cb8682b.m4a?v=d24b59f7",
+   "ms": 765
+  },
+  "That's man!": {
+   "file": "5272d349ac9cf686.m4a?v=550ca01f",
+   "ms": 675
+  },
+  "That's map!": {
+   "file": "355bce110909019d.m4a?v=47b4bc5c",
+   "ms": 652,
+   "precache": true
+  },
+  "That's moon!": {
+   "file": "3ae85d9d2385f85c.m4a?v=2aafecff",
+   "ms": 652
+  },
+  "That's new!": {
+   "file": "17d15a912d2d0672.m4a?v=9daa2f06",
+   "ms": 640
+  },
+  "That's page!": {
+   "file": "fdaf0923684825a5.m4a?v=4db9d8ff",
+   "ms": 780
+  },
+  "That's payment!": {
+   "file": "a31cb74d85ec9b15.m4a?v=5333acc2",
+   "ms": 741
+  },
+  "That's picture!": {
+   "file": "1a807befc7e13484.m4a?v=d3b6c4c0",
+   "ms": 799
+  },
+  "That's pie!": {
+   "file": "e3a239bc91696a70.m4a?v=3ec802cd",
+   "ms": 722
+  },
+  "That's pig!": {
+   "file": "ad59748d70fed9c8.m4a?v=4f2bc474",
+   "ms": 606
+  },
+  "That's pin!": {
+   "file": "2f80ddedb6e80720.m4a?v=07659b0c",
+   "ms": 629
+  },
+  "That's pot!": {
+   "file": "1e7c74c36883e52d.m4a?v=4a995119",
+   "ms": 687
+  },
+  "That's preheat!": {
+   "file": "608c3ae81d2df646.m4a?v=7bd53d67",
+   "ms": 834
+  },
+  "That's quickly!": {
+   "file": "4dc10025b264387b.m4a?v=ba5d27c4",
+   "ms": 753
+  },
+  "That's rain!": {
+   "file": "0d3ff9f0b0e04151.m4a?v=73ca3f25",
+   "ms": 640
+  },
+  "That's rainy!": {
+   "file": "19a5a78b162428e2.m4a?v=c86d92b4",
+   "ms": 683
+  },
+  "That's rat!": {
+   "file": "ce01362b1f696d0a.m4a?v=78746873",
+   "ms": 640
+  },
+  "That's readable!": {
+   "file": "f53629da4703de67.m4a?v=f7ad2757",
+   "ms": 776
+  },
+  "That's ring!": {
+   "file": "38d6c5a8b9cd3216.m4a?v=ef42cca5",
+   "ms": 629
+  },
+  "That's robot!": {
+   "file": "6f1248bee953aff4.m4a?v=e4107d87",
+   "ms": 823
+  },
+  "That's sail!": {
+   "file": "61bc929c063d6b0e.m4a?v=51f323c2",
+   "ms": 652
+  },
+  "That's sat!": {
+   "file": "f8432919980119ba.m4a?v=15c24241",
+   "ms": 652
+  },
+  "That's saw!": {
+   "file": "cb5adf3b9426f3e6.m4a?v=87bf6fa8",
+   "ms": 594
+  },
+  "That's ship!": {
+   "file": "435c38b8f11a6a67.m4a?v=9a9ec44e",
+   "ms": 629
+  },
+  "That's shrink!": {
+   "file": "7c7e9cf5b146c0b9.m4a?v=f2423527",
+   "ms": 756
+  },
+  "That's sink!": {
+   "file": "8250c41224f76970.m4a?v=4f17bcf1",
+   "ms": 640
+  },
+  "That's spat!": {
+   "file": "a0af8efdd134e4bb.m4a?v=9d08d3dc",
+   "ms": 722
+  },
+  "That's sprint!": {
+   "file": "7d0c2f53d1dfb1d9.m4a?v=b2251679",
+   "ms": 722
+  },
+  "That's stew!": {
+   "file": "da7f3f9d3012e456.m4a?v=9358b59e",
+   "ms": 652
+  },
+  "That's sunset!": {
+   "file": "a412907c05b41b22.m4a?v=f97e0e9c",
+   "ms": 823
+  },
+  "That's teacher!": {
+   "file": "3136d872f1d8aa19.m4a?v=7e758277",
+   "ms": 753
+  },
+  "That's these!": {
+   "file": "4f9a41b6c2de39f7.m4a?v=67d5adc6",
+   "ms": 698
+  },
+  "That's this!": {
+   "file": "c3d8e7a6a36fc61f.m4a?v=60e8f2b6",
+   "ms": 640
+  },
+  "That's tree!": {
+   "file": "8b2f75f08969a662.m4a?v=0903876c",
+   "ms": 617
+  },
+  "That's unbreakable!": {
+   "file": "744e1f69ea3046f4.m4a?v=fda954ac",
+   "ms": 985
+  },
+  "That's unhelpful!": {
+   "file": "19c6e8a1786716b4.m4a?v=74d80e2e",
+   "ms": 997
+  },
+  "That's unlock!": {
+   "file": "43389e7070879b06.m4a?v=8421fb03",
+   "ms": 788
+  },
+  "That's van!": {
+   "file": "5af59ee738adbce3.m4a?v=9fd64e34",
+   "ms": 687
+  },
+  "That's watch!": {
+   "file": "cb2f34eda2341da9.m4a?v=649bc70d",
+   "ms": 768
+  },
+  "That's when!": {
+   "file": "ddb6e1848d11a12d.m4a?v=6f8ab182",
+   "ms": 675
+  },
+  "That's word!": {
+   "file": "98015029a517192a.m4a?v=8cc16bfe",
+   "ms": 640
+  },
+  "That's zip!": {
+   "file": "dcecc555bbb242a4.m4a?v=7d8e5646",
+   "ms": 571
+  },
+  "The": {
+   "file": "13b566c52d14a8bd.m4a?v=74da92ce",
+   "ms": 378
+  },
+  "The animals are cheering!": {
+   "file": "58d93077c291f769.m4a?v=77150021",
+   "ms": 1310,
+   "precache": true
+  },
+  "The animals love it!": {
+   "file": "4ae4ee4134ea666e.m4a?v=743ae5ef",
+   "ms": 1090,
+   "precache": true
+  },
+  "The animals missed you!": {
+   "file": "6da2bc71b706100f.m4a?v=ef2ec499",
+   "ms": 1206,
+   "precache": true
+  },
+  "The animals missed you! Tap the paw to play.": {
+   "file": "627d892a9e4e3d30.m4a?v=33990f39",
+   "ms": 2680,
+   "precache": true
+  },
+  "The artist went to the garden in the morning.": {
+   "file": "75d61d8613344455.m4a?v=24ba4c6b",
+   "ms": 1984
+  },
+  "The artist, the sailor, and the dentist met.": {
+   "file": "2e05d54432e873cf.m4a?v=b39df9d1",
+   "ms": 2657
+  },
+  "The bear will share the chair.": {
+   "file": "d84c0afff857f0b4.m4a?v=d433e0a6",
+   "ms": 1254
+  },
+  "The bees are busy.": {
+   "file": "8b6ebc88b269f22b.m4a?v=1ba63719",
+   "ms": 929
+  },
+  "The bell fell off the hill.": {
+   "file": "472b12b9f4203d7f.m4a?v=fa789502",
+   "ms": 1208
+  },
+  "The black duck is stuck on a rock.": {
+   "file": "f829937f13cec724.m4a?v=bea0ee5d",
+   "ms": 1707
+  },
+  "The book is on the bed.": {
+   "file": "1a6950baf616e23c.m4a?v=9b804338",
+   "ms": 1092
+  },
+  "The boy will enjoy the toy coin.": {
+   "file": "9861d117f879534e.m4a?v=1fb46eb4",
+   "ms": 1777
+  },
+  "The brown cow is out by the house.": {
+   "file": "7c0cd3f33b819825.m4a?v=4a9217f5",
+   "ms": 1800
+  },
+  "The bus is over there.": {
+   "file": "ff95e2f6f7a67f95.m4a?v=5da3e776",
+   "ms": 1092
+  },
+  "The cake is done.": {
+   "file": "a811214c9c94723f.m4a?v=5eaaa3ac",
+   "ms": 987
+  },
+  "The cat can nap on a cot.": {
+   "file": "4bd66159562b17a6.m4a?v=00edb0d3",
+   "ms": 1533
+  },
+  "The cat was in the box.": {
+   "file": "826b2659547bc88f.m4a?v=354519ca",
+   "ms": 1289
+  },
+  "The cats sat on the mats.": {
+   "file": "bc68b15b2cca0bca.m4a?v=1bae0a63",
+   "ms": 1382
+  },
+  "The chef will listen for the ghost in the castle.": {
+   "file": "48fa279ba375c06d.m4a?v=6959c95b",
+   "ms": 2288
+  },
+  "The child had a pickle and jelly by the hedge.": {
+   "file": "676a3a3c5f0491b7.m4a?v=5cf55e2b",
+   "ms": 2288
+  },
+  "The cup is full.": {
+   "file": "bce7f262d4a5ba23.m4a?v=b48d2345",
+   "ms": 871
+  },
+  "The cute mule can hum a tune.": {
+   "file": "0d68f378470c26b0.m4a?v=73ad56bf",
+   "ms": 1603
+  },
+  "The doctor had a dollar in his collar.": {
+   "file": "3c3de516c98f4c7b.m4a?v=90c9865b",
+   "ms": 1928
+  },
+  "The dog hid a bone by the stone.": {
+   "file": "d63a589dd3ce60de.m4a?v=9c95781e",
+   "ms": 1661
+  },
+  "The farm dog naps on the porch in March.": {
+   "file": "ab2caf042007d7f1.m4a?v=6db3f841",
+   "ms": 2288
+  },
+  "The first bird can turn and chirp.": {
+   "file": "1aa8bf34e718bb1e.m4a?v=5261281f",
+   "ms": 1696
+  },
+  "The fish swim in the water.": {
+   "file": "e52fd417920679a1.m4a?v=637a8903",
+   "ms": 1208
+  },
+  "The fish swim past the ship.": {
+   "file": "a4411713bbad1e04.m4a?v=04f9caa0",
+   "ms": 1405
+  },
+  "The fox sat in a box of wax.": {
+   "file": "6f7b397f897d2b68.m4a?v=12b38f30",
+   "ms": 1904
+  },
+  "The foxes ate peaches on the benches.": {
+   "file": "02cd1bc7d4e55481.m4a?v=f2b3d5a0",
+   "ms": 2125
+  },
+  "The foxes hid in the boxes.": {
+   "file": "03b45e42356175c2.m4a?v=b5bcff21",
+   "ms": 1603
+  },
+  "The frog and the crab grin.": {
+   "file": "9754cb67e27974be.m4a?v=2db4348d",
+   "ms": 1394
+  },
+  "The frog sat in the pond and did not stomp.": {
+   "file": "b0be1a98a28f8e58.m4a?v=855f76cd",
+   "ms": 2311
+  },
+  "The funny puppy is happy on the windy hill.": {
+   "file": "82c5b8ee0928c9c2.m4a?v=0251210f",
+   "ms": 2218
+  },
+  "The giant did magic in the city gym.": {
+   "file": "a6a01cf3c5e50a11.m4a?v=d30b89dc",
+   "ms": 1986
+  },
+  "The gift is from Mom.": {
+   "file": "3d91c8c27a1d7835.m4a?v=b0d90e7a",
+   "ms": 1092
+  },
+  "The goat in a coat sat in the snow.": {
+   "file": "8f4bd18625f56144.m4a?v=5109e996",
+   "ms": 1835
+  },
+  "The horse ate more corn at the store.": {
+   "file": "229b6aefa64e18b9.m4a?v=e9c46bc6",
+   "ms": 1765
+  },
+  "The huge cage is on the stage.": {
+   "file": "644f94cf25df5a4c.m4a?v=db2e06d3",
+   "ms": 1719
+  },
+  "The ice is gone.": {
+   "file": "09c276c3e84c5506.m4a?v=be2c05fa",
+   "ms": 962
+  },
+  "The joke made me laugh.": {
+   "file": "79e47fadf21f2aa0.m4a?v=fc4d2c84",
+   "ms": 1220
+  },
+  "The joyful kid was thankful and hopeful.": {
+   "file": "810b7336dec262b6.m4a?v=01d9e98c",
+   "ms": 2160
+  },
+  "The judge had fudge on the bridge.": {
+   "file": "20bfe03493488249.m4a?v=772d05d3",
+   "ms": 1579
+  },
+  "The kid kept his kit.": {
+   "file": "73366e9610bdb276.m4a?v=3346505d",
+   "ms": 1173
+  },
+  "The kids are singing and jumping.": {
+   "file": "d532c523a4f4b238.m4a?v=59b0e22e",
+   "ms": 1568
+  },
+  "The kids were at camp.": {
+   "file": "a466350e28110623.m4a?v=aeec140e",
+   "ms": 1185
+  },
+  "The kind child can find the gold.": {
+   "file": "3f740ab5de249fe4.m4a?v=aa8b9899",
+   "ms": 1858
+  },
+  "The king sang a long song.": {
+   "file": "a262d2ace9154136.m4a?v=19df0e5b",
+   "ms": 1510
+  },
+  "The kite is very big.": {
+   "file": "e6e6401ca028bf9a.m4a?v=e9542b21",
+   "ms": 1243
+  },
+  "The lamb hurt its knee and thumb.": {
+   "file": "74c9b5aeea2368f9.m4a?v=65a1f4a4",
+   "ms": 1556
+  },
+  "The light bulb can help.": {
+   "file": "c261561672fcd7df.m4a?v=983ffab9",
+   "ms": 1173,
+   "precache": true
+  },
+  "The light bulb has a hint for you.": {
+   "file": "227e918a463f9346.m4a?v=2f69ffb5",
+   "ms": 1521,
+   "precache": true
+  },
+  "The light was bright that night.": {
+   "file": "4905fa8ca718460a.m4a?v=23da3ea9",
+   "ms": 1417
+  },
+  "The monkey had a dream by the tree at the beach.": {
+   "file": "78e815447c28dd98.m4a?v=100398b2",
+   "ms": 2241
+  },
+  "The new blue suit had fruit juice on it.": {
+   "file": "9ecd5fd27070d973.m4a?v=7eae558f",
+   "ms": 1986
+  },
+  "The owl flew softly and quickly.": {
+   "file": "957a284aa9417bb7.m4a?v=b39da7bf",
+   "ms": 1752
+  },
+  "The plump pup dug in the mud by the stump.": {
+   "file": "1c5350b2b5bb332e.m4a?v=58f95274",
+   "ms": 2160
+  },
+  "The pup is in the mud.": {
+   "file": "5b30463bfa12589e.m4a?v=5cd6435b",
+   "ms": 1069
+  },
+  "The pup is so fun.": {
+   "file": "cd61bc70a501ef74.m4a?v=3d3acef2",
+   "ms": 1185
+  },
+  "The puppies cried and the babies tried to nap.": {
+   "file": "2ab21f387cc51379.m4a?v=2e4dd023",
+   "ms": 2299
+  },
+  "The pups are in the tub.": {
+   "file": "617c0f1f5a5b1f0e.m4a?v=0438d6e7",
+   "ms": 1185
+  },
+  "The rainy, cloudy day turned stormy.": {
+   "file": "ceda07d6743d64a2.m4a?v=4c7a63c2",
+   "ms": 2172
+  },
+  "The robot is silent at the hotel.": {
+   "file": "8507323e90ac9018.m4a?v=0635ac29",
+   "ms": 1858
+  },
+  "The sentence is done!": {
+   "file": "bbf0231ef6312701.m4a?v=fc775c61",
+   "ms": 1185,
+   "precache": true
+  },
+  "The shark is smart in the dark.": {
+   "file": "aceaf8335c4fb298.m4a?v=bb2b27ec",
+   "ms": 1533
+  },
+  "The shipment is in the basement.": {
+   "file": "1ee7d389175587d1.m4a?v=a93aa89e",
+   "ms": 1487
+  },
+  "The snail can stay in the rain all day.": {
+   "file": "827d3d08566e6eac.m4a?v=0d32e97f",
+   "ms": 2009
+  },
+  "The squid quit the quest.": {
+   "file": "536d2113eff129b5.m4a?v=69226e0f",
+   "ms": 1289
+  },
+  "The station was full of action and motion.": {
+   "file": "ba9b85d72a206e26.m4a?v=a59b940c",
+   "ms": 2148
+  },
+  "The tall troll can roll the ball.": {
+   "file": "420b309c68de6db4.m4a?v=d195a623",
+   "ms": 1707
+  },
+  "The thin moth is on the cloth.": {
+   "file": "4f0c8d17c28eb71f.m4a?v=ba806af4",
+   "ms": 1498
+  },
+  "The train went through the tunnel.": {
+   "file": "42eee8c57ccbe7d4.m4a?v=7dc9eab6",
+   "ms": 1405
+  },
+  "The unbreakable toy was a reusable invention.": {
+   "file": "e3fc53c8e43c7c2a.m4a?v=f69315ff",
+   "ms": 2530
+  },
+  "The unhelpful troll kept retelling the tale.": {
+   "file": "caccf376d6fa42e5.m4a?v=562ebaae",
+   "ms": 2483
+  },
+  "The unicorn rode a tricycle past a triangle.": {
+   "file": "5e2f0080b196764a.m4a?v=9884d61d",
+   "ms": 2624
+  },
+  "The vet has a red van.": {
+   "file": "625232b1d8cc50a8.m4a?v=a0a0dfe1",
+   "ms": 1173
+  },
+  "The whole zoo is cheering!": {
+   "file": "549f3407952653fa.m4a?v=7886cfed",
+   "ms": 1243,
+   "precache": true
+  },
+  "The women sang a song.": {
+   "file": "6385fd5822159784.m4a?v=c183c93c",
+   "ms": 1301
+  },
+  "The worm did its work in the dirt.": {
+   "file": "150d35b4cbbbf9ac.m4a?v=d86d1802",
+   "ms": 1510
+  },
+  "Their dog is big.": {
+   "file": "067b142af9a680f7.m4a?v=22bc1212",
+   "ms": 985
+  },
+  "Then": {
+   "file": "ea0437b2a1490c9e.m4a?v=ed803d42",
+   "ms": 393
+  },
+  "Then that fish swam with them.": {
+   "file": "ca79acee9f71ce97.m4a?v=f9628193",
+   "ms": 1484
+  },
+  "These are your zoo friends!": {
+   "file": "c88b04ef1beeb076.m4a?v=06b5334a",
+   "ms": 1275,
+   "precache": true
+  },
+  "These are your zoo friends! Tap a friend to say hi.": {
+   "file": "cc1262aa6bc66f44.m4a?v=2903b697",
+   "ms": 2901,
+   "precache": true
+  },
+  "They ran up the hill.": {
+   "file": "6f39ec9248845e0f.m4a?v=9e8b228c",
+   "ms": 985
+  },
+  "This gift is for you.": {
+   "file": "0a0bdb6faf868051.m4a?v=d3c5c2a2",
+   "ms": 1055
+  },
+  "Tim": {
+   "file": "194a099e93a0ebb5.m4a?v=804b5b90",
+   "ms": 363,
+   "precache": true
+  },
+  "Tim and Pam spin to the mint.": {
+   "file": "addc514764938a9c.m4a?v=be665151",
+   "ms": 1451
+  },
+  "Tim is at the mat.": {
+   "file": "b1d4d5610b8dd7a0.m4a?v=f2b5d266",
+   "ms": 940,
+   "precache": true
+  },
+  "Tim ran to the map.": {
+   "file": "68b502a441f4588c.m4a?v=4ce7d287",
+   "ms": 1068,
+   "precache": true
+  },
+  "Tim said, \"Sit!\"": {
+   "file": "9fc3c849196f1777.m4a?v=5d574d9d",
+   "ms": 1196,
+   "precache": true
+  },
+  "Time to make a sentence!": {
+   "file": "dde51dc3c5b4b9ad.m4a?v=5111591b",
+   "ms": 1416,
+   "precache": true
+  },
+  "Today": {
+   "file": "1b6962f63cd07634.m4a?v=4760a404",
+   "ms": 511
+  },
+  "Today is hotter, but July is the hottest.": {
+   "file": "864e8a6795c1b4f9.m4a?v=99793c19",
+   "ms": 2473
+  },
+  "Today we are reading words!": {
+   "file": "86d88d50d708552b.m4a?v=8dbd1a8e",
+   "ms": 1405,
+   "precache": true
+  },
+  "Today we are reading words! Let's go!": {
+   "file": "c8cbad3c4528800b.m4a?v=42d70936",
+   "ms": 2299,
+   "precache": true
+  },
+  "Tom": {
+   "file": "0b95071151d0098f.m4a?v=ba7e8772",
+   "ms": 444
+  },
+  "Tom is not on top of the pot.": {
+   "file": "562f351389c424ab.m4a?v=ea16ecb5",
+   "ms": 1718
+  },
+  "Unpack": {
+   "file": "854bc6f8acadad5a.m4a?v=0a53ccf6",
+   "ms": 589
+  },
+  "Unpack the bag and unzip the tent.": {
+   "file": "7eab90de873a18fa.m4a?v=22e0c264",
+   "ms": 1889
+  },
+  "Use the other hand.": {
+   "file": "e7c3fe0c52df23b0.m4a?v=0ee994d9",
+   "ms": 1072
+  },
+  "Viv": {
+   "file": "a8ec7888560bdd7d.m4a?v=914986c0",
+   "ms": 307
+  },
+  "Watch me learn!": {
+   "file": "01de74881a23833a.m4a?v=3bc0b67e",
+   "ms": 861,
+   "precache": true
+  },
+  "We": {
+   "file": "3c9d0063826f9803.m4a?v=4b0ebfb2",
+   "ms": 362
+  },
+  "We ate cool food at the zoo.": {
+   "file": "ab890b0c078ec29b.m4a?v=1a00aefe",
+   "ms": 1500
+  },
+  "We can go to the pond.": {
+   "file": "02343e5084cd5e2a.m4a?v=06ed3846",
+   "ms": 1256
+  },
+  "We can talk in the tent.": {
+   "file": "b249ec59b1df1dfd.m4a?v=f5a440d5",
+   "ms": 1303
+  },
+  "We had a great day.": {
+   "file": "0e7e9b2050e8160e.m4a?v=bad0b9de",
+   "ms": 1024
+  },
+  "We had a picnic with a basket and a napkin.": {
+   "file": "62857ce34a29a70d.m4a?v=7af63251",
+   "ms": 2336
+  },
+  "We ride the bus to school.": {
+   "file": "bffd798521617a69.m4a?v=8953cf52",
+   "ms": 1326
+  },
+  "We sat in the sandbox at sunset.": {
+   "file": "f84b20174dd65aca.m4a?v=95feb292",
+   "ms": 1999
+  },
+  "We sit in the sun.": {
+   "file": "54032de5552ed247.m4a?v=a6b2ffd2",
+   "ms": 1059
+  },
+  "We stopped running and started swimming.": {
+   "file": "fde4ada828da4f2a.m4a?v=80226ff0",
+   "ms": 1872
+  },
+  "We took a picture of a creature in nature.": {
+   "file": "9a373eb56c45451f.m4a?v=309e5aa7",
+   "ms": 2162
+  },
+  "We tried to sail the boat at night.": {
+   "file": "98189b94479b4a57.m4a?v=c5358407",
+   "ms": 1744
+  },
+  "We went to swim in the pond.": {
+   "file": "83fc2c880cf420ea.m4a?v=18ec3c98",
+   "ms": 1430
+  },
+  "Welcome back!": {
+   "file": "863ef7853f57e73b.m4a?v=17ed56a0",
+   "ms": 826,
+   "precache": true
+  },
+  "Welcome back! Tap the paw to play.": {
+   "file": "e57e89027f6f0d72.m4a?v=1fe04ef9",
+   "ms": 2289,
+   "precache": true
+  },
+  "What a great reader!": {
+   "file": "a82d3f17d14dd9e4.m4a?v=bcc9b20d",
+   "ms": 920,
+   "precache": true
+  },
+  "What comes next?": {
+   "file": "93c4cca8507f1227.m4a?v=dc3beba8",
+   "ms": 1082,
+   "precache": true
+  },
+  "What is in the bag?": {
+   "file": "960b687d78698afd.m4a?v=3c7ae5fa",
+   "ms": 908
+  },
+  "What is next?": {
+   "file": "619119cf97f702d0.m4a?v=79ebf34d",
+   "ms": 885,
+   "precache": true
+  },
+  "What word?": {
+   "file": "d3c8ff5f710e5937.m4a?v=dbb9ca68",
+   "ms": 571,
+   "precache": true
+  },
+  "When": {
+   "file": "f3846e1248a3ad77.m4a?v=7b0f6727",
+   "ms": 420
+  },
+  "When did Ralph and Phil get the graph?": {
+   "file": "b6b5446fbdd9c822.m4a?v=4cf2ff86",
+   "ms": 1941
+  },
+  "Where is my hat?": {
+   "file": "2165c91995e1e97d.m4a?v=2b5bb897",
+   "ms": 931
+  },
+  "Which picture is it?": {
+   "file": "68d4739bb6003670.m4a?v=0e9e0f2d",
+   "ms": 1059,
+   "precache": true
+  },
+  "Which word is next?": {
+   "file": "0bd746fd35e8f844.m4a?v=e41ea4c2",
+   "ms": 1175,
+   "precache": true
+  },
+  "Who could that be?": {
+   "file": "22ba43ba0c9a4ed0.m4a?v=ffd469d9",
+   "ms": 866,
+   "precache": true
+  },
+  "Who is at the door?": {
+   "file": "a3464f68f5ccc891.m4a?v=cfbf7673",
+   "ms": 947
+  },
+  "Who is that?": {
+   "file": "fb3e667df57fed75.m4a?v=138adba0",
+   "ms": 762,
+   "precache": true
+  },
+  "Why is the dog wet?": {
+   "file": "de1818820950b6c5.m4a?v=4a91d412",
+   "ms": 1175
+  },
+  "Would you like a snack?": {
+   "file": "349966661e89465a.m4a?v=aad5c163",
+   "ms": 1140
+  },
+  "Wow!": {
+   "file": "5fc13eef82477ff7.m4a?v=3f972865",
+   "ms": 432,
+   "precache": true
+  },
+  "Wow! A whole sentence!": {
+   "file": "b959394488615107.m4a?v=762fcd5b",
+   "ms": 1651,
+   "precache": true
+  },
+  "Wow, look what you can read!": {
+   "file": "8f2d048614d9a926.m4a?v=56c8c928",
+   "ms": 1744,
+   "precache": true
+  },
+  "Wow, look what you can read! Tap one to hear it.": {
+   "file": "fdf360c097b68771.m4a?v=df17120a",
+   "ms": 3067,
+   "precache": true
+  },
+  "Wow, look!": {
+   "file": "ce3dcc5f8129f4ba.m4a?v=40cf3641",
+   "ms": 1024,
+   "precache": true
+  },
+  "Wow, you are a star!": {
+   "file": "99ae8a3441b235e0.m4a?v=a59af699",
+   "ms": 1430,
+   "precache": true
+  },
+  "Yay, a new friend!": {
+   "file": "c755e4887d10c9e8.m4a?v=122e0d0f",
+   "ms": 1363,
+   "precache": true
+  },
+  "Yay, you are here!": {
+   "file": "38abf7d9260584d6.m4a?v=5feba0ae",
+   "ms": 1270,
+   "precache": true
+  },
+  "Yay, you are here! Tap the paw to play.": {
+   "file": "9d976af336da2dd2.m4a?v=f84daafc",
+   "ms": 2744,
+   "precache": true
+  },
+  "Yes!": {
+   "file": "bcda0848d89156b5.m4a?v=6da7cb09",
+   "ms": 481,
+   "precache": true
+  },
+  "Yes! Great job!": {
+   "file": "904d7efce3a1ef3e.m4a?v=70a27690",
+   "ms": 1351,
+   "precache": true
+  },
+  "Yes,": {
+   "file": "da0b6e463aa61a5f.m4a?v=c949f7af",
+   "ms": 481
+  },
+  "Yes, the yak can yelp!": {
+   "file": "203590b6213cc12f.m4a?v=9d8deeb7",
+   "ms": 1653
+  },
+  "You built it!": {
+   "file": "c72679dc1ccf6d7c.m4a?v=7fcb7eb3",
+   "ms": 643,
+   "precache": true
+  },
+  "You can do it!": {
+   "file": "ca68fbe876e3ecc3.m4a?v=c5f976cf",
+   "ms": 782,
+   "precache": true
+  },
+  "You did great!": {
+   "file": "089ae0b8db74b4ff.m4a?v=dce3f19c",
+   "ms": 794,
+   "precache": true
+  },
+  "You did great! I know the perfect spot for you!": {
+   "file": "ce6b2e1e7567fe4b.m4a?v=cb55344a",
+   "ms": 2663,
+   "precache": true
+  },
+  "You did it!": {
+   "file": "db481e716d8a24b4.m4a?v=9c74ae99",
+   "ms": 527,
+   "precache": true
+  },
+  "You did that part!": {
+   "file": "c6762603801ccb49.m4a?v=83500b96",
+   "ms": 1037,
+   "precache": true
+  },
+  "You did that part! Next line.": {
+   "file": "339ee7d611f96ea5.m4a?v=6acac3e5",
+   "ms": 2048,
+   "precache": true
+  },
+  "You got it!": {
+   "file": "7ff60ce3f28d6c00.m4a?v=254cbcaf",
+   "ms": 620,
+   "precache": true
+  },
+  "You got this!": {
+   "file": "4f0489f140d39176.m4a?v=f1c1ac76",
+   "ms": 794,
+   "precache": true
+  },
+  "You read a whole sentence!": {
+   "file": "29015bb3f17f2fb3.m4a?v=6041f8c0",
+   "ms": 1374,
+   "precache": true
+  },
+  "You should get in bed.": {
+   "file": "0a67114d6ed6e7a7.m4a?v=116cecdb",
+   "ms": 1049
+  },
+  "Your ears are amazing!": {
+   "file": "183dd8cfd9438de4.m4a?v=99185f65",
+   "ms": 1177,
+   "precache": true
+  },
+  "Your sounds will live here!": {
+   "file": "bff89d5d20b2bca7.m4a?v=4290ea36",
+   "ms": 1211,
+   "precache": true
+  },
+  "Your sounds will live here! Play a lesson to start.": {
+   "file": "d87f34bfd7b42779.m4a?v=dc97cb86",
+   "ms": 2698,
+   "precache": true
+  },
+  "Zed": {
+   "file": "8dc3a6e414a15437.m4a?v=1282176b",
+   "ms": 437
+  },
+  "Zed can zig and zag in the quiz.": {
+   "file": "a32866b6566e11cd.m4a?v=d7d4497a",
+   "ms": 1761
+  },
+  "Zeke": {
+   "file": "4d08030ed1bf0052.m4a?v=bd93d3fa",
+   "ms": 484
+  },
+  "a": {
+   "file": "5725d758664eaa2c.m4a?v=6f96a59e",
+   "ms": 333,
+   "precache": true
+  },
+  "aah": {
+   "file": "phonemes/a_short.placeholder.m4a?v=54d4acf0",
+   "ms": 354,
+   "precache": true,
+   "placeholder": true
+  },
+  "action": {
+   "file": "11b525e1bdd78ba4.m4a?v=be82707c",
+   "ms": 519
+  },
+  "actor": {
+   "file": "d5c4712b3be730b5.m4a?v=80598e9d",
+   "ms": 507
+  },
+  "adventure": {
+   "file": "9de00ae746b11edc.m4a?v=0c00a1b3",
+   "ms": 705
+  },
+  "again": {
+   "file": "f18c70c2e43bf53b.m4a?v=2a7c3c38",
+   "ms": 484
+  },
+  "age": {
+   "file": "75c6d8e7be2cf7b9.m4a?v=b9cd98a1",
+   "ms": 438
+  },
+  "agreement": {
+   "file": "23c01f33a9a1f49f.m4a?v=c5b0f0e5",
+   "ms": 589
+  },
+  "air": {
+   "file": "phonemes/air.placeholder.m4a?v=36181054",
+   "ms": 333,
+   "precache": true,
+   "placeholder": true
+  },
+  "all": {
+   "file": "ddd885a6b54f7e6f.m4a?v=429ae136",
+   "ms": 421
+  },
+  "although": {
+   "file": "376f077aa0a2ff41.m4a?v=74d25f09",
+   "ms": 571
+  },
+  "am": {
+   "file": "a3199ae32eb4b0b6.m4a?v=16ac7056",
+   "ms": 380,
+   "precache": true
+  },
+  "am.": {
+   "file": "1304c3515fa50051.m4a?v=583337b8",
+   "ms": 380,
+   "precache": true
+  },
+  "an": {
+   "file": "bdcf57ee1ff255ea.m4a?v=bcc95640",
+   "ms": 242
+  },
+  "and": {
+   "file": "4d105f90c02a5cc4.m4a?v=32366671",
+   "ms": 380,
+   "precache": true
+  },
+  "answer": {
+   "file": "2c2b8d270990aabc.m4a?v=3409aa9b",
+   "ms": 506
+  },
+  "ant": {
+   "file": "342223c5b5faa4b2.m4a?v=928048c1",
+   "ms": 380,
+   "precache": true
+  },
+  "any": {
+   "file": "ab62e31ad71584da.m4a?v=731ea589",
+   "ms": 368
+  },
+  "apple": {
+   "file": "1cc8b5c606c2eea8.m4a?v=0a77aa1c",
+   "ms": 438,
+   "precache": true
+  },
+  "ar": {
+   "file": "phonemes/ar.placeholder.m4a?v=6ee258d8",
+   "ms": 333,
+   "precache": true,
+   "placeholder": true
+  },
+  "are": {
+   "file": "49f937214e8dd1bd.m4a?v=08e507c5",
+   "ms": 333
+  },
+  "argue": {
+   "file": "a810972b03e102b2.m4a?v=d37ad266",
+   "ms": 507
+  },
+  "artist": {
+   "file": "984c4789c625e3b6.m4a?v=2c1c3db7",
+   "ms": 531
+  },
+  "artist,": {
+   "file": "ac019caec2a74990.m4a?v=456bd120",
+   "ms": 531
+  },
+  "as": {
+   "file": "f49f3e58bb9afb29.m4a?v=da03c1e0",
+   "ms": 415,
+   "precache": true
+  },
+  "at": {
+   "file": "31e2aeb10d9da7c2.m4a?v=a329f485",
+   "ms": 357,
+   "precache": true
+  },
+  "ate": {
+   "file": "3772f24f0a693311.m4a?v=02130d76",
+   "ms": 357
+  },
+  "ay": {
+   "file": "phonemes/a_long.placeholder.m4a?v=48773238",
+   "ms": 368,
+   "precache": true,
+   "placeholder": true
+  },
+  "b": {
+   "file": "0eb65e60a576b783.m4a?v=887d8d82",
+   "ms": 302
+  },
+  "babies": {
+   "file": "7697a23812fe10dd.m4a?v=90413e75",
+   "ms": 596
+  },
+  "back": {
+   "file": "27210fa41fd6f346.m4a?v=8a94766c",
+   "ms": 383
+  },
+  "backpack": {
+   "file": "62a74588553e004f.m4a?v=929b6bf4",
+   "ms": 643
+  },
+  "badge": {
+   "file": "af67112e53fe8bc6.m4a?v=3463ad9c",
+   "ms": 441
+  },
+  "bag": {
+   "file": "7d09451636f97774.m4a?v=78734432",
+   "ms": 348
+  },
+  "baking": {
+   "file": "efc6de2195bd3e86.m4a?v=d04b71b4",
+   "ms": 492
+  },
+  "ball": {
+   "file": "4ddbd831df276452.m4a?v=8e4a5863",
+   "ms": 348
+  },
+  "ball.": {
+   "file": "0755c51dafdf4019.m4a?v=fb0a9a80",
+   "ms": 348
+  },
+  "bang": {
+   "file": "0e8ed982cf060891.m4a?v=17dcc349",
+   "ms": 406
+  },
+  "bank": {
+   "file": "93a608c5a9c0052f.m4a?v=bf298f6c",
+   "ms": 441
+  },
+  "barn": {
+   "file": "6a6f448a85d706b9.m4a?v=e5f84e73",
+   "ms": 418
+  },
+  "basement": {
+   "file": "0f482e79b56cec0c.m4a?v=e4aa7b65",
+   "ms": 562
+  },
+  "basement.": {
+   "file": "355958a17b46cf82.m4a?v=fd3d68d1",
+   "ms": 562
+  },
+  "basket": {
+   "file": "9c471e83b23eccb9.m4a?v=202662a3",
+   "ms": 550
+  },
+  "bat": {
+   "file": "c72836309f14dab5.m4a?v=72b77061",
+   "ms": 360
+  },
+  "bath": {
+   "file": "45296c40a1615409.m4a?v=3f3a5009",
+   "ms": 406
+  },
+  "bathtub": {
+   "file": "7f8ab1100a7b296e.m4a?v=54d6864f",
+   "ms": 643
+  },
+  "bats": {
+   "file": "e23d3a0f4738b3c3.m4a?v=13d9fd91",
+   "ms": 476
+  },
+  "be": {
+   "file": "aa42ad9b84331377.m4a?v=c21846a5",
+   "ms": 302
+  },
+  "beach": {
+   "file": "496eb3dc6bfce0cf.m4a?v=d7c8505f",
+   "ms": 453
+  },
+  "beach.": {
+   "file": "7eaefc502fb5bdc8.m4a?v=dcdaeec1",
+   "ms": 453
+  },
+  "bear": {
+   "file": "69d0a58324fbadd8.m4a?v=b2f2f19f",
+   "ms": 313
+  },
+  "beard": {
+   "file": "f787cdca6e0cd9b0.m4a?v=100897e2",
+   "ms": 383
+  },
+  "because": {
+   "file": "9b59b2ec64722a47.m4a?v=ab9635b9",
+   "ms": 632
+  },
+  "bed": {
+   "file": "974efd3bf38ef177.m4a?v=6b72d1f6",
+   "ms": 325
+  },
+  "beds": {
+   "file": "4125198a5db19aa7.m4a?v=396b2d56",
+   "ms": 441
+  },
+  "beds.": {
+   "file": "6fcaea14c8f77ada.m4a?v=145bac55",
+   "ms": 441
+  },
+  "been": {
+   "file": "5f45a25a5a7aef15.m4a?v=4b416085",
+   "ms": 302
+  },
+  "beg": {
+   "file": "fcbbaf35facb00f4.m4a?v=e7457dd6",
+   "ms": 325
+  },
+  "bell": {
+   "file": "d3638d774ce70668.m4a?v=5786f78c",
+   "ms": 325
+  },
+  "bench": {
+   "file": "53a8a8d4706275b0.m4a?v=d658230e",
+   "ms": 488
+  },
+  "bench.": {
+   "file": "79e0a7a06910d036.m4a?v=88c92411",
+   "ms": 488
+  },
+  "benches": {
+   "file": "171920b348f27a7c.m4a?v=e712e152",
+   "ms": 573
+  },
+  "benches.": {
+   "file": "670f32b6e9053c3a.m4a?v=73cf3076",
+   "ms": 573
+  },
+  "better": {
+   "file": "0c5045fe53074709.m4a?v=aa8de46f",
+   "ms": 364
+  },
+  "bib": {
+   "file": "9ddeee5dc339553d.m4a?v=ae060b2c",
+   "ms": 348
+  },
+  "bicycle": {
+   "file": "9579faa514c4e194.m4a?v=c348a36a",
+   "ms": 654
+  },
+  "big": {
+   "file": "a2eae3f2c0d4a591.m4a?v=afdf0f4b",
+   "ms": 348
+  },
+  "bigger": {
+   "file": "a3cef92ecb454908.m4a?v=33f774f2",
+   "ms": 387
+  },
+  "biggest": {
+   "file": "dabdcc8a2e15621a.m4a?v=9864318c",
+   "ms": 527
+  },
+  "bike": {
+   "file": "7699902624863a53.m4a?v=21405d8b",
+   "ms": 360
+  },
+  "bird": {
+   "file": "8fdec018a5fcee5b.m4a?v=a3e9ab2a",
+   "ms": 325
+  },
+  "biweekly": {
+   "file": "5c3a84a2b2d34381.m4a?v=6e925f13",
+   "ms": 701
+  },
+  "black": {
+   "file": "7f6ec159448351e4.m4a?v=ba336d55",
+   "ms": 429
+  },
+  "blend": {
+   "file": "d07ee796acc62a4c.m4a?v=836c60c7",
+   "ms": 453
+  },
+  "blimp": {
+   "file": "9d6729e2a88882e6.m4a?v=f28df872",
+   "ms": 429
+  },
+  "blond": {
+   "file": "5aef81289f141a6e.m4a?v=873e38f1",
+   "ms": 418
+  },
+  "blot": {
+   "file": "ba2465c54b9cdece.m4a?v=e6fb38ea",
+   "ms": 418
+  },
+  "blue": {
+   "file": "32b6a3c02f0276de.m4a?v=b6e7234c",
+   "ms": 360
+  },
+  "boat": {
+   "file": "203f48431dde65a9.m4a?v=f3a40eef",
+   "ms": 360
+  },
+  "boats": {
+   "file": "f8cef75e52eba494.m4a?v=10efbde0",
+   "ms": 476
+  },
+  "bog": {
+   "file": "0fca72e04fff5ff0.m4a?v=b2053a3c",
+   "ms": 348
+  },
+  "bolt": {
+   "file": "fb7a17025529dbe2.m4a?v=8c22013e",
+   "ms": 383
+  },
+  "bone": {
+   "file": "0551e92bb15ef3b7.m4a?v=eb7c2b08",
+   "ms": 383
+  },
+  "book": {
+   "file": "f7dc8476ec18627a.m4a?v=6bfc26a1",
+   "ms": 325
+  },
+  "bookish": {
+   "file": "954e4fafc26fef21.m4a?v=fb9a8fab",
+   "ms": 503
+  },
+  "bought": {
+   "file": "dcbeb0ce7a9cb8ef.m4a?v=3c9255d6",
+   "ms": 360
+  },
+  "box": {
+   "file": "92496098ed35e601.m4a?v=8cc5012e",
+   "ms": 499
+  },
+  "boxes": {
+   "file": "37e22bbb161c894f.m4a?v=65daf67f",
+   "ms": 596
+  },
+  "boxes.": {
+   "file": "229849831439166e.m4a?v=1067cf0d",
+   "ms": 596
+  },
+  "boy": {
+   "file": "0a17749ec64ca3a9.m4a?v=21ee1a1c",
+   "ms": 395
+  },
+  "brag": {
+   "file": "569938c377edd1ff.m4a?v=8b534318",
+   "ms": 406
+  },
+  "bravest": {
+   "file": "0ee2991c0fdea385.m4a?v=b22e6eac",
+   "ms": 585
+  },
+  "bread": {
+   "file": "ae3998198f31167a.m4a?v=9306f8f9",
+   "ms": 360
+  },
+  "bread.": {
+   "file": "55df174587d4a463.m4a?v=4a96e4ee",
+   "ms": 360
+  },
+  "bridge": {
+   "file": "1d38834467b398f6.m4a?v=db818e86",
+   "ms": 441
+  },
+  "bridge.": {
+   "file": "0bf1ea2390b2a873.m4a?v=3b34e897",
+   "ms": 441
+  },
+  "brig": {
+   "file": "71bbc417dbde7080.m4a?v=8875a2da",
+   "ms": 348
+  },
+  "bright": {
+   "file": "e99c4954fc99c004.m4a?v=83bd35f5",
+   "ms": 418
+  },
+  "brightly": {
+   "file": "e801b8bd886a524a.m4a?v=41e1d180",
+   "ms": 516
+  },
+  "brightness": {
+   "file": "0db2edca080c9d43.m4a?v=b0c3df17",
+   "ms": 620
+  },
+  "brim": {
+   "file": "6811b888aaaaf9bc.m4a?v=6315ce0a",
+   "ms": 383
+  },
+  "broom": {
+   "file": "fa03c2460a119e40.m4a?v=40890c14",
+   "ms": 429
+  },
+  "brother": {
+   "file": "f8d4cd808c73eb8a.m4a?v=157bad0e",
+   "ms": 411
+  },
+  "brought": {
+   "file": "305d447772f1541c.m4a?v=03efb074",
+   "ms": 418
+  },
+  "brown": {
+   "file": "e729bbc9cd5a7bf8.m4a?v=b13a3cb9",
+   "ms": 453
+  },
+  "bruise": {
+   "file": "88735b931acdc2ab.m4a?v=ba338444",
+   "ms": 488
+  },
+  "bubble": {
+   "file": "2c15fdf7f4c07f23.m4a?v=72514c19",
+   "ms": 387
+  },
+  "bud": {
+   "file": "702325d8e11d7377.m4a?v=2986e93e",
+   "ms": 348
+  },
+  "bug": {
+   "file": "e7d06608115576aa.m4a?v=48b8ec9c",
+   "ms": 348
+  },
+  "bugs": {
+   "file": "443c4ba6f40d9542.m4a?v=39e6edeb",
+   "ms": 511
+  },
+  "buh": {
+   "file": "phonemes/b.placeholder.m4a?v=6669cf0a",
+   "ms": 406,
+   "precache": true,
+   "placeholder": true
+  },
+  "bull": {
+   "file": "b6d4e8613d5125ac.m4a?v=758e34c8",
+   "ms": 325
+  },
+  "burn": {
+   "file": "3c63f549d633893f.m4a?v=455c2b98",
+   "ms": 360
+  },
+  "bus": {
+   "file": "3d043dbb6bbd1315.m4a?v=e7f29b09",
+   "ms": 429
+  },
+  "busy": {
+   "file": "d1c196a91f31fa9c.m4a?v=0d620bd8",
+   "ms": 411
+  },
+  "but": {
+   "file": "baddd2b5f3ff9ac6.m4a?v=d5b0f757",
+   "ms": 360
+  },
+  "buy": {
+   "file": "a43131ef9f62a3d2.m4a?v=a0c96563",
+   "ms": 383
+  },
+  "buzz": {
+   "file": "27e0597117b4296a.m4a?v=74a0bfc6",
+   "ms": 418
+  },
+  "by": {
+   "file": "7b2c7bf21dc0c018.m4a?v=4cdddae1",
+   "ms": 383
+  },
+  "c": {
+   "file": "419ce18a5343eecf.m4a?v=71b6f76d",
+   "ms": 409
+  },
+  "cab": {
+   "file": "c337201d284c297a.m4a?v=01904ebe",
+   "ms": 408
+  },
+  "cabs": {
+   "file": "ba9080d4b0a8497e.m4a?v=4610ada9",
+   "ms": 559
+  },
+  "cage": {
+   "file": "001b6df405cbc649.m4a?v=bc333ac7",
+   "ms": 512
+  },
+  "cake": {
+   "file": "e965cf77f119bb59.m4a?v=8ab0d229",
+   "ms": 454
+  },
+  "cake.": {
+   "file": "d89bfd96f523ba5e.m4a?v=00664060",
+   "ms": 454
+  },
+  "call": {
+   "file": "b17a6ad098797aef.m4a?v=50d34a73",
+   "ms": 397
+  },
+  "camp": {
+   "file": "4a633b2971921b65.m4a?v=bf3bbd55",
+   "ms": 501
+  },
+  "camp.": {
+   "file": "9977fb75df5fab4d.m4a?v=573ddbc8",
+   "ms": 501
+  },
+  "can": {
+   "file": "ea12422b8aaa8374.m4a?v=81ce3688",
+   "ms": 443
+  },
+  "candle": {
+   "file": "1f32f8df29baaf8b.m4a?v=493afda9",
+   "ms": 464
+  },
+  "candy": {
+   "file": "ad21f9b95801c3f8.m4a?v=d9cd8108",
+   "ms": 476
+  },
+  "cap": {
+   "file": "1eece2f4c3db7214.m4a?v=dc57800c",
+   "ms": 420
+  },
+  "cap.": {
+   "file": "a74aeda8c8c269dd.m4a?v=c723866b",
+   "ms": 420
+  },
+  "cape": {
+   "file": "eafa6188f3cd7f64.m4a?v=c82330b2",
+   "ms": 431
+  },
+  "capture": {
+   "file": "72e5f782f6404650.m4a?v=329ccef5",
+   "ms": 569
+  },
+  "car": {
+   "file": "b30ddb7f4b7ff14d.m4a?v=f5584093",
+   "ms": 373
+  },
+  "care": {
+   "file": "8f18728bdf9eb40f.m4a?v=0cb534c2",
+   "ms": 373
+  },
+  "cast": {
+   "file": "f46d40781ad2f35d.m4a?v=04384c20",
+   "ms": 524
+  },
+  "castle": {
+   "file": "1b50e85cfba36464.m4a?v=832adcb5",
+   "ms": 511
+  },
+  "castle.": {
+   "file": "49f80587b7946dda.m4a?v=9ee2df1d",
+   "ms": 511
+  },
+  "cat": {
+   "file": "3959b551587917ec.m4a?v=f7460ad6",
+   "ms": 420
+  },
+  "catch": {
+   "file": "ed7115f88fef71dc.m4a?v=2011fac9",
+   "ms": 512
+  },
+  "catfish": {
+   "file": "aa4ddbb2ba320666.m4a?v=c6a786d6",
+   "ms": 661
+  },
+  "catnip": {
+   "file": "b00d688045964c13.m4a?v=d40913ca",
+   "ms": 522
+  },
+  "cats": {
+   "file": "5470ddf0a0fe0e7e.m4a?v=c7ea7972",
+   "ms": 536
+  },
+  "caught": {
+   "file": "ba6cd3c86b48ed24.m4a?v=cc80921b",
+   "ms": 420
+  },
+  "cause": {
+   "file": "5374a3ef3aab5c0a.m4a?v=943f99ec",
+   "ms": 478
+  },
+  "cellar": {
+   "file": "a4c25299648cab71.m4a?v=60a1a1e5",
+   "ms": 467
+  },
+  "cent": {
+   "file": "bcc56693316697fe.m4a?v=9d25b841",
+   "ms": 467
+  },
+  "chair": {
+   "file": "3e2eb0d8e6373758.m4a?v=d8dcd4db",
+   "ms": 380
+  },
+  "chair.": {
+   "file": "096c306f9f97314a.m4a?v=f82d5b5c",
+   "ms": 380
+  },
+  "check": {
+   "file": "5229e9d8a5fd800a.m4a?v=842d657b",
+   "ms": 426
+  },
+  "chef": {
+   "file": "da808b00484a4981.m4a?v=2e244fb0",
+   "ms": 488
+  },
+  "chess": {
+   "file": "3baf268e8ba9682a.m4a?v=2a432863",
+   "ms": 472
+  },
+  "chest": {
+   "file": "968bd97c3ab85226.m4a?v=bfdcda81",
+   "ms": 507
+  },
+  "chew": {
+   "file": "7c007df10a80d8f2.m4a?v=fe8540f4",
+   "ms": 414
+  },
+  "child": {
+   "file": "f73dc9515364a126.m4a?v=a39e9011",
+   "ms": 588
+  },
+  "chill": {
+   "file": "04c6d9473381f284.m4a?v=2a906614",
+   "ms": 368
+  },
+  "chin": {
+   "file": "480fc37f807a2b0c.m4a?v=8d930bfd",
+   "ms": 368
+  },
+  "chip": {
+   "file": "86bf9986fb5a5a77.m4a?v=75a69f52",
+   "ms": 345
+  },
+  "chirp.": {
+   "file": "5dd427b8e158fb5e.m4a?v=12d1db40",
+   "ms": 403
+  },
+  "chop": {
+   "file": "798ba492c4e3965d.m4a?v=cceb9e2f",
+   "ms": 426
+  },
+  "chore": {
+   "file": "ee8a145a1921e7aa.m4a?v=807e3eee",
+   "ms": 391
+  },
+  "chorus": {
+   "file": "d4b354253559b503.m4a?v=69d07ed2",
+   "ms": 511
+  },
+  "chuh": {
+   "file": "phonemes/ch.placeholder.m4a?v=710571c4",
+   "ms": 438,
+   "precache": true,
+   "placeholder": true
+  },
+  "chunk": {
+   "file": "d54852b7c0033d30.m4a?v=939953da",
+   "ms": 507
+  },
+  "church": {
+   "file": "f2ba6c665f0f68b1.m4a?v=c9311e43",
+   "ms": 496
+  },
+  "city": {
+   "file": "b80d2a3e9b9b83bd.m4a?v=d03eec61",
+   "ms": 432
+  },
+  "clap": {
+   "file": "63fd668c979c708a.m4a?v=81747396",
+   "ms": 443
+  },
+  "clapped": {
+   "file": "308cb9db2855129b.m4a?v=1405b679",
+   "ms": 513
+  },
+  "claw": {
+   "file": "21f39afa0a7bdfb7.m4a?v=ef582aa1",
+   "ms": 408
+  },
+  "claw.": {
+   "file": "a318393a808ec01f.m4a?v=cb218985",
+   "ms": 408
+  },
+  "clear": {
+   "file": "1449f1fcc516bc1a.m4a?v=f065baed",
+   "ms": 431
+  },
+  "cliff": {
+   "file": "e0fe0a934787d2d2.m4a?v=9471d9fd",
+   "ms": 443
+  },
+  "clip": {
+   "file": "7d88c37cbe8a6dc9.m4a?v=f26acf5c",
+   "ms": 397
+  },
+  "cloth": {
+   "file": "51b4105853c5c269.m4a?v=621cdb7d",
+   "ms": 489
+  },
+  "cloth.": {
+   "file": "673c2689c9cfdb0e.m4a?v=35c5dbd5",
+   "ms": 489
+  },
+  "cloud": {
+   "file": "5290a06acf8c7f69.m4a?v=6085d2c8",
+   "ms": 443
+  },
+  "cloudy": {
+   "file": "3591cc4aa83dc674.m4a?v=11879126",
+   "ms": 497
+  },
+  "clue": {
+   "file": "b444402b73b2be2c.m4a?v=46078a50",
+   "ms": 373
+  },
+  "clutch": {
+   "file": "3fba89f6b9ad0f89.m4a?v=f9dc7681",
+   "ms": 547
+  },
+  "coat": {
+   "file": "e3cf56950d183017.m4a?v=18c823e0",
+   "ms": 420
+  },
+  "cod": {
+   "file": "18dc7616b226aa04.m4a?v=96d71341",
+   "ms": 408
+  },
+  "coin": {
+   "file": "6c96f3845355b701.m4a?v=2c7ca11a",
+   "ms": 443
+  },
+  "coin.": {
+   "file": "223519109e050e4f.m4a?v=a71254bf",
+   "ms": 443
+  },
+  "cold": {
+   "file": "eec1db5b8f32b716.m4a?v=5e2022b5",
+   "ms": 431
+  },
+  "collar": {
+   "file": "94fc4f3a636a536a.m4a?v=1c6b8520",
+   "ms": 464
+  },
+  "collar.": {
+   "file": "5b1ec3af7fb6fa16.m4a?v=090c7977",
+   "ms": 464
+  },
+  "color": {
+   "file": "1e25b81824bee637.m4a?v=1943e9a7",
+   "ms": 418
+  },
+  "come": {
+   "file": "2c40c82ea9f59612.m4a?v=78c96a78",
+   "ms": 466
+  },
+  "cook": {
+   "file": "f13b4efb66c1f46c.m4a?v=f4ee73c5",
+   "ms": 385
+  },
+  "cool": {
+   "file": "348f8192b0f517f9.m4a?v=1b6380d3",
+   "ms": 385
+  },
+  "corn": {
+   "file": "7333ee20df860433.m4a?v=9b7db6a4",
+   "ms": 478
+  },
+  "cot": {
+   "file": "a54c35a85ad19098.m4a?v=f6685101",
+   "ms": 420
+  },
+  "cot.": {
+   "file": "d47e350d19ba7ed3.m4a?v=b67272c4",
+   "ms": 420
+  },
+  "could": {
+   "file": "ad02c8d0276b6650.m4a?v=a6017d41",
+   "ms": 350
+  },
+  "cow": {
+   "file": "b44f3816f5f71892.m4a?v=14f7eb0e",
+   "ms": 431
+  },
+  "crab": {
+   "file": "aa32962ae8a19c06.m4a?v=a8000e4a",
+   "ms": 443
+  },
+  "creature": {
+   "file": "06127bbe28f15c82.m4a?v=2d0d3578",
+   "ms": 532
+  },
+  "crept": {
+   "file": "bfed72577ebb514f.m4a?v=3b9228ee",
+   "ms": 466
+  },
+  "crest": {
+   "file": "a5c24323d6db9fcc.m4a?v=6e69ca16",
+   "ms": 513
+  },
+  "crib": {
+   "file": "f492efeb4a19907e.m4a?v=bf4170bb",
+   "ms": 385
+  },
+  "cried": {
+   "file": "b1d0ba66209abc78.m4a?v=35e83f63",
+   "ms": 478
+  },
+  "crook": {
+   "file": "5d083f7955131919.m4a?v=fe430962",
+   "ms": 466
+  },
+  "crop": {
+   "file": "802afd74ee3d1573.m4a?v=0f2bfdaf",
+   "ms": 443
+  },
+  "crowd": {
+   "file": "8cde906234528088.m4a?v=aec75fd2",
+   "ms": 443
+  },
+  "crown": {
+   "file": "14012e0281ebf6ce.m4a?v=0e225e1d",
+   "ms": 501
+  },
+  "crust": {
+   "file": "8bae0691af7e8356.m4a?v=e09a98b0",
+   "ms": 559
+  },
+  "crutch": {
+   "file": "f9381d7ab9359e8e.m4a?v=bc4a1099",
+   "ms": 547
+  },
+  "cry": {
+   "file": "0410a1acc3031dad.m4a?v=4a13c13b",
+   "ms": 501
+  },
+  "cube": {
+   "file": "3a00a0e74d316170.m4a?v=85b15a0b",
+   "ms": 443
+  },
+  "cue": {
+   "file": "ad38a7582d4761ca.m4a?v=1bf2b240",
+   "ms": 327
+  },
+  "cup": {
+   "file": "e8a53b52de4864c9.m4a?v=99a0e870",
+   "ms": 420
+  },
+  "cup.": {
+   "file": "c9147ba8b2f06fdc.m4a?v=969e95fc",
+   "ms": 420
+  },
+  "cups": {
+   "file": "7a30951cd4e8193b.m4a?v=3912d067",
+   "ms": 559
+  },
+  "cut": {
+   "file": "f45d595550ce06cd.m4a?v=1b02cc95",
+   "ms": 420
+  },
+  "cute": {
+   "file": "c0f9066148c70d1f.m4a?v=d63af03e",
+   "ms": 454
+  },
+  "cycle": {
+   "file": "1cdd0aaea695d480.m4a?v=1d046ccd",
+   "ms": 595
+  },
+  "d": {
+   "file": "ca2f9cb0bbc0755a.m4a?v=3ddbdbee",
+   "ms": 308
+  },
+  "dad": {
+   "file": "091b2949d13ed31d.m4a?v=36f83559",
+   "ms": 354
+  },
+  "dark.": {
+   "file": "d9c5f4ac8fa078e0.m4a?v=147ff2a7",
+   "ms": 412
+  },
+  "darkness": {
+   "file": "cb1d4c481210751d.m4a?v=16118977",
+   "ms": 634
+  },
+  "darkness.": {
+   "file": "a17d9f89b1176ba6.m4a?v=aa1027f8",
+   "ms": 634
+  },
+  "day": {
+   "file": "5ded0fe9e2ce0cee.m4a?v=f35599fc",
+   "ms": 363
+  },
+  "day.": {
+   "file": "f4de028fa98e2448.m4a?v=327d33b5",
+   "ms": 363
+  },
+  "deer": {
+   "file": "e6c85571c75ce5b1.m4a?v=45ae83d0",
+   "ms": 319
+  },
+  "dent": {
+   "file": "08c95400c5a31b84.m4a?v=26af8d6a",
+   "ms": 366
+  },
+  "dentist": {
+   "file": "e446437933bb5284.m4a?v=46b8d01e",
+   "ms": 588
+  },
+  "did": {
+   "file": "3e43bf7b2436adef.m4a?v=e7b06f42",
+   "ms": 342
+  },
+  "dig": {
+   "file": "5dea403deb4ab110.m4a?v=5b66cedf",
+   "ms": 342
+  },
+  "dip": {
+   "file": "8fe4dda5b21bf04d.m4a?v=4be605a4",
+   "ms": 354
+  },
+  "dirt.": {
+   "file": "c1a348b6dc5589d7.m4a?v=9ac93636",
+   "ms": 342
+  },
+  "disagree": {
+   "file": "b24a39c55ea4a07b.m4a?v=ab8d304f",
+   "ms": 621
+  },
+  "disagree.": {
+   "file": "f599a82b1eb12ab3.m4a?v=d129f9f2",
+   "ms": 621
+  },
+  "discount": {
+   "file": "5f05efdf24829c48.m4a?v=dc87b934",
+   "ms": 611
+  },
+  "discounted": {
+   "file": "fc43b5f2492abc03.m4a?v=44b7d654",
+   "ms": 726
+  },
+  "dish": {
+   "file": "7a36c5ee4456a8b7.m4a?v=21358624",
+   "ms": 435
+  },
+  "dishes": {
+   "file": "e1424d2cb6823d7d.m4a?v=92066e1f",
+   "ms": 507
+  },
+  "dishonest": {
+   "file": "03ce775920db18b8.m4a?v=b813bf06",
+   "ms": 726
+  },
+  "dishonestly": {
+   "file": "f9da9afa67824fde.m4a?v=76bf787c",
+   "ms": 819
+  },
+  "dislike": {
+   "file": "c0137ab87b1e10d5.m4a?v=00dd1812",
+   "ms": 600
+  },
+  "dismiss": {
+   "file": "bb894741c9b5a7d2.m4a?v=5a0fc2e3",
+   "ms": 576
+  },
+  "disown": {
+   "file": "8953e65b5040ff67.m4a?v=e2d1a4f0",
+   "ms": 507
+  },
+  "display": {
+   "file": "0ca8b2f7823ea477.m4a?v=7ce57ca1",
+   "ms": 646
+  },
+  "distrust": {
+   "file": "ec0ada1bb9738f0f.m4a?v=60272334",
+   "ms": 727
+  },
+  "distrustful": {
+   "file": "3977c3cd7ed00f7e.m4a?v=f7fac259",
+   "ms": 772
+  },
+  "ditch": {
+   "file": "92a82d375d51708c.m4a?v=e63f6938",
+   "ms": 447
+  },
+  "ditch.": {
+   "file": "0e3b9e35da9b9442.m4a?v=f1e013c3",
+   "ms": 447
+  },
+  "do": {
+   "file": "74065a926f381484.m4a?v=43eaf7fa",
+   "ms": 354
+  },
+  "doctor": {
+   "file": "91574207e8f38d38.m4a?v=311003e3",
+   "ms": 541
+  },
+  "dodge": {
+   "file": "e9f97fee546b0340.m4a?v=556f74f6",
+   "ms": 447
+  },
+  "does": {
+   "file": "d6bb2cd38c48435a.m4a?v=9358be35",
+   "ms": 424
+  },
+  "dog": {
+   "file": "cd308fefc9a1f841.m4a?v=a1bf47fa",
+   "ms": 354,
+   "precache": true
+  },
+  "dogs": {
+   "file": "7c5dd80454c7d82c.m4a?v=0f6462a8",
+   "ms": 505
+  },
+  "dollar": {
+   "file": "ad30346470edf5e1.m4a?v=f665b053",
+   "ms": 449
+  },
+  "done": {
+   "file": "561adfd36ac2217e.m4a?v=7677ad2d",
+   "ms": 412
+  },
+  "dot": {
+   "file": "a61fba6206a8c38f.m4a?v=0bbb4a30",
+   "ms": 366
+  },
+  "dough": {
+   "file": "7aca464f212aa083.m4a?v=cbde8d34",
+   "ms": 377
+  },
+  "dough.": {
+   "file": "1138645c762eef91.m4a?v=cd2d4671",
+   "ms": 377
+  },
+  "dove": {
+   "file": "8a8fb71e359ac6a8.m4a?v=f8cccadd",
+   "ms": 342
+  },
+  "draw": {
+   "file": "5328252f4b3cee2b.m4a?v=a622a767",
+   "ms": 394
+  },
+  "dream": {
+   "file": "36dc0302a6d72de7.m4a?v=6882f817",
+   "ms": 429
+  },
+  "dress": {
+   "file": "166677f172bd1b34.m4a?v=06085ab2",
+   "ms": 463
+  },
+  "drew": {
+   "file": "694191a53940d4d2.m4a?v=242fa12a",
+   "ms": 382
+  },
+  "drink": {
+   "file": "cb95618c5266014c.m4a?v=a1976cd3",
+   "ms": 452
+  },
+  "drip": {
+   "file": "3efdaf7a08acc12c.m4a?v=e7842031",
+   "ms": 370
+  },
+  "drive": {
+   "file": "220507dd638f6746.m4a?v=a0d4aab7",
+   "ms": 440
+  },
+  "drum": {
+   "file": "e3928186ef370f5b.m4a?v=6c21bd83",
+   "ms": 452
+  },
+  "dry": {
+   "file": "b4090a7e9b82fe50.m4a?v=4afe8801",
+   "ms": 487
+  },
+  "duck": {
+   "file": "0f5569e200758f4b.m4a?v=ea12b3ea",
+   "ms": 389
+  },
+  "dug": {
+   "file": "35329a4596efaf45.m4a?v=c31bf5b9",
+   "ms": 354
+  },
+  "duh": {
+   "file": "phonemes/d.placeholder.m4a?v=f72ffdef",
+   "ms": 377,
+   "precache": true,
+   "placeholder": true
+  },
+  "dull": {
+   "file": "8a6b169a0d1f7889.m4a?v=627b4123",
+   "ms": 331
+  },
+  "dusty": {
+   "file": "124fdfea6dddf31b.m4a?v=85c923e5",
+   "ms": 483
+  },
+  "e": {
+   "file": "62f33fc552c827de.m4a?v=eb1c8c19",
+   "ms": 287
+  },
+  "ear": {
+   "file": "4e51a4271facaabf.m4a?v=7fa8c7d5",
+   "ms": 333
+  },
+  "echo": {
+   "file": "66d0bb6d6f97a2ab.m4a?v=44d98a88",
+   "ms": 461
+  },
+  "edge": {
+   "file": "7b05cfdb8d6d4ca7.m4a?v=e2aa128f",
+   "ms": 380
+  },
+  "ee": {
+   "file": "phonemes/e_long.placeholder.m4a?v=f9dc31bd",
+   "ms": 404,
+   "precache": true,
+   "placeholder": true
+  },
+  "eh": {
+   "file": "phonemes/e_short.placeholder.m4a?v=cf848f0e",
+   "ms": 333,
+   "precache": true,
+   "placeholder": true
+  },
+  "eight": {
+   "file": "e40e6bd6ecb42ed2.m4a?v=2f2b6684",
+   "ms": 357
+  },
+  "elf": {
+   "file": "51f410230cd7b969.m4a?v=c75f32e1",
+   "ms": 473
+  },
+  "endless": {
+   "file": "258b88bb8d65441d.m4a?v=2003c8ed",
+   "ms": 542
+  },
+  "enjoy": {
+   "file": "2839ece3a9918661.m4a?v=15254082",
+   "ms": 589
+  },
+  "enjoyment": {
+   "file": "866a6fad911d5a46.m4a?v=8f540332",
+   "ms": 659
+  },
+  "er": {
+   "file": "phonemes/er.placeholder.m4a?v=9af3637c",
+   "ms": 287,
+   "precache": true,
+   "placeholder": true
+  },
+  "eye": {
+   "file": "ff09e63fd61e912f.m4a?v=fd994584",
+   "ms": 368
+  },
+  "f": {
+   "file": "9317783deddf9953.m4a?v=adee9d4f",
+   "ms": 345,
+   "precache": true
+  },
+  "face": {
+   "file": "b00dfc4f89392a6c.m4a?v=ef3be7f1",
+   "ms": 536
+  },
+  "fairness": {
+   "file": "a76d7ba29626d35a.m4a?v=54d600d9",
+   "ms": 652
+  },
+  "fan": {
+   "file": "72eba533189d1c09.m4a?v=17e1def8",
+   "ms": 477
+  },
+  "fancy": {
+   "file": "11acf79243a3ca6f.m4a?v=afa48434",
+   "ms": 640
+  },
+  "fans": {
+   "file": "b06dce50bbcb8ab1.m4a?v=bff161b1",
+   "ms": 570
+  },
+  "farm": {
+   "file": "9f555070bb4aa53e.m4a?v=0676fcfd",
+   "ms": 501
+  },
+  "fast": {
+   "file": "a03159feace3b340.m4a?v=535dac08",
+   "ms": 559,
+   "precache": true
+  },
+  "faster": {
+   "file": "b325d632d4a21da1.m4a?v=9e9e7230",
+   "ms": 594
+  },
+  "faster,": {
+   "file": "d0057d9b60aff363.m4a?v=978f28d5",
+   "ms": 594
+  },
+  "fastest": {
+   "file": "b2413c6ad5a955ec.m4a?v=9bd3a1de",
+   "ms": 733
+  },
+  "fastest.": {
+   "file": "989162bed288b2c2.m4a?v=aa7a7bf0",
+   "ms": 733
+  },
+  "fear": {
+   "file": "725a5689dac4c22a.m4a?v=9df926e7",
+   "ms": 408
+  },
+  "fed": {
+   "file": "abc36f7fb4a6cc0e.m4a?v=7e9559cc",
+   "ms": 419
+  },
+  "feet": {
+   "file": "c7ef8034c25c4df3.m4a?v=613a4679",
+   "ms": 454
+  },
+  "fell": {
+   "file": "ba1d50d494da01fe.m4a?v=5b0e25fc",
+   "ms": 419
+  },
+  "fern": {
+   "file": "4fb007cd9f5ce6e1.m4a?v=af8196cc",
+   "ms": 454
+  },
+  "fern.": {
+   "file": "1f9ab51e9f38d3cd.m4a?v=327700de",
+   "ms": 454
+  },
+  "fetch": {
+   "file": "1aad97f1fd4c96a1.m4a?v=afb9bfd4",
+   "ms": 524
+  },
+  "feud": {
+   "file": "59ca06524e8e2c64.m4a?v=0afc0ee8",
+   "ms": 547
+  },
+  "few": {
+   "file": "880b3e13a3ad4fef.m4a?v=df568842",
+   "ms": 431
+  },
+  "fff": {
+   "file": "phonemes/f.placeholder.m4a?v=f24f68de",
+   "ms": 716,
+   "precache": true,
+   "placeholder": true
+  },
+  "fig": {
+   "file": "58d96da4bde8ef26.m4a?v=3fbd1919",
+   "ms": 361
+  },
+  "filled": {
+   "file": "746e067feb998664.m4a?v=26e512fc",
+   "ms": 431
+  },
+  "fin": {
+   "file": "e08be7a67234ca8f.m4a?v=386917ed",
+   "ms": 396
+  },
+  "find": {
+   "file": "51411753dd199209.m4a?v=0a8abce5",
+   "ms": 536
+  },
+  "first": {
+   "file": "26fa2e58b29aa6fa.m4a?v=f2833928",
+   "ms": 536
+  },
+  "fish": {
+   "file": "c401e06a7f07f031.m4a?v=ec72f55d",
+   "ms": 454
+  },
+  "fish.": {
+   "file": "4ad242aea5de7333.m4a?v=89477d82",
+   "ms": 454
+  },
+  "fishing": {
+   "file": "a54f693668ef1caf.m4a?v=1748c27b",
+   "ms": 547
+  },
+  "fist": {
+   "file": "5341c8b8ce3352e1.m4a?v=5fe8d7b8",
+   "ms": 477,
+   "precache": true
+  },
+  "fit": {
+   "file": "377bb81388ed7e5f.m4a?v=b2d59ded",
+   "ms": 373,
+   "precache": true
+  },
+  "fix": {
+   "file": "f7952ea4eaf07454.m4a?v=a6fd48a4",
+   "ms": 512
+  },
+  "fixable": {
+   "file": "ae28512e1c2c2bb9.m4a?v=98ac4e3a",
+   "ms": 640
+  },
+  "fixes": {
+   "file": "18099d206026c21f.m4a?v=610eeaf3",
+   "ms": 628
+  },
+  "fizz": {
+   "file": "212b2548edcee882.m4a?v=a18c9280",
+   "ms": 431
+  },
+  "flag": {
+   "file": "4f9871ea025cd20a.m4a?v=d9d206d7",
+   "ms": 477
+  },
+  "flash": {
+   "file": "2c41f088a58c9a37.m4a?v=95077761",
+   "ms": 570
+  },
+  "flatter": {
+   "file": "bf80d2b56b5ac0cf.m4a?v=7975c1e4",
+   "ms": 524
+  },
+  "flew": {
+   "file": "3a78150240048ec2.m4a?v=31972839",
+   "ms": 419
+  },
+  "flexible": {
+   "file": "65a59dbaf5b8d4e9.m4a?v=561063d1",
+   "ms": 698
+  },
+  "flies": {
+   "file": "e78def46e4f7e9f6.m4a?v=211eb97e",
+   "ms": 582
+  },
+  "flip.": {
+   "file": "d20157bc9506e0d2.m4a?v=03ca0a77",
+   "ms": 431
+  },
+  "float": {
+   "file": "d70adb0d0dbe427f.m4a?v=229e45ef",
+   "ms": 489
+  },
+  "flop": {
+   "file": "e5c94d40e62b3728.m4a?v=6ce894d3",
+   "ms": 489
+  },
+  "flute": {
+   "file": "ddb1abcea8e590a8.m4a?v=dfd2fe65",
+   "ms": 489
+  },
+  "fly": {
+   "file": "db06c2d51902ddf1.m4a?v=ca888a0d",
+   "ms": 536
+  },
+  "food": {
+   "file": "658862a6893d92a7.m4a?v=2aa78a4c",
+   "ms": 443
+  },
+  "foot": {
+   "file": "cfd330237e42af65.m4a?v=bd7deb92",
+   "ms": 396
+  },
+  "for": {
+   "file": "bd6b484760f37870.m4a?v=7a46b17f",
+   "ms": 408
+  },
+  "forget": {
+   "file": "7207013d906eb7b4.m4a?v=acf138ba",
+   "ms": 512
+  },
+  "fork": {
+   "file": "efd33e27090a3b09.m4a?v=85c4d4d4",
+   "ms": 501
+  },
+  "four": {
+   "file": "656a8af37777cdec.m4a?v=95ce213b",
+   "ms": 408
+  },
+  "fox": {
+   "file": "8c4e103afa34a425.m4a?v=9bf3da68",
+   "ms": 594
+  },
+  "foxes": {
+   "file": "771177bd1de7352c.m4a?v=f47a1a98",
+   "ms": 686
+  },
+  "fresh": {
+   "file": "324a16f9ecdadd40.m4a?v=71adbc67",
+   "ms": 524
+  },
+  "friend": {
+   "file": "0e52bc52cfeeb34e.m4a?v=4e98d554",
+   "ms": 477
+  },
+  "fright": {
+   "file": "8eee392ea17e0800.m4a?v=e22fb06e",
+   "ms": 501
+  },
+  "frisk": {
+   "file": "afae766b9e6fcb08.m4a?v=1ddded13",
+   "ms": 536
+  },
+  "frog": {
+   "file": "8992bea5cb2435c3.m4a?v=97f68fc7",
+   "ms": 477
+  },
+  "from": {
+   "file": "d169feaad0b04f71.m4a?v=a8561493",
+   "ms": 489
+  },
+  "frost": {
+   "file": "4746511a4ae61fe2.m4a?v=cb53e018",
+   "ms": 594
+  },
+  "frosty": {
+   "file": "ba5ae4ac44ccc28f.m4a?v=0012b2eb",
+   "ms": 652
+  },
+  "frown": {
+   "file": "d9b4095d3849ddc0.m4a?v=d6f07d13",
+   "ms": 536
+  },
+  "fruit": {
+   "file": "0f5e24c571e8c052.m4a?v=64db4614",
+   "ms": 489
+  },
+  "fry": {
+   "file": "202f6ce449ba6ad6.m4a?v=f8e7eb46",
+   "ms": 536
+  },
+  "fudge": {
+   "file": "433716493fd1d4e9.m4a?v=a9bbd8e3",
+   "ms": 536
+  },
+  "full": {
+   "file": "557dca89d925f29a.m4a?v=8da21d2a",
+   "ms": 419
+  },
+  "fun": {
+   "file": "83ce843d87252bd5.m4a?v=b4771e86",
+   "ms": 501
+  },
+  "funny": {
+   "file": "17a6e670825d82b9.m4a?v=2ae4fa38",
+   "ms": 466
+  },
+  "furniture": {
+   "file": "85f0dcc0d80f55c7.m4a?v=58ffa0f3",
+   "ms": 663
+  },
+  "future": {
+   "file": "2ffa450afda7fe22.m4a?v=a40e3f12",
+   "ms": 570
+  },
+  "g": {
+   "file": "74a869877dc871dd.m4a?v=b35867fd",
+   "ms": 350
+  },
+  "game": {
+   "file": "e01007b1bcd0d512.m4a?v=4d795ff7",
+   "ms": 413
+  },
+  "garden": {
+   "file": "95eef80f2f7afb67.m4a?v=92865137",
+   "ms": 449
+  },
+  "gas": {
+   "file": "3488fe85d84aeba0.m4a?v=0e5b0ae5",
+   "ms": 436
+  },
+  "gave": {
+   "file": "3a1d383a00464706.m4a?v=51193ae1",
+   "ms": 366
+  },
+  "gem": {
+   "file": "2515623a3c7630cb.m4a?v=160c842b",
+   "ms": 409
+  },
+  "gene": {
+   "file": "c9ed360277f8573a.m4a?v=30fb5237",
+   "ms": 432
+  },
+  "get": {
+   "file": "ad841590acb77724.m4a?v=1235273e",
+   "ms": 343
+  },
+  "ghost": {
+   "file": "2859b82d0b2cbc24.m4a?v=2c16c76f",
+   "ms": 470
+  },
+  "giant": {
+   "file": "d55d15289855f563.m4a?v=7da0924f",
+   "ms": 470
+  },
+  "giggle": {
+   "file": "cb3a702a9d70a850.m4a?v=dbe51c3b",
+   "ms": 414
+  },
+  "girl": {
+   "file": "4d5d6fd653d52fb6.m4a?v=6ad3cf6f",
+   "ms": 331
+  },
+  "give": {
+   "file": "143c19589b1893b5.m4a?v=140120fc",
+   "ms": 331
+  },
+  "glad": {
+   "file": "a1f37dcaf07b1c62.m4a?v=fc6a2dc6",
+   "ms": 428
+  },
+  "glasses": {
+   "file": "cb6f4de9b753b128.m4a?v=531f73fe",
+   "ms": 623
+  },
+  "globe": {
+   "file": "39154b7d2819976e.m4a?v=36e4b974",
+   "ms": 428
+  },
+  "glove": {
+   "file": "d3c30cd6b53fb2a6.m4a?v=4d94cd11",
+   "ms": 417
+  },
+  "glue": {
+   "file": "34390d592d6ee42b.m4a?v=49ad9b26",
+   "ms": 382
+  },
+  "gnat": {
+   "file": "15164f88f0c27268.m4a?v=f6375945",
+   "ms": 402
+  },
+  "go": {
+   "file": "1db043d417fb11d4.m4a?v=e91c2d34",
+   "ms": 377
+  },
+  "goat": {
+   "file": "acfe1571111f7d32.m4a?v=51b7d85c",
+   "ms": 366
+  },
+  "goes": {
+   "file": "97d3475960feb6aa.m4a?v=6c7582a8",
+   "ms": 424
+  },
+  "gold": {
+   "file": "25b2add59251034b.m4a?v=3b574ef6",
+   "ms": 377
+  },
+  "gold.": {
+   "file": "968a15911db1bab8.m4a?v=13c48e7d",
+   "ms": 377
+  },
+  "gone": {
+   "file": "b66d973765c4ddcd.m4a?v=64f91c4a",
+   "ms": 389
+  },
+  "good": {
+   "file": "4a112df11d5142a5.m4a?v=cf37ae35",
+   "ms": 296
+  },
+  "goodness": {
+   "file": "277de74c880a7942.m4a?v=53619dfd",
+   "ms": 518
+  },
+  "got": {
+   "file": "250eb8c36895be06.m4a?v=b62965e8",
+   "ms": 366
+  },
+  "grape": {
+   "file": "db7837dea47cf0d2.m4a?v=a3cd01c7",
+   "ms": 405
+  },
+  "graph": {
+   "file": "f6533931551d4ddc.m4a?v=48f62588",
+   "ms": 475
+  },
+  "graph?": {
+   "file": "1a344029e4f6a147.m4a?v=eb810a3e",
+   "ms": 475
+  },
+  "gray": {
+   "file": "021a611f5d557587.m4a?v=874ad71b",
+   "ms": 452
+  },
+  "great": {
+   "file": "febb5b1b8f0baaed.m4a?v=e1572a10",
+   "ms": 417
+  },
+  "greenish": {
+   "file": "db13d87a23487ebc.m4a?v=bd482291",
+   "ms": 553
+  },
+  "grew": {
+   "file": "d55ef639edf0a936.m4a?v=15bfc35f",
+   "ms": 382
+  },
+  "grin": {
+   "file": "af4b773f0fd8769a.m4a?v=5b55285a",
+   "ms": 394
+  },
+  "grin.": {
+   "file": "e455ab0d2bb117df.m4a?v=56b4eb08",
+   "ms": 394
+  },
+  "grip": {
+   "file": "0647c4717f11c241.m4a?v=b7f1ccb6",
+   "ms": 370
+  },
+  "ground": {
+   "file": "f8d5729c65ae691a.m4a?v=839a65ad",
+   "ms": 487
+  },
+  "group": {
+   "file": "be07436d7ee6790d.m4a?v=049b7691",
+   "ms": 452
+  },
+  "grow": {
+   "file": "4880e31443c26def.m4a?v=b8f4f0fc",
+   "ms": 463
+  },
+  "grunt": {
+   "file": "de7bfecc426c706f.m4a?v=e5f95a21",
+   "ms": 429
+  },
+  "guh": {
+   "file": "phonemes/g.placeholder.m4a?v=755c6489",
+   "ms": 377,
+   "precache": true,
+   "placeholder": true
+  },
+  "gull": {
+   "file": "2a797d9e848bf1cd.m4a?v=6c8715f8",
+   "ms": 331
+  },
+  "gum": {
+   "file": "0904a58a043bd365.m4a?v=5fe36658",
+   "ms": 412
+  },
+  "gym": {
+   "file": "301ecc9462607a4d.m4a?v=7164bc1a",
+   "ms": 350
+  },
+  "gym.": {
+   "file": "ed06979660e54cbf.m4a?v=040d2c62",
+   "ms": 350
+  },
+  "h": {
+   "file": "f2b4fc2fb2270f69.m4a?v=4189707b",
+   "ms": 449
+  },
+  "had": {
+   "file": "008e4cfa16ad9c77.m4a?v=0dcc2d8a",
+   "ms": 389
+  },
+  "hair": {
+   "file": "f21e132bb128f072.m4a?v=6bfd3ef7",
+   "ms": 354
+  },
+  "ham": {
+   "file": "c344780c49a81418.m4a?v=55f88c28",
+   "ms": 424
+  },
+  "hands,": {
+   "file": "1058ee29cc6fc90e.m4a?v=58cd05f8",
+   "ms": 517
+  },
+  "happier": {
+   "file": "9f554c0e83d58fcc.m4a?v=7ae587f5",
+   "ms": 600
+  },
+  "happiest": {
+   "file": "3bb803fa0b6d27e9.m4a?v=c7622b19",
+   "ms": 693
+  },
+  "happy": {
+   "file": "367d0fed0946f555.m4a?v=53776957",
+   "ms": 495
+  },
+  "has": {
+   "file": "c6dfb46457909ec2.m4a?v=c203c960",
+   "ms": 459
+  },
+  "hat": {
+   "file": "e7ac5e307e3fc7d6.m4a?v=1a5203e4",
+   "ms": 400
+  },
+  "haul": {
+   "file": "a365f01c0bdce00f.m4a?v=914fa6d7",
+   "ms": 377
+  },
+  "have": {
+   "file": "270d1ae9ff08487a.m4a?v=96df3035",
+   "ms": 377
+  },
+  "he": {
+   "file": "b0262de4b37cad8e.m4a?v=37a8dff2",
+   "ms": 340
+  },
+  "head": {
+   "file": "6ba90cb320d36686.m4a?v=7c12f56a",
+   "ms": 366
+  },
+  "hear": {
+   "file": "2903d3ae719178ae.m4a?v=8db6ab09",
+   "ms": 352
+  },
+  "heart": {
+   "file": "caf6fae8f2120a3a.m4a?v=c1939688",
+   "ms": 424
+  },
+  "heavy": {
+   "file": "b0f52205fa882343.m4a?v=012f9652",
+   "ms": 415
+  },
+  "hedge": {
+   "file": "281b8ff5651c5169.m4a?v=3d3ebf62",
+   "ms": 459
+  },
+  "hedge.": {
+   "file": "f82c0ea7dbe7b795.m4a?v=72eea886",
+   "ms": 459
+  },
+  "held": {
+   "file": "dfa695f168f8bcb5.m4a?v=9d01f204",
+   "ms": 412
+  },
+  "helped": {
+   "file": "7eeb2d38b2fbf20a.m4a?v=29ec6444",
+   "ms": 493
+  },
+  "helping": {
+   "file": "3212f960b0d33d7e.m4a?v=22b5fa86",
+   "ms": 566
+  },
+  "helpless": {
+   "file": "5f02f48aad95a040.m4a?v=dd39a7d3",
+   "ms": 647
+  },
+  "hen": {
+   "file": "dbb606d199a25441.m4a?v=30894fbf",
+   "ms": 400
+  },
+  "her": {
+   "file": "7575dd1fb1ade505.m4a?v=84c67e2e",
+   "ms": 342
+  },
+  "herd": {
+   "file": "1f29f8ecbd096d30.m4a?v=a61fd9ab",
+   "ms": 366
+  },
+  "here": {
+   "file": "c95301fdfceba97d.m4a?v=efd665de",
+   "ms": 352
+  },
+  "hid": {
+   "file": "f9e2632ed778140e.m4a?v=2db4be63",
+   "ms": 305
+  },
+  "high": {
+   "file": "1ead25724a750a47.m4a?v=5e6c0f5a",
+   "ms": 424
+  },
+  "hill": {
+   "file": "d7495bf80f263443.m4a?v=f2392f5a",
+   "ms": 328
+  },
+  "hill.": {
+   "file": "0d6704a833898fd6.m4a?v=3d0c2167",
+   "ms": 328
+  },
+  "hip": {
+   "file": "357e3d37d29f2f52.m4a?v=767fff98",
+   "ms": 317
+  },
+  "his": {
+   "file": "cbb3cf19e1b069e2.m4a?v=42c428eb",
+   "ms": 375
+  },
+  "hoe": {
+   "file": "03f152487d6937a7.m4a?v=a1a5d3b4",
+   "ms": 412
+  },
+  "home": {
+   "file": "5e68054a17fd7c30.m4a?v=79809f2a",
+   "ms": 424
+  },
+  "home.": {
+   "file": "c5cc5b140c215d08.m4a?v=d8273e8a",
+   "ms": 424
+  },
+  "honk": {
+   "file": "ab02103be7df05ac.m4a?v=aa1591b0",
+   "ms": 470
+  },
+  "hook": {
+   "file": "c5760939d9cc6cb1.m4a?v=f1449dd1",
+   "ms": 354
+  },
+  "hope": {
+   "file": "b4d4ed7a0984d249.m4a?v=cc1cf1a3",
+   "ms": 389
+  },
+  "hopeful": {
+   "file": "ad3df33305d0bab8.m4a?v=5dfd4361",
+   "ms": 588
+  },
+  "hopeful.": {
+   "file": "dc814f5477916ac6.m4a?v=7e1e8d69",
+   "ms": 588
+  },
+  "hoping": {
+   "file": "a6f34fd49db01af6.m4a?v=1c91d8ce",
+   "ms": 530
+  },
+  "hopped": {
+   "file": "00264de897731886.m4a?v=e372637b",
+   "ms": 459
+  },
+  "horse": {
+   "file": "b26a40171bad56dd.m4a?v=06ce8794",
+   "ms": 493
+  },
+  "hot": {
+   "file": "a32b70bfa8a4a744.m4a?v=06a3e9c9",
+   "ms": 400
+  },
+  "hotdog": {
+   "file": "089b18f8032fa3eb.m4a?v=477550c5",
+   "ms": 600
+  },
+  "hotel": {
+   "file": "f5bbb27ea58c796b.m4a?v=d61fa085",
+   "ms": 612
+  },
+  "hotel.": {
+   "file": "c0be6259529f3029.m4a?v=16e305e4",
+   "ms": 612
+  },
+  "hotter": {
+   "file": "aeff46a66bcfc2d6.m4a?v=d607c030",
+   "ms": 437
+  },
+  "hotter,": {
+   "file": "4c28a4de73346d27.m4a?v=5ac820c9",
+   "ms": 437
+  },
+  "hottest": {
+   "file": "8979aaeeb0b0c7ef.m4a?v=b8ff3246",
+   "ms": 577
+  },
+  "hottest.": {
+   "file": "6c2f33cd324f9dad.m4a?v=dee73f4d",
+   "ms": 577
+  },
+  "house": {
+   "file": "faafb5e8067de1bd.m4a?v=e997bc57",
+   "ms": 470
+  },
+  "house.": {
+   "file": "ccbcd92c60a47d47.m4a?v=b86b26d8",
+   "ms": 470
+  },
+  "hug": {
+   "file": "cce95b2ea826c378.m4a?v=a2f73f2f",
+   "ms": 389
+  },
+  "huge": {
+   "file": "3c37f2b92a781953.m4a?v=7d17d6ac",
+   "ms": 575
+  },
+  "huh": {
+   "file": "phonemes/h.placeholder.m4a?v=cec5b42a",
+   "ms": 412,
+   "precache": true,
+   "placeholder": true
+  },
+  "hum": {
+   "file": "c64f52a9e7982ed0.m4a?v=7a8cf728",
+   "ms": 447
+  },
+  "hung": {
+   "file": "355c07b8061f92fe.m4a?v=98152521",
+   "ms": 447
+  },
+  "hunted": {
+   "file": "8ab94e8acfd37ecd.m4a?v=757d0297",
+   "ms": 495
+  },
+  "hurt": {
+   "file": "432bdd0528fe7803.m4a?v=bbd20df0",
+   "ms": 377
+  },
+  "hurting": {
+   "file": "10c0aa52896e1c16.m4a?v=0f067122",
+   "ms": 471
+  },
+  "hut": {
+   "file": "17ebfb7282ec02ec.m4a?v=70d1f0e6",
+   "ms": 400
+  },
+  "hut.": {
+   "file": "94e016897eb0e12b.m4a?v=ab1395de",
+   "ms": 400
+  },
+  "hutch": {
+   "file": "b72fc023e761464d.m4a?v=e479fbe7",
+   "ms": 493
+  },
+  "i": {
+   "file": "252ecdd7e755c142.m4a?v=a174259d",
+   "ms": 368,
+   "precache": true
+  },
+  "ice": {
+   "file": "46f14619d7c5e013.m4a?v=09349aeb",
+   "ms": 426
+  },
+  "ih": {
+   "file": "phonemes/i_short.placeholder.m4a?v=e4453cd5",
+   "ms": 368,
+   "precache": true,
+   "placeholder": true
+  },
+  "illness": {
+   "file": "a472dec7b31b522a.m4a?v=b205c0cf",
+   "ms": 496
+  },
+  "in": {
+   "file": "022a2734da949a5d.m4a?v=2a132b22",
+   "ms": 334
+  },
+  "ink": {
+   "file": "947c1c783eba77c2.m4a?v=38e35256",
+   "ms": 392
+  },
+  "insect": {
+   "file": "edb6603fde05709d.m4a?v=8f5d53de",
+   "ms": 578
+  },
+  "invention.": {
+   "file": "957335e8193feeae.m4a?v=4ae5f2ef",
+   "ms": 717
+  },
+  "is": {
+   "file": "2f6f0f4ca4ce62a9.m4a?v=1a0f02ab",
+   "ms": 368,
+   "precache": true
+  },
+  "it": {
+   "file": "a84e439debbd1819.m4a?v=e113b773",
+   "ms": 241,
+   "precache": true
+  },
+  "it.": {
+   "file": "995f7980ffaad363.m4a?v=630ed033",
+   "ms": 241
+  },
+  "its": {
+   "file": "ac9b77548cb32613.m4a?v=bba3577f",
+   "ms": 357
+  },
+  "j": {
+   "file": "f6c0a3204057d312.m4a?v=8e8ec741",
+   "ms": 413
+  },
+  "jam": {
+   "file": "39dd6bc293e77e12.m4a?v=61f5fd00",
+   "ms": 432
+  },
+  "jelly": {
+   "file": "65082403614cf760.m4a?v=7eeaa164",
+   "ms": 377
+  },
+  "jet": {
+   "file": "be6dfab2b58f5783.m4a?v=91db54ab",
+   "ms": 385
+  },
+  "job": {
+   "file": "e5229dccc4c569b4.m4a?v=a7a77095",
+   "ms": 397
+  },
+  "jog": {
+   "file": "1919b4e4976f6919.m4a?v=67a0e918",
+   "ms": 397
+  },
+  "jog,": {
+   "file": "1b97a600724134eb.m4a?v=9357e305",
+   "ms": 397
+  },
+  "join": {
+   "file": "42c62da9e464ecc5.m4a?v=93296084",
+   "ms": 432
+  },
+  "joke": {
+   "file": "b66635337837e583.m4a?v=af84d098",
+   "ms": 432
+  },
+  "joy": {
+   "file": "3d33e313beebdfd2.m4a?v=6e72715c",
+   "ms": 443
+  },
+  "joyful": {
+   "file": "cd20b96a06bcb87c.m4a?v=ac3ed404",
+   "ms": 551
+  },
+  "judge": {
+   "file": "f5d59f0f7ffca566.m4a?v=1759b792",
+   "ms": 490
+  },
+  "jug": {
+   "file": "7c39260046e768a7.m4a?v=af372b71",
+   "ms": 397
+  },
+  "jug.": {
+   "file": "af0e6415ca129fcc.m4a?v=caf110d7",
+   "ms": 397
+  },
+  "juh": {
+   "file": "phonemes/j.placeholder.m4a?v=cb31df21",
+   "ms": 420,
+   "precache": true,
+   "placeholder": true
+  },
+  "juice": {
+   "file": "32b9a3bf3ea18392.m4a?v=43c1b503",
+   "ms": 478
+  },
+  "jump": {
+   "file": "3900a9a747a0101a.m4a?v=587ed756",
+   "ms": 490
+  },
+  "jumped": {
+   "file": "9d52ad5930e0b923.m4a?v=d18edfe9",
+   "ms": 501
+  },
+  "jumping": {
+   "file": "1989810e324c75c0.m4a?v=61dd8b7b",
+   "ms": 528
+  },
+  "jumping.": {
+   "file": "9385b6f41528894f.m4a?v=47b5fd62",
+   "ms": 528
+  },
+  "jungle": {
+   "file": "91dcaccfa1022c6b.m4a?v=57f8fd46",
+   "ms": 470
+  },
+  "junk": {
+   "file": "54c5339f61a6228a.m4a?v=5fea7a23",
+   "ms": 490
+  },
+  "just": {
+   "file": "bfbd3cbd6e5cf11e.m4a?v=82f23d05",
+   "ms": 513
+  },
+  "k": {
+   "file": "92c63b6a208a0f2a.m4a?v=e1d87b18",
+   "ms": 420
+  },
+  "kept": {
+   "file": "025f36dcb3b0abb2.m4a?v=c85020ba",
+   "ms": 466
+  },
+  "key": {
+   "file": "ac77716ba658c899.m4a?v=8a0c0aa1",
+   "ms": 361
+  },
+  "kick": {
+   "file": "749fa95fe1166a37.m4a?v=f5889d26",
+   "ms": 361
+  },
+  "kicking": {
+   "file": "8109a6bb7c860190.m4a?v=6586c66f",
+   "ms": 486
+  },
+  "kid": {
+   "file": "7e3d555bb64f10a5.m4a?v=9c3aa71b",
+   "ms": 327
+  },
+  "kids": {
+   "file": "c8aa15fa50961e8b.m4a?v=9427cb9f",
+   "ms": 443
+  },
+  "kin": {
+   "file": "a10ad837932cd2af.m4a?v=9c7849c7",
+   "ms": 361
+  },
+  "kind": {
+   "file": "f363321c91f07ec5.m4a?v=0f1701bc",
+   "ms": 501
+  },
+  "kindly": {
+   "file": "02f61421d1bcb83f.m4a?v=3548b36a",
+   "ms": 544
+  },
+  "kindness": {
+   "file": "15dd90973b13630e.m4a?v=0b183742",
+   "ms": 648
+  },
+  "king": {
+   "file": "4b36e3bf172a343d.m4a?v=c13cf423",
+   "ms": 385
+  },
+  "kisses": {
+   "file": "d169bdfa7a0f4693.m4a?v=5deb6538",
+   "ms": 555
+  },
+  "kit": {
+   "file": "abf706165a2391dc.m4a?v=b9042c47",
+   "ms": 338
+  },
+  "kit.": {
+   "file": "0285bdc6029d8fa3.m4a?v=065a0a02",
+   "ms": 338
+  },
+  "kite": {
+   "file": "8d07d6d5f3bbb0e2.m4a?v=43cdd3a9",
+   "ms": 397
+  },
+  "kites": {
+   "file": "be41d3c9e2be9dbd.m4a?v=86b5a42b",
+   "ms": 513
+  },
+  "knee": {
+   "file": "d47a035ea9a25c10.m4a?v=9f0fca97",
+   "ms": 344
+  },
+  "knock": {
+   "file": "869ef4823e984a00.m4a?v=145b6a1c",
+   "ms": 425
+  },
+  "knot": {
+   "file": "34c615ec812218a6.m4a?v=6b533a63",
+   "ms": 402
+  },
+  "ks": {
+   "file": "phonemes/ks.placeholder.m4a?v=25bf6325",
+   "ms": 567,
+   "precache": true,
+   "placeholder": true
+  },
+  "kuh": {
+   "file": "phonemes/k.placeholder.m4a?v=418f6234",
+   "ms": 408,
+   "precache": true,
+   "placeholder": true
+  },
+  "kwuh": {
+   "file": "phonemes/kw.placeholder.m4a?v=b6bb369f",
+   "ms": 466,
+   "precache": true,
+   "placeholder": true
+  },
+  "l": {
+   "file": "6d9d5ed0d970a7d8.m4a?v=d62ecca5",
+   "ms": 368
+  },
+  "lake": {
+   "file": "2c19cda3a52ed874.m4a?v=06d8a95c",
+   "ms": 399
+  },
+  "lake.": {
+   "file": "e6f867384a3c5e25.m4a?v=454cadce",
+   "ms": 399
+  },
+  "lamb": {
+   "file": "d23aeffcd4ed1969.m4a?v=e8fac561",
+   "ms": 399
+  },
+  "lamps": {
+   "file": "8a5b3679feaff556.m4a?v=bef8fccc",
+   "ms": 538
+  },
+  "landed": {
+   "file": "571fae50887c7473.m4a?v=35414ab3",
+   "ms": 492
+  },
+  "lap": {
+   "file": "c146c690ff2efa14.m4a?v=e73bc1e8",
+   "ms": 387
+  },
+  "laugh": {
+   "file": "07e3812970622139.m4a?v=1dc015e4",
+   "ms": 434
+  },
+  "learn": {
+   "file": "64df85b5e1e48c24.m4a?v=8db070b9",
+   "ms": 411
+  },
+  "ledge": {
+   "file": "d5532e7c953bdcfd.m4a?v=021f9a03",
+   "ms": 469
+  },
+  "leg": {
+   "file": "b203ccc9b023918e.m4a?v=3fbc9f64",
+   "ms": 376
+  },
+  "let": {
+   "file": "f2375de7ba02e2d8.m4a?v=d0f5b7da",
+   "ms": 387
+  },
+  "lid": {
+   "file": "75dbe9f27074fb94.m4a?v=2dbcf4ba",
+   "ms": 329
+  },
+  "lie": {
+   "file": "0e379aa698dc2fa9.m4a?v=e623d799",
+   "ms": 434
+  },
+  "lift": {
+   "file": "44bfd6004f28942b.m4a?v=2858d8fc",
+   "ms": 399
+  },
+  "light": {
+   "file": "d855088ce830ca93.m4a?v=344c3825",
+   "ms": 399
+  },
+  "likable": {
+   "file": "8e0580421ea804f5.m4a?v=a4664ce0",
+   "ms": 643
+  },
+  "line": {
+   "file": "e136048bc8358cb3.m4a?v=5fa0a6cd",
+   "ms": 480
+  },
+  "listen": {
+   "file": "0f3e272c1591d37d.m4a?v=44d3613d",
+   "ms": 504
+  },
+  "lit": {
+   "file": "3216b803708ed0c4.m4a?v=5aafb1ee",
+   "ms": 341
+  },
+  "little": {
+   "file": "050e0802bcef53c1.m4a?v=d995923e",
+   "ms": 411
+  },
+  "live": {
+   "file": "5f1f64e780a956b9.m4a?v=95b649b1",
+   "ms": 318
+  },
+  "lll": {
+   "file": "phonemes/l.placeholder.m4a?v=d0185dd7",
+   "ms": 715,
+   "precache": true,
+   "placeholder": true
+  },
+  "log": {
+   "file": "3cae115ea5fadd8a.m4a?v=73cd08a4",
+   "ms": 376
+  },
+  "long": {
+   "file": "e874599d47e85b0b.m4a?v=3da7edb6",
+   "ms": 399
+  },
+  "longer": {
+   "file": "b3c7350d89facb65.m4a?v=7e27c266",
+   "ms": 504
+  },
+  "longest": {
+   "file": "2e776c1cc00fff1c.m4a?v=ff4ac193",
+   "ms": 631
+  },
+  "longish": {
+   "file": "c508e86157f76b2a.m4a?v=e41e41cb",
+   "ms": 562
+  },
+  "look": {
+   "file": "026fa8abc717b006.m4a?v=5da15d24",
+   "ms": 411
+  },
+  "lot": {
+   "file": "65a869bbb21d5457.m4a?v=65ad0f2d",
+   "ms": 387
+  },
+  "loud": {
+   "file": "fac3ddf5e54ae926.m4a?v=e105c2f4",
+   "ms": 376
+  },
+  "loudly": {
+   "file": "288ad56c88b322ba.m4a?v=c7b39041",
+   "ms": 515
+  },
+  "lump": {
+   "file": "ba72c441a0b93fb5.m4a?v=bb33f80a",
+   "ms": 434
+  },
+  "lunch": {
+   "file": "bfb909477a95930a.m4a?v=086a23ea",
+   "ms": 515
+  },
+  "lunches": {
+   "file": "54bc838b9766acd7.m4a?v=f88a7d34",
+   "ms": 620
+  },
+  "m": {
+   "file": "e5999ae49bb1f086.m4a?v=6cd6d949",
+   "ms": 334,
+   "precache": true
+  },
+  "ma": {
+   "file": "563a9347ecd0f554.m4a?v=a022c5ec",
+   "ms": 411,
+   "precache": true
+  },
+  "machine": {
+   "file": "7090643965199be9.m4a?v=ec383d18",
+   "ms": 619
+  },
+  "mad": {
+   "file": "d40befe7b25d0fe4.m4a?v=a429c2ba",
+   "ms": 388
+  },
+  "made": {
+   "file": "96ee9f77e6f06ccd.m4a?v=6ecb3091",
+   "ms": 399
+  },
+  "magic": {
+   "file": "632089a25e9b7f20.m4a?v=fac53cd9",
+   "ms": 550
+  },
+  "make": {
+   "file": "5b381e12f329a7ee.m4a?v=df51d461",
+   "ms": 434
+  },
+  "making": {
+   "file": "44c5a755daa1d680.m4a?v=8ad5458b",
+   "ms": 527
+  },
+  "mam": {
+   "file": "9601f67fccb733d7.m4a?v=3fd70a0c",
+   "ms": 423,
+   "precache": true
+  },
+  "man": {
+   "file": "d92e2832ac1c707a.m4a?v=48053001",
+   "ms": 423
+  },
+  "man.": {
+   "file": "ab12132432e06b39.m4a?v=c5adb0b8",
+   "ms": 423
+  },
+  "mansion": {
+   "file": "04b36196c138e35c.m4a?v=de01282b",
+   "ms": 620
+  },
+  "many": {
+   "file": "d9a2dc9c6f792408.m4a?v=b442cb92",
+   "ms": 480
+  },
+  "map": {
+   "file": "85c2c34e5786e891.m4a?v=1386ed55",
+   "ms": 399,
+   "precache": true
+  },
+  "map.": {
+   "file": "bfdcd3f338fd1563.m4a?v=3269a21f",
+   "ms": 399,
+   "precache": true
+  },
+  "maps": {
+   "file": "bec5b3ae7bec8500.m4a?v=6467cb95",
+   "ms": 539
+  },
+  "mass": {
+   "file": "fbfaa029496721fe.m4a?v=ad30dfaf",
+   "ms": 469,
+   "precache": true
+  },
+  "mast": {
+   "file": "82e3e90a23e53aec.m4a?v=85fbb8dc",
+   "ms": 504,
+   "precache": true
+  },
+  "mat": {
+   "file": "d07d78a101bb5a54.m4a?v=7b436171",
+   "ms": 399,
+   "precache": true
+  },
+  "mat.": {
+   "file": "266001ccb79c112c.m4a?v=a27a5a78",
+   "ms": 399,
+   "precache": true
+  },
+  "match": {
+   "file": "8164bf759b4c19b9.m4a?v=1fb28e86",
+   "ms": 492
+  },
+  "math": {
+   "file": "a52d7e7e1ba87a85.m4a?v=b61212b7",
+   "ms": 434
+  },
+  "mats.": {
+   "file": "ed5626e5da675d52.m4a?v=ba7a6bfa",
+   "ms": 515
+  },
+  "me": {
+   "file": "867b932a3c1725c4.m4a?v=ea5a6723",
+   "ms": 341
+  },
+  "melted": {
+   "file": "258c40aad6b071f6.m4a?v=3c93bba2",
+   "ms": 538
+  },
+  "menu": {
+   "file": "be1891fb3f0147e5.m4a?v=3b2c0c10",
+   "ms": 503
+  },
+  "met": {
+   "file": "37ca59e120c8486e.m4a?v=b20de9bd",
+   "ms": 376
+  },
+  "met.": {
+   "file": "f041711024a1c6e2.m4a?v=5f018d64",
+   "ms": 376
+  },
+  "mild": {
+   "file": "82d291f7cc55583f.m4a?v=e92098b5",
+   "ms": 550
+  },
+  "mint": {
+   "file": "1182f3034d886e51.m4a?v=6283c547",
+   "ms": 341
+  },
+  "mint.": {
+   "file": "cb5170b901a5872c.m4a?v=d43ebef4",
+   "ms": 341
+  },
+  "miss": {
+   "file": "b320f332aa682ea5.m4a?v=53618d0e",
+   "ms": 388,
+   "precache": true
+  },
+  "mist": {
+   "file": "417e4bf76f498208.m4a?v=51b3a3ed",
+   "ms": 423
+  },
+  "mitt": {
+   "file": "fa514e7da1dc9e91.m4a?v=be1f2df0",
+   "ms": 318,
+   "precache": true
+  },
+  "mix": {
+   "file": "565df9b4e8997e71.m4a?v=1a38ebe7",
+   "ms": 457
+  },
+  "mixture": {
+   "file": "c8e0a4ab4cbfbdad.m4a?v=8d1b74b2",
+   "ms": 538
+  },
+  "mmm": {
+   "file": "phonemes/m.placeholder.m4a?v=f9a0171b",
+   "ms": 624,
+   "precache": true,
+   "placeholder": true
+  },
+  "monkey": {
+   "file": "c92e375540248eee.m4a?v=525bc277",
+   "ms": 527
+  },
+  "moon": {
+   "file": "f187534a7fdc4acb.m4a?v=bbca338a",
+   "ms": 399
+  },
+  "mop": {
+   "file": "c538691ef69f766a.m4a?v=ba1a4e0b",
+   "ms": 399
+  },
+  "mops": {
+   "file": "d710b6edfd011749.m4a?v=31a0d04c",
+   "ms": 539
+  },
+  "more": {
+   "file": "1d72586f190572ce.m4a?v=2be61d8b",
+   "ms": 388
+  },
+  "morning": {
+   "file": "fafe6a23cfec3508.m4a?v=0a92afe6",
+   "ms": 469
+  },
+  "morning.": {
+   "file": "ab910d34907160e7.m4a?v=2492d843",
+   "ms": 469
+  },
+  "most": {
+   "file": "4cd5568cde0af32e.m4a?v=e8fd63f7",
+   "ms": 504
+  },
+  "moth": {
+   "file": "9489f867f18d74c8.m4a?v=17fd6afd",
+   "ms": 434
+  },
+  "mother": {
+   "file": "3cea8cdfb3006a4f.m4a?v=17c30387",
+   "ms": 411
+  },
+  "motion": {
+   "file": "3e913394d8f2dae9.m4a?v=47a7817a",
+   "ms": 538
+  },
+  "motion.": {
+   "file": "2a957cc08a4fc424.m4a?v=8e2cc049",
+   "ms": 538
+  },
+  "motor": {
+   "file": "eebedfb214abbb7f.m4a?v=5772430d",
+   "ms": 434
+  },
+  "mouth": {
+   "file": "609778d34b2013de.m4a?v=0dec7c2b",
+   "ms": 434
+  },
+  "move": {
+   "file": "6f349e40ba2674f8.m4a?v=1767e0a4",
+   "ms": 376
+  },
+  "movement": {
+   "file": "c354911b393b87f0.m4a?v=ad3a4d38",
+   "ms": 527
+  },
+  "much": {
+   "file": "30b0db58ecf25626.m4a?v=91511676",
+   "ms": 492
+  },
+  "mud": {
+   "file": "074d0c1ffdb9c0f7.m4a?v=7f9fd8f8",
+   "ms": 388
+  },
+  "mud.": {
+   "file": "afef31a13d3265fd.m4a?v=e762ec64",
+   "ms": 388
+  },
+  "muffin": {
+   "file": "4501d552f44079ae.m4a?v=b09900a7",
+   "ms": 492
+  },
+  "mug": {
+   "file": "1fd347a44d50b816.m4a?v=6840f533",
+   "ms": 388
+  },
+  "mule": {
+   "file": "746ddd030645180b.m4a?v=9f7971c5",
+   "ms": 434
+  },
+  "music": {
+   "file": "734377ceddc162d3.m4a?v=2b6a3e85",
+   "ms": 527
+  },
+  "must": {
+   "file": "894080bdf68ac417.m4a?v=389e7c05",
+   "ms": 504
+  },
+  "my": {
+   "file": "dd5e5312a8ced9e7.m4a?v=ea4f6500",
+   "ms": 423
+  },
+  "n": {
+   "file": "b5b8327082ec9567.m4a?v=91687af8",
+   "ms": 334
+  },
+  "name": {
+   "file": "2f61f11621d58811.m4a?v=d73b0631",
+   "ms": 437
+  },
+  "nap": {
+   "file": "fefb0975bd238551.m4a?v=05e75e0e",
+   "ms": 402
+  },
+  "nap.": {
+   "file": "db4474d53ebd8231.m4a?v=173abc53",
+   "ms": 402
+  },
+  "napkin": {
+   "file": "d79f19b758b0e3bb.m4a?v=f10c3e28",
+   "ms": 587
+  },
+  "napkin.": {
+   "file": "ebb806ae81b2db7e.m4a?v=fcad8ea9",
+   "ms": 587
+  },
+  "naps": {
+   "file": "be07c3fed03a0804.m4a?v=4cfcfec6",
+   "ms": 541
+  },
+  "nation": {
+   "file": "8e8d56c149a6ce73.m4a?v=dfca3c4d",
+   "ms": 529
+  },
+  "nature": {
+   "file": "37c632e7b0886ae4.m4a?v=e2e4aab8",
+   "ms": 506
+  },
+  "nature.": {
+   "file": "20b44297762749fd.m4a?v=a615b30a",
+   "ms": 506
+  },
+  "near": {
+   "file": "980c241d38281e0f.m4a?v=4b0ffe27",
+   "ms": 356
+  },
+  "neatly": {
+   "file": "350bd0498307651a.m4a?v=0044321b",
+   "ms": 471
+  },
+  "neck": {
+   "file": "122491820552c554.m4a?v=d314fbce",
+   "ms": 402
+  },
+  "nephew": {
+   "file": "177fa6b87de802dc.m4a?v=3125c512",
+   "ms": 541
+  },
+  "nest": {
+   "file": "6932dba6fae37b15.m4a?v=1acae65f",
+   "ms": 483
+  },
+  "net": {
+   "file": "719a88e74438a04e.m4a?v=7a7c59c8",
+   "ms": 379
+  },
+  "new": {
+   "file": "b2804e70aa7e76df.m4a?v=40d5d9cc",
+   "ms": 390
+  },
+  "next": {
+   "file": "2018523377d31fa5.m4a?v=d294cbf3",
+   "ms": 576
+  },
+  "ng": {
+   "file": "phonemes/ng.placeholder.m4a?v=99609ee9",
+   "ms": 345,
+   "precache": true,
+   "placeholder": true
+  },
+  "nice": {
+   "file": "bbf5651da33ade6d.m4a?v=0a7de860",
+   "ms": 507
+  },
+  "night": {
+   "file": "fd848e1ecc911640.m4a?v=8bb37367",
+   "ms": 379
+  },
+  "night.": {
+   "file": "146d5e18fa77e7dc.m4a?v=c1b19b7e",
+   "ms": 379
+  },
+  "nine.": {
+   "file": "86e861618fc565a8.m4a?v=5a5f80c0",
+   "ms": 472
+  },
+  "nip": {
+   "file": "d0f4bec7da96fc7c.m4a?v=f9e26dd3",
+   "ms": 321
+  },
+  "nk": {
+   "file": "phonemes/nk.placeholder.m4a?v=a0c5f2ff",
+   "ms": 612,
+   "precache": true,
+   "placeholder": true
+  },
+  "nnn": {
+   "file": "phonemes/n.placeholder.m4a?v=f9d16a2f",
+   "ms": 624,
+   "precache": true,
+   "placeholder": true
+  },
+  "no": {
+   "file": "28aa1df372e12c70.m4a?v=90da3bc4",
+   "ms": 414
+  },
+  "noise": {
+   "file": "70dc04c4fb21477a.m4a?v=ad00aa21",
+   "ms": 448
+  },
+  "nose": {
+   "file": "135cd742e057f5c1.m4a?v=d4dbb233",
+   "ms": 460
+  },
+  "not": {
+   "file": "3a17dee77c26c024.m4a?v=29c17e07",
+   "ms": 402
+  },
+  "notch": {
+   "file": "7aaa88caed9b0abc.m4a?v=d5aba6a5",
+   "ms": 495
+  },
+  "nurse": {
+   "file": "b02e5395b6d8dbb6.m4a?v=07a5b038",
+   "ms": 448
+  },
+  "nut": {
+   "file": "acae3f458fddc516.m4a?v=7bbc3a19",
+   "ms": 402
+  },
+  "o": {
+   "file": "cee19e03567fde96.m4a?v=18b00e98",
+   "ms": 353
+  },
+  "obey": {
+   "file": "9ae709e899e9e173.m4a?v=dd277ce7",
+   "ms": 504
+  },
+  "of": {
+   "file": "dee66378bb022ad6.m4a?v=f898cf6c",
+   "ms": 263
+  },
+  "off": {
+   "file": "dd4fa549bee21c9e.m4a?v=149c7d52",
+   "ms": 398
+  },
+  "oh": {
+   "file": "phonemes/o_long.placeholder.m4a?v=26123c1c",
+   "ms": 353,
+   "precache": true,
+   "placeholder": true
+  },
+  "oil": {
+   "file": "b321702a9d29fc9b.m4a?v=fd3b69ab",
+   "ms": 446
+  },
+  "on": {
+   "file": "fe57dbb404e1e02b.m4a?v=10cc237f",
+   "ms": 377
+  },
+  "once": {
+   "file": "8685c06549bb6c2c.m4a?v=80ae52fd",
+   "ms": 513
+  },
+  "one": {
+   "file": "15bd65934501216e.m4a?v=38129fb6",
+   "ms": 420
+  },
+  "only": {
+   "file": "790f0cd1be31581f.m4a?v=af2dbc9f",
+   "ms": 458
+  },
+  "oo": {
+   "file": "phonemes/oo_moon.placeholder.m4a?v=ca342831",
+   "ms": 540,
+   "precache": true,
+   "placeholder": true
+  },
+  "open": {
+   "file": "c43a491a3adc1423.m4a?v=1fc52ce8",
+   "ms": 458
+  },
+  "or": {
+   "file": "0487941a578b7f4c.m4a?v=de9c1986",
+   "ms": 329
+  },
+  "other": {
+   "file": "76dba09d6b07c456.m4a?v=a89fb328",
+   "ms": 401
+  },
+  "ought": {
+   "file": "7273bc862dcb757c.m4a?v=610bac39",
+   "ms": 352
+  },
+  "out": {
+   "file": "a7a285bfce718f07.m4a?v=2ff81d2b",
+   "ms": 354
+  },
+  "oven,": {
+   "file": "7a7f7dd1ba9fb6aa.m4a?v=617bcd47",
+   "ms": 413
+  },
+  "ow": {
+   "file": "phonemes/ow.placeholder.m4a?v=e2b7bbcc",
+   "ms": 354,
+   "precache": true,
+   "placeholder": true
+  },
+  "owl": {
+   "file": "2b2a56eee68e4f91.m4a?v=3d462ec8",
+   "ms": 423
+  },
+  "oy": {
+   "file": "phonemes/oi.placeholder.m4a?v=43e52a80",
+   "ms": 365,
+   "precache": true,
+   "placeholder": true
+  },
+  "oyster": {
+   "file": "db05fea5645210dc.m4a?v=6ee88412",
+   "ms": 492
+  },
+  "p": {
+   "file": "2503ea8c8e1f8fe8.m4a?v=a31822a2",
+   "ms": 346,
+   "precache": true
+  },
+  "pad": {
+   "file": "5e9fb55235fcfec0.m4a?v=3e8cf05b",
+   "ms": 392
+  },
+  "page": {
+   "file": "cd209a0b9a205f3f.m4a?v=0201f853",
+   "ms": 496
+  },
+  "painful": {
+   "file": "03003dde857d3bec.m4a?v=38af1566",
+   "ms": 566
+  },
+  "paint": {
+   "file": "aa54d5f9f70eceb6.m4a?v=ea277e46",
+   "ms": 438
+  },
+  "painter": {
+   "file": "971c93634d0e0d6c.m4a?v=f07eea9e",
+   "ms": 520
+  },
+  "pan": {
+   "file": "a68e223d430a2678.m4a?v=a17138c4",
+   "ms": 427
+  },
+  "park": {
+   "file": "7abecf4099dea710.m4a?v=af97aa71",
+   "ms": 451
+  },
+  "pass": {
+   "file": "501e3211af7f9b1a.m4a?v=c414d406",
+   "ms": 473,
+   "precache": true
+  },
+  "past": {
+   "file": "ec2dcd939d141a03.m4a?v=e18d2b38",
+   "ms": 508,
+   "precache": true
+  },
+  "pat": {
+   "file": "7cae8c24e2f30acb.m4a?v=fe828340",
+   "ms": 403,
+   "precache": true
+  },
+  "patch": {
+   "file": "6a56c99fc7e85f45.m4a?v=009edd05",
+   "ms": 496
+  },
+  "path": {
+   "file": "4eab444e305bb21e.m4a?v=16a5ed5a",
+   "ms": 438
+  },
+  "payment": {
+   "file": "cbcee9741ec51335.m4a?v=6d28ce3d",
+   "ms": 473
+  },
+  "peach": {
+   "file": "66a8b8666651f499.m4a?v=23aa7bb8",
+   "ms": 497
+  },
+  "peaches": {
+   "file": "398264e4bce5ab44.m4a?v=e513f7cb",
+   "ms": 579
+  },
+  "pen": {
+   "file": "22f256e6b92c8c2b.m4a?v=647ba825",
+   "ms": 403
+  },
+  "pen.": {
+   "file": "71aae4a90a031e45.m4a?v=b85fc12a",
+   "ms": 403
+  },
+  "penny": {
+   "file": "227f310109482df3.m4a?v=eced5bab",
+   "ms": 415
+  },
+  "pens": {
+   "file": "42f1516a2390b0c5.m4a?v=9a2ff9b0",
+   "ms": 496
+  },
+  "people": {
+   "file": "a9ee5300961b0a5b.m4a?v=580c2d38",
+   "ms": 462
+  },
+  "perch": {
+   "file": "3237e1b38e17b9ca.m4a?v=f9662f8c",
+   "ms": 462
+  },
+  "perfect": {
+   "file": "d04c9fc038a0544e.m4a?v=233eee39",
+   "ms": 567
+  },
+  "pet": {
+   "file": "70408c031f05c56e.m4a?v=8594e5f8",
+   "ms": 380
+  },
+  "pets": {
+   "file": "2274e3ca604a34d4.m4a?v=9d0f4d31",
+   "ms": 496
+  },
+  "ph/a_long": {
+   "file": "phonemes/a_long.placeholder.m4a?v=48773238",
+   "ms": 368,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/a_short": {
+   "file": "phonemes/a_short.placeholder.m4a?v=54d4acf0",
+   "ms": 354,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/air": {
+   "file": "phonemes/air.placeholder.m4a?v=36181054",
+   "ms": 333,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/ar": {
+   "file": "phonemes/ar.placeholder.m4a?v=6ee258d8",
+   "ms": 333,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/aw": {
+   "file": "phonemes/aw.placeholder.m4a?v=8547ecf0",
+   "ms": 283,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/b": {
+   "file": "phonemes/b.placeholder.m4a?v=6669cf0a",
+   "ms": 406,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/ch": {
+   "file": "phonemes/ch.placeholder.m4a?v=710571c4",
+   "ms": 438,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/d": {
+   "file": "phonemes/d.placeholder.m4a?v=f72ffdef",
+   "ms": 377,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/e_long": {
+   "file": "phonemes/e_long.placeholder.m4a?v=f9dc31bd",
+   "ms": 404,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/e_short": {
+   "file": "phonemes/e_short.placeholder.m4a?v=cf848f0e",
+   "ms": 333,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/ear": {
+   "file": "phonemes/ear.placeholder.m4a?v=75390915",
+   "ms": 333,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/er": {
+   "file": "phonemes/er.placeholder.m4a?v=9af3637c",
+   "ms": 287,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/f": {
+   "file": "phonemes/f.placeholder.m4a?v=f24f68de",
+   "ms": 716,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/g": {
+   "file": "phonemes/g.placeholder.m4a?v=755c6489",
+   "ms": 377,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/h": {
+   "file": "phonemes/h.placeholder.m4a?v=cec5b42a",
+   "ms": 412,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/i_long": {
+   "file": "phonemes/i_long.placeholder.m4a?v=48773238",
+   "ms": 368,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/i_short": {
+   "file": "phonemes/i_short.placeholder.m4a?v=e4453cd5",
+   "ms": 368,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/j": {
+   "file": "phonemes/j.placeholder.m4a?v=cb31df21",
+   "ms": 420,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/k": {
+   "file": "phonemes/k.placeholder.m4a?v=418f6234",
+   "ms": 408,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/ks": {
+   "file": "phonemes/ks.placeholder.m4a?v=25bf6325",
+   "ms": 567,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/kw": {
+   "file": "phonemes/kw.placeholder.m4a?v=b6bb369f",
+   "ms": 466,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/l": {
+   "file": "phonemes/l.placeholder.m4a?v=d0185dd7",
+   "ms": 715,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/m": {
+   "file": "phonemes/m.placeholder.m4a?v=f9a0171b",
+   "ms": 624,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/n": {
+   "file": "phonemes/n.placeholder.m4a?v=f9d16a2f",
+   "ms": 624,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/ng": {
+   "file": "phonemes/ng.placeholder.m4a?v=99609ee9",
+   "ms": 345,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/nk": {
+   "file": "phonemes/nk.placeholder.m4a?v=a0c5f2ff",
+   "ms": 612,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/o_long": {
+   "file": "phonemes/o_long.placeholder.m4a?v=26123c1c",
+   "ms": 353,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/o_short": {
+   "file": "phonemes/o_short.placeholder.m4a?v=f03b60c0",
+   "ms": 283,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/oi": {
+   "file": "phonemes/oi.placeholder.m4a?v=43e52a80",
+   "ms": 365,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/oo_moon": {
+   "file": "phonemes/oo_moon.placeholder.m4a?v=ca342831",
+   "ms": 540,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/or": {
+   "file": "phonemes/or.placeholder.m4a?v=5c26c1ea",
+   "ms": 329,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/ow": {
+   "file": "phonemes/ow.placeholder.m4a?v=e2b7bbcc",
+   "ms": 354,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/p": {
+   "file": "phonemes/p.placeholder.m4a?v=f4eec02e",
+   "ms": 415,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/r": {
+   "file": "phonemes/r.placeholder.m4a?v=978934eb",
+   "ms": 727,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/s": {
+   "file": "phonemes/s.placeholder.m4a?v=0257f044",
+   "ms": 774,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/sh": {
+   "file": "phonemes/sh.placeholder.m4a?v=47d41afd",
+   "ms": 196,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/t": {
+   "file": "phonemes/t.placeholder.m4a?v=cc13200e",
+   "ms": 432,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/th_unvoiced": {
+   "file": "phonemes/th_unvoiced.placeholder.m4a?v=7af0eee2",
+   "ms": 1219,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/u_short": {
+   "file": "phonemes/u_short.placeholder.m4a?v=9040a078",
+   "ms": 354,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/v": {
+   "file": "phonemes/v.placeholder.m4a?v=ec403aa3",
+   "ms": 701,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/w": {
+   "file": "phonemes/w.placeholder.m4a?v=c5daa977",
+   "ms": 304,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/y": {
+   "file": "phonemes/y.placeholder.m4a?v=e77c05fe",
+   "ms": 457,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/yu": {
+   "file": "phonemes/yu.placeholder.m4a?v=bbd0519e",
+   "ms": 318,
+   "precache": true,
+   "placeholder": true
+  },
+  "ph/z": {
+   "file": "phonemes/z.placeholder.m4a?v=c61479b7",
+   "ms": 181,
+   "precache": true,
+   "placeholder": true
+  },
+  "pickle": {
+   "file": "e42545d6a5ccf7ff.m4a?v=68055405",
+   "ms": 438
+  },
+  "picnic": {
+   "file": "0c0a804e0d858b26.m4a?v=f8110641",
+   "ms": 531
+  },
+  "picture": {
+   "file": "78584491112cf665.m4a?v=75744399",
+   "ms": 531
+  },
+  "pie": {
+   "file": "5adf2941b26d9201.m4a?v=4b32c81f",
+   "ms": 427
+  },
+  "pig": {
+   "file": "7c7b1ea82a970f81.m4a?v=25a6e496",
+   "ms": 311
+  },
+  "pigs": {
+   "file": "847eaa3550c6336b.m4a?v=c057b8b1",
+   "ms": 462
+  },
+  "pilot": {
+   "file": "789da98ca5cb84a9.m4a?v=283f2e21",
+   "ms": 496
+  },
+  "pin": {
+   "file": "a3cac46e6c78b960.m4a?v=eda373b3",
+   "ms": 345
+  },
+  "pine": {
+   "file": "73ffcf09f94fceb3.m4a?v=384f5a9d",
+   "ms": 462
+  },
+  "pink": {
+   "file": "1e40a0b82fade76b.m4a?v=f86219ea",
+   "ms": 392
+  },
+  "pipe": {
+   "file": "2e807b28ec6221be.m4a?v=2f4e192f",
+   "ms": 381
+  },
+  "pit": {
+   "file": "ea052f89dd17510b.m4a?v=a1bcf64c",
+   "ms": 322,
+   "precache": true
+  },
+  "pitch": {
+   "file": "400f8aa67cdff313.m4a?v=8f08e4c9",
+   "ms": 415
+  },
+  "pitch.": {
+   "file": "12eefa2268d60da7.m4a?v=5a011542",
+   "ms": 415
+  },
+  "place": {
+   "file": "dd10706991fc8434.m4a?v=a2b495cb",
+   "ms": 486
+  },
+  "plan": {
+   "file": "1e04074e6a96bb5f.m4a?v=e8f663b1",
+   "ms": 439
+  },
+  "planned": {
+   "file": "4ed9e47f2ae2dcea.m4a?v=c0c69f16",
+   "ms": 451
+  },
+  "plate": {
+   "file": "7d8eac400c57b841.m4a?v=8ae5dc1f",
+   "ms": 416
+  },
+  "play": {
+   "file": "60007d92932d7a68.m4a?v=c20f02a5",
+   "ms": 451
+  },
+  "pledge": {
+   "file": "eaa71f6744ab0b88.m4a?v=b21a908d",
+   "ms": 509
+  },
+  "plonk": {
+   "file": "a253bf6ce51b17a6.m4a?v=8f349330",
+   "ms": 474
+  },
+  "plot": {
+   "file": "3f1ae5954534dd64.m4a?v=4356ddf4",
+   "ms": 428
+  },
+  "plum": {
+   "file": "ed20cbbffa290d72.m4a?v=6a19a516",
+   "ms": 451
+  },
+  "plump": {
+   "file": "f1b43a0e06078838.m4a?v=7f329230",
+   "ms": 474
+  },
+  "point": {
+   "file": "6a0a85f2fa017c04.m4a?v=90923ea3",
+   "ms": 428
+  },
+  "pond": {
+   "file": "10154372d6678957.m4a?v=4e9d9c61",
+   "ms": 439
+  },
+  "pond.": {
+   "file": "89349f6c5cadd47d.m4a?v=8db62e65",
+   "ms": 439
+  },
+  "ponies": {
+   "file": "71ab0a9b891a754b.m4a?v=59d13151",
+   "ms": 612
+  },
+  "pool": {
+   "file": "f97e8ee23b78cda6.m4a?v=93a1e94a",
+   "ms": 370
+  },
+  "pop": {
+   "file": "b99261482e535ecd.m4a?v=0773a0d4",
+   "ms": 393
+  },
+  "porch": {
+   "file": "6b1fd4d222be781e.m4a?v=297eb3d7",
+   "ms": 486
+  },
+  "possible": {
+   "file": "db2096d8d66feae2.m4a?v=96aeb46c",
+   "ms": 603
+  },
+  "pot": {
+   "file": "54165a740fe67d29.m4a?v=5dba531b",
+   "ms": 404
+  },
+  "pot!": {
+   "file": "635e55b69e6fd7c8.m4a?v=61b552ee",
+   "ms": 404
+  },
+  "pot.": {
+   "file": "27e30d5a0b2e83a7.m4a?v=159bed9c",
+   "ms": 404
+  },
+  "pots": {
+   "file": "292df534edc21f7c.m4a?v=f3ef2b8f",
+   "ms": 520
+  },
+  "preheat": {
+   "file": "2b3a26c02c34526e.m4a?v=277eeca6",
+   "ms": 567
+  },
+  "preschool": {
+   "file": "4ef5b1c7ad2a72c0.m4a?v=8b27ae4d",
+   "ms": 660
+  },
+  "preteens": {
+   "file": "875015ac5da059bd.m4a?v=777f5c92",
+   "ms": 637
+  },
+  "pretest": {
+   "file": "f4a4dfa1b25fdf5a.m4a?v=0fe63845",
+   "ms": 718
+  },
+  "preview": {
+   "file": "301f7f67bd98c491.m4a?v=a1439024",
+   "ms": 520
+  },
+  "prey": {
+   "file": "7ff25a56dc53ee97.m4a?v=c660e711",
+   "ms": 451
+  },
+  "problem": {
+   "file": "241c910f40f5361f.m4a?v=e3520cd2",
+   "ms": 567
+  },
+  "prop": {
+   "file": "9cf067b122c89b09.m4a?v=70b8c984",
+   "ms": 428
+  },
+  "puh": {
+   "file": "phonemes/p.placeholder.m4a?v=f4eec02e",
+   "ms": 415,
+   "precache": true,
+   "placeholder": true
+  },
+  "pull": {
+   "file": "59fdd7669cdd7314.m4a?v=814a7c02",
+   "ms": 370
+  },
+  "pup": {
+   "file": "dcb738d82ed646b2.m4a?v=49622cbc",
+   "ms": 393
+  },
+  "puppies": {
+   "file": "c91a5abe5ea0b90d.m4a?v=e8c1fbb2",
+   "ms": 603
+  },
+  "puppy": {
+   "file": "52780067cb509fd9.m4a?v=447cadee",
+   "ms": 453
+  },
+  "push": {
+   "file": "948a85d861d4e903.m4a?v=92d79049",
+   "ms": 428
+  },
+  "put": {
+   "file": "54358ff98e9af6e6.m4a?v=c4360f7a",
+   "ms": 346
+  },
+  "putt": {
+   "file": "f8933212f51c2398.m4a?v=b76535fc",
+   "ms": 404
+  },
+  "puzzle": {
+   "file": "ce2ea49d1a58a53a.m4a?v=e86aa75a",
+   "ms": 453
+  },
+  "q": {
+   "file": "515bf9bab071c2ec.m4a?v=4b9f97df",
+   "ms": 327
+  },
+  "quest": {
+   "file": "a6997e6c94f151b4.m4a?v=28748f52",
+   "ms": 524
+  },
+  "quest.": {
+   "file": "c552b3989d6933f5.m4a?v=cfd05454",
+   "ms": 524
+  },
+  "quickly": {
+   "file": "3454688b039027be.m4a?v=50d3ce5d",
+   "ms": 497
+  },
+  "quickly.": {
+   "file": "c5ab270e81d820e1.m4a?v=cf623a5e",
+   "ms": 497
+  },
+  "quilt": {
+   "file": "73626bb4dbf90510.m4a?v=2b241d6a",
+   "ms": 443
+  },
+  "quip": {
+   "file": "ccbceb09d977906d.m4a?v=307443a3",
+   "ms": 373
+  },
+  "quit": {
+   "file": "645a5f440d556fa6.m4a?v=10a634a2",
+   "ms": 373
+  },
+  "quiz": {
+   "file": "b11cd07158141a8a.m4a?v=f73ad8e3",
+   "ms": 431
+  },
+  "quiz.": {
+   "file": "195de953a3b33e12.m4a?v=880d03cb",
+   "ms": 431
+  },
+  "r": {
+   "file": "934caafc79520f96.m4a?v=04c1b9b9",
+   "ms": 333
+  },
+  "rabbit": {
+   "file": "cc25472303d24a9a.m4a?v=41dcdc31",
+   "ms": 495
+  },
+  "race": {
+   "file": "d62f31af3c8ecd31.m4a?v=cd3cd47d",
+   "ms": 448
+  },
+  "raft": {
+   "file": "5bb9080336febea2.m4a?v=bfd55da2",
+   "ms": 448
+  },
+  "rag": {
+   "file": "78cc81a3510fb144.m4a?v=7b9604b0",
+   "ms": 379
+  },
+  "rain": {
+   "file": "d58ba77ce4c9c827.m4a?v=7d51bc3d",
+   "ms": 390
+  },
+  "rainy": {
+   "file": "3051e7f7ef8fb3fb.m4a?v=cd9fcc34",
+   "ms": 448
+  },
+  "rainy,": {
+   "file": "3fe580867892bb4c.m4a?v=53f9653f",
+   "ms": 448
+  },
+  "ran": {
+   "file": "d2d68a0f9a913f77.m4a?v=d02d5203",
+   "ms": 402
+  },
+  "rat": {
+   "file": "18f67d02db6a9c8c.m4a?v=e7e30d86",
+   "ms": 390
+  },
+  "readable": {
+   "file": "b088879967c17d05.m4a?v=096fd795",
+   "ms": 541
+  },
+  "ready": {
+   "file": "f2761eabfba2a296.m4a?v=1fc0a240",
+   "ms": 413
+  },
+  "ready:": {
+   "file": "00384fe925fe1377.m4a?v=4c9a56a7",
+   "ms": 413
+  },
+  "red": {
+   "file": "ceb9f8186312e31f.m4a?v=9d79c3a2",
+   "ms": 332
+  },
+  "reddish": {
+   "file": "e9cda764a74ab320.m4a?v=54c4e7d6",
+   "ms": 506
+  },
+  "redo": {
+   "file": "25059051bcd39e84.m4a?v=1ca3eaab",
+   "ms": 506
+  },
+  "refill": {
+   "file": "29d38f07f3875f57.m4a?v=b0a1289f",
+   "ms": 507
+  },
+  "refilling": {
+   "file": "983adae185e904c3.m4a?v=ecf25806",
+   "ms": 623
+  },
+  "reindeer": {
+   "file": "498814b13ea2d1ab.m4a?v=62a194ed",
+   "ms": 576
+  },
+  "replay": {
+   "file": "5f2e4c9650bed36a.m4a?v=fc9cf3cf",
+   "ms": 634
+  },
+  "replaying": {
+   "file": "6ea18e111ba1ea07.m4a?v=0b93a9e8",
+   "ms": 634
+  },
+  "rescue": {
+   "file": "8f2484539d360b5d.m4a?v=ce518bf2",
+   "ms": 541
+  },
+  "rest": {
+   "file": "067bd139e84fdce1.m4a?v=4d753b37",
+   "ms": 448
+  },
+  "rested": {
+   "file": "13ad4a76369a0320.m4a?v=a69d6fcc",
+   "ms": 530
+  },
+  "resting": {
+   "file": "97d00eea1523ae1b.m4a?v=5cae3a45",
+   "ms": 553
+  },
+  "restless": {
+   "file": "24c95510cf515225.m4a?v=6949b5f4",
+   "ms": 634
+  },
+  "retelling": {
+   "file": "4dbd4ec89718d390.m4a?v=b9839180",
+   "ms": 634
+  },
+  "rethinking": {
+   "file": "2e6ad05700dfd745.m4a?v=ea9e1cd2",
+   "ms": 704
+  },
+  "reusable": {
+   "file": "1ccc23b65338833b.m4a?v=b1ef453e",
+   "ms": 657
+  },
+  "rewind": {
+   "file": "9d1e552cea53eb7b.m4a?v=13f401bc",
+   "ms": 623
+  },
+  "rice": {
+   "file": "f32687d0f5f8ef6a.m4a?v=770b20e0",
+   "ms": 495
+  },
+  "rich": {
+   "file": "279fc7224b05bf93.m4a?v=85cffaa1",
+   "ms": 437
+  },
+  "ride": {
+   "file": "532227ca788a6276.m4a?v=ee363d21",
+   "ms": 414
+  },
+  "rider": {
+   "file": "bc4f5f4fb3433fa7.m4a?v=62405b93",
+   "ms": 448
+  },
+  "rider.": {
+   "file": "121afbaa46d8f84b.m4a?v=99011e8a",
+   "ms": 448
+  },
+  "ridge": {
+   "file": "0c2fd6356516f25b.m4a?v=2299eb6b",
+   "ms": 425
+  },
+  "riding": {
+   "file": "1072d9199a448033.m4a?v=468936f9",
+   "ms": 495
+  },
+  "ring": {
+   "file": "973443d5e003d25c.m4a?v=2794631d",
+   "ms": 379
+  },
+  "rip": {
+   "file": "5a459ecdd22c693b.m4a?v=3409ebef",
+   "ms": 332
+  },
+  "rise.": {
+   "file": "86caf615c5c30c62.m4a?v=770feada",
+   "ms": 483
+  },
+  "road": {
+   "file": "98d918f9ec8fc771.m4a?v=a033b826",
+   "ms": 379
+  },
+  "robe": {
+   "file": "a3bd20ea447397e5.m4a?v=09c8bfdb",
+   "ms": 379
+  },
+  "robot": {
+   "file": "eee9dfc2bcbf982d.m4a?v=e314cf0f",
+   "ms": 564
+  },
+  "rock": {
+   "file": "d6a78dfe9714179c.m4a?v=079fcb2e",
+   "ms": 414
+  },
+  "rock.": {
+   "file": "a72fb2c17315f1b7.m4a?v=19b0e9d3",
+   "ms": 414
+  },
+  "rocky": {
+   "file": "9f28d8ad931ff829.m4a?v=1a7e99ea",
+   "ms": 506
+  },
+  "rod": {
+   "file": "94a46ba2698cc853.m4a?v=3aadf7d6",
+   "ms": 379
+  },
+  "rode": {
+   "file": "5017dffb12da2cde.m4a?v=aec770be",
+   "ms": 379
+  },
+  "roll": {
+   "file": "2a305eed14123240.m4a?v=932c67af",
+   "ms": 379
+  },
+  "room": {
+   "file": "a0c0b81793097a7d.m4a?v=eb72524a",
+   "ms": 390
+  },
+  "rope": {
+   "file": "ea4d0f9ae378a154.m4a?v=a2227e78",
+   "ms": 390
+  },
+  "royal": {
+   "file": "614f6af0aaebd17a.m4a?v=3cbaee76",
+   "ms": 471
+  },
+  "rrr": {
+   "file": "phonemes/r.placeholder.m4a?v=978934eb",
+   "ms": 727,
+   "precache": true,
+   "placeholder": true
+  },
+  "rug": {
+   "file": "e8413220cc64d791.m4a?v=743dcd2f",
+   "ms": 379
+  },
+  "rug.": {
+   "file": "9d451f273aaf4d11.m4a?v=c9d83a8d",
+   "ms": 379
+  },
+  "rule": {
+   "file": "8ceedc6a4be575e4.m4a?v=1ba84fa7",
+   "ms": 379
+  },
+  "run": {
+   "file": "23a7fa55f234139c.m4a?v=e238551f",
+   "ms": 414
+  },
+  "running": {
+   "file": "a90f863f796a89d5.m4a?v=7646cb0f",
+   "ms": 425
+  },
+  "rush": {
+   "file": "c394172eb3ae7832.m4a?v=1e7b3031",
+   "ms": 472
+  },
+  "s": {
+   "file": "90a1f3cdaf5fdfc9.m4a?v=13480dfe",
+   "ms": 368,
+   "precache": true
+  },
+  "sadder": {
+   "file": "82d4e12c130bddc7.m4a?v=5773aa81",
+   "ms": 502
+  },
+  "sadly": {
+   "file": "7dfdddca25615551.m4a?v=5d5d16db",
+   "ms": 560
+  },
+  "sadness": {
+   "file": "935b656fede49284.m4a?v=d9450be9",
+   "ms": 665
+  },
+  "sage": {
+   "file": "b650877a49a4824b.m4a?v=6dc09402",
+   "ms": 548
+  },
+  "said": {
+   "file": "6b1424f174f234be.m4a?v=12b65c48",
+   "ms": 420,
+   "precache": true
+  },
+  "said,": {
+   "file": "a6377a5167075bc3.m4a?v=4af668b2",
+   "ms": 420,
+   "precache": true
+  },
+  "sail": {
+   "file": "c14e01d11cbe0c95.m4a?v=55f9054c",
+   "ms": 466
+  },
+  "sailor": {
+   "file": "f120a0db5015090c.m4a?v=39ae219b",
+   "ms": 502
+  },
+  "sailor,": {
+   "file": "1a5dd755e99b6bc1.m4a?v=a0c268bc",
+   "ms": 502
+  },
+  "sand": {
+   "file": "d7d61735a79b97a7.m4a?v=9356f786",
+   "ms": 502
+  },
+  "sandbox": {
+   "file": "611f29a01855c2d8.m4a?v=d4e39ad6",
+   "ms": 885
+  },
+  "sandy": {
+   "file": "1450fd185110aa58.m4a?v=82d90644",
+   "ms": 560
+  },
+  "sang": {
+   "file": "9a9738ee502e0abe.m4a?v=70f4e95a",
+   "ms": 501
+  },
+  "sap": {
+   "file": "d73b48513930da19.m4a?v=8153521b",
+   "ms": 455,
+   "precache": true
+  },
+  "sat": {
+   "file": "8710ed39a42d693c.m4a?v=56d44381",
+   "ms": 466,
+   "precache": true
+  },
+  "sat.": {
+   "file": "56acaab1c98df99c.m4a?v=574adce1",
+   "ms": 466,
+   "precache": true
+  },
+  "sauce": {
+   "file": "8180800dd08ffb84.m4a?v=b973b84e",
+   "ms": 536
+  },
+  "saw": {
+   "file": "1d04440689c871fe.m4a?v=0a97046d",
+   "ms": 421
+  },
+  "says": {
+   "file": "92fbcd75e6589d43.m4a?v=ef17a0ad",
+   "ms": 490
+  },
+  "scat": {
+   "file": "adec9b6d491a5f4e.m4a?v=9967ff6b",
+   "ms": 537
+  },
+  "scene": {
+   "file": "57cdd69a3becb75c.m4a?v=b15ef581",
+   "ms": 490
+  },
+  "school": {
+   "file": "87ee5a98efe0ce8e.m4a?v=4e80f719",
+   "ms": 502
+  },
+  "scold": {
+   "file": "dc2c2b1d37cd6469.m4a?v=2594e5de",
+   "ms": 560
+  },
+  "scoop": {
+   "file": "39840223cc33c2d5.m4a?v=5582839b",
+   "ms": 537
+  },
+  "scoop.": {
+   "file": "323d093cb580e168.m4a?v=0a38ad56",
+   "ms": 537
+  },
+  "score": {
+   "file": "73098ffa821f9492.m4a?v=962a60f5",
+   "ms": 502
+  },
+  "scrap": {
+   "file": "bfc29ed81f14f7db.m4a?v=9b33ef96",
+   "ms": 572
+  },
+  "scrub": {
+   "file": "c61fa2ffd3ebc7f2.m4a?v=b9eadb25",
+   "ms": 560
+  },
+  "seat": {
+   "file": "d2f78e79e4fe6663.m4a?v=bb7e7fa9",
+   "ms": 466
+  },
+  "see": {
+   "file": "306695d2b108ab80.m4a?v=e5fd6661",
+   "ms": 409
+  },
+  "shack": {
+   "file": "0c74a7f8fcca07da.m4a?v=ee0704d2",
+   "ms": 488
+  },
+  "shake": {
+   "file": "b037c5748d45f151.m4a?v=56afe31d",
+   "ms": 499
+  },
+  "share": {
+   "file": "2c48cbb915fa973c.m4a?v=baae92b4",
+   "ms": 418
+  },
+  "shark": {
+   "file": "060aa650ee348de6.m4a?v=418cba5e",
+   "ms": 511
+  },
+  "sharp": {
+   "file": "0ab197f5ae4afc66.m4a?v=fec4b769",
+   "ms": 488
+  },
+  "she": {
+   "file": "1f19498e23c2165f.m4a?v=f8cbbafb",
+   "ms": 407
+  },
+  "shed": {
+   "file": "d833b29502864fc5.m4a?v=245f7e5c",
+   "ms": 430
+  },
+  "shed.": {
+   "file": "656c93c9e5e2e8ec.m4a?v=8ed2f551",
+   "ms": 430
+  },
+  "sheep": {
+   "file": "1186cacbd0025340.m4a?v=27e0b0c1",
+   "ms": 465
+  },
+  "sheepish": {
+   "file": "3bdf7bf88853341a.m4a?v=7beec6e7",
+   "ms": 637
+  },
+  "shell": {
+   "file": "8873f6690297fce4.m4a?v=2bfd7e1b",
+   "ms": 430
+  },
+  "shh": {
+   "file": "phonemes/sh.placeholder.m4a?v=47d41afd",
+   "ms": 196,
+   "precache": true,
+   "placeholder": true
+  },
+  "shine": {
+   "file": "69f25b3b104631dc.m4a?v=a59e74b3",
+   "ms": 534
+  },
+  "shiny": {
+   "file": "32773fc61a04d0c1.m4a?v=91963ef2",
+   "ms": 579
+  },
+  "ship": {
+   "file": "3306feae8c306212.m4a?v=0055420e",
+   "ms": 383
+  },
+  "ship.": {
+   "file": "fffc779eaaea69ca.m4a?v=c748f014",
+   "ms": 383
+  },
+  "shipment": {
+   "file": "f69f8440ef96b583.m4a?v=901713ef",
+   "ms": 567
+  },
+  "shirt": {
+   "file": "450a7db64b0de23b.m4a?v=b62de9da",
+   "ms": 441
+  },
+  "shook": {
+   "file": "22f82a17e9b67f56.m4a?v=0d1a4dcd",
+   "ms": 430
+  },
+  "shop": {
+   "file": "18b24ffc7370e66d.m4a?v=3f9c9e44",
+   "ms": 465
+  },
+  "shopping": {
+   "file": "6cee23d6403f29ca.m4a?v=6c89b38d",
+   "ms": 602
+  },
+  "shore": {
+   "file": "ee7902da2efec364.m4a?v=eb968884",
+   "ms": 418
+  },
+  "short": {
+   "file": "f1f7d55efb2b57b6.m4a?v=2ea9f6d7",
+   "ms": 499
+  },
+  "should": {
+   "file": "f8b0ceb39b415ab1.m4a?v=1e9ef941",
+   "ms": 395
+  },
+  "shove": {
+   "file": "a6be5577662b49cf.m4a?v=8d4ac47d",
+   "ms": 441
+  },
+  "show": {
+   "file": "87d8004efa76ed66.m4a?v=ff4f09aa",
+   "ms": 476
+  },
+  "shrink": {
+   "file": "8cb2415324b86652.m4a?v=5c09e5e7",
+   "ms": 511
+  },
+  "shut": {
+   "file": "ae746e95c20cdf57.m4a?v=12c89732",
+   "ms": 465
+  },
+  "shy": {
+   "file": "030f9b59af4bbf73.m4a?v=bb6c7ecf",
+   "ms": 488
+  },
+  "sift": {
+   "file": "9ee21d05794299ac.m4a?v=95c2c921",
+   "ms": 456,
+   "precache": true
+  },
+  "sign": {
+   "file": "6b89c98ce099390a.m4a?v=d192fa88",
+   "ms": 524
+  },
+  "silent": {
+   "file": "bacfe3f6de036a77.m4a?v=dead9bde",
+   "ms": 595
+  },
+  "silly": {
+   "file": "45a4652b8f4ce239.m4a?v=06f9aba7",
+   "ms": 432
+  },
+  "simple": {
+   "file": "d69358c5b9791072.m4a?v=9b91c403",
+   "ms": 525
+  },
+  "sing": {
+   "file": "844e1904d7f5b231.m4a?v=71f0ffc9",
+   "ms": 420
+  },
+  "singer": {
+   "file": "c8087a2649bfd3ea.m4a?v=5f0bf82c",
+   "ms": 479
+  },
+  "singing": {
+   "file": "209245d6afc9d56f.m4a?v=6eafdb80",
+   "ms": 525
+  },
+  "sink": {
+   "file": "d5d96c12bb8dc47a.m4a?v=37527ee7",
+   "ms": 467
+  },
+  "sip": {
+   "file": "670c834d17ea5496.m4a?v=b7af1837",
+   "ms": 374,
+   "precache": true
+  },
+  "sip.": {
+   "file": "5397fb02eeaa74c6.m4a?v=ae927739",
+   "ms": 374
+  },
+  "sister": {
+   "file": "60fc4cfaf2eb9d73.m4a?v=f4168c8c",
+   "ms": 560
+  },
+  "sit": {
+   "file": "8370fca7758ade6a.m4a?v=bd4b4739",
+   "ms": 385,
+   "precache": true
+  },
+  "sitting": {
+   "file": "67c1cddac9d640f8.m4a?v=f714017e",
+   "ms": 467
+  },
+  "six": {
+   "file": "282f434f9128aa24.m4a?v=9fbe08ad",
+   "ms": 537
+  },
+  "sketch": {
+   "file": "1f75258cf87755b4.m4a?v=03f54694",
+   "ms": 607
+  },
+  "skid": {
+   "file": "e90e214b3749faf4.m4a?v=263f9c09",
+   "ms": 456
+  },
+  "skin": {
+   "file": "1c55f76bc6aaa645.m4a?v=5bd162b0",
+   "ms": 479
+  },
+  "skip": {
+   "file": "9a5efa516a5ea2a9.m4a?v=7e1baf03",
+   "ms": 456
+  },
+  "sky": {
+   "file": "15dea795dea00a8c.m4a?v=d6b4af1e",
+   "ms": 559
+  },
+  "sky.": {
+   "file": "04dbbcfc31586de0.m4a?v=f772da65",
+   "ms": 559
+  },
+  "sleigh": {
+   "file": "f9f81337e4c85327.m4a?v=9de51b0d",
+   "ms": 513
+  },
+  "slept": {
+   "file": "51dfcb8f24341303.m4a?v=ecc3debf",
+   "ms": 572
+  },
+  "slice": {
+   "file": "35b0e60b35e7a2a4.m4a?v=488e657c",
+   "ms": 618
+  },
+  "slip": {
+   "file": "7d4d147d599cf4f6.m4a?v=af378aa4",
+   "ms": 444
+  },
+  "slop": {
+   "file": "9a780a02d3484699.m4a?v=66bcf3ea",
+   "ms": 502
+  },
+  "slowly": {
+   "file": "9b99b017b82686a3.m4a?v=1f177f08",
+   "ms": 549
+  },
+  "smaller": {
+   "file": "6099e468eb4af21c.m4a?v=44202aea",
+   "ms": 594
+  },
+  "smallest": {
+   "file": "4bbbb407b82f5e99.m4a?v=76b907b2",
+   "ms": 699
+  },
+  "smart": {
+   "file": "e83cac19e0556a60.m4a?v=1e2c7bc7",
+   "ms": 537
+  },
+  "smile": {
+   "file": "c75aeeaf633ce58a.m4a?v=bdd05243",
+   "ms": 618
+  },
+  "smiled": {
+   "file": "71653996e46bb099.m4a?v=ef5159f3",
+   "ms": 676
+  },
+  "smudge": {
+   "file": "b40b481dbcee1928.m4a?v=20532971",
+   "ms": 595
+  },
+  "snack": {
+   "file": "e105e9b134396636.m4a?v=f124ee87",
+   "ms": 560
+  },
+  "snail": {
+   "file": "cf5869df24aa0e89.m4a?v=57cae9e7",
+   "ms": 549
+  },
+  "sniff": {
+   "file": "6b75a78610d62da5.m4a?v=529930b1",
+   "ms": 502
+  },
+  "snip": {
+   "file": "00ccbf1c4a6dd6ff.m4a?v=4789eabb",
+   "ms": 456
+  },
+  "snore": {
+   "file": "6838112448aa5fda.m4a?v=8b992907",
+   "ms": 525
+  },
+  "snow": {
+   "file": "a3fa6f137c347269.m4a?v=93cf5696",
+   "ms": 536
+  },
+  "snow.": {
+   "file": "7feaf04d188e017b.m4a?v=2cafe71c",
+   "ms": 536
+  },
+  "snug": {
+   "file": "772e6b3e8e6b88a4.m4a?v=f5352d3d",
+   "ms": 537
+  },
+  "so": {
+   "file": "31c932eb496d394c.m4a?v=5cf04aca",
+   "ms": 479
+  },
+  "sob": {
+   "file": "65a5d5ba8675a6d0.m4a?v=c5fe7882",
+   "ms": 455
+  },
+  "sod": {
+   "file": "5033f16b1b24a3bd.m4a?v=89c5d7ed",
+   "ms": 455
+  },
+  "softly": {
+   "file": "9a38067c4fda70c6.m4a?v=e30f7593",
+   "ms": 618
+  },
+  "softness": {
+   "file": "838b52a919368a7f.m4a?v=ab7f3945",
+   "ms": 734
+  },
+  "some": {
+   "file": "2edf880c3101d024.m4a?v=59469d36",
+   "ms": 513
+  },
+  "song": {
+   "file": "599f172a053c5d0a.m4a?v=06bbac6a",
+   "ms": 501
+  },
+  "song.": {
+   "file": "71788f51b8691127.m4a?v=87a291c2",
+   "ms": 501
+  },
+  "soup": {
+   "file": "a1d62de8bbbe5465.m4a?v=08dd98e5",
+   "ms": 455
+  },
+  "soup.": {
+   "file": "7dfc8c942e19562d.m4a?v=6c684f2e",
+   "ms": 455
+  },
+  "space": {
+   "file": "48816aaed6a8f59e.m4a?v=75e60ab7",
+   "ms": 630
+  },
+  "spat": {
+   "file": "c71cf84efdfab552.m4a?v=76ef971e",
+   "ms": 549,
+   "precache": true
+  },
+  "spear": {
+   "file": "4b1841b41844e03b.m4a?v=2466a3e5",
+   "ms": 502
+  },
+  "spend": {
+   "file": "74c6dee5d1472a74.m4a?v=51614171",
+   "ms": 560
+  },
+  "spin": {
+   "file": "a8a801978f66ab95.m4a?v=0e8d25ed",
+   "ms": 490
+  },
+  "splash": {
+   "file": "48b93147fbc8e803.m4a?v=8b0fc786",
+   "ms": 653
+  },
+  "split": {
+   "file": "f9bc01f9a882cdbf.m4a?v=28b79134",
+   "ms": 525
+  },
+  "spoon": {
+   "file": "1477158aee7d1b21.m4a?v=af52c4ba",
+   "ms": 537
+  },
+  "sport": {
+   "file": "1a1e3608ce422fb4.m4a?v=ccda7f2e",
+   "ms": 572
+  },
+  "spot": {
+   "file": "e66a51c329b4aaea.m4a?v=c6860d37",
+   "ms": 549
+  },
+  "spot.": {
+   "file": "4c4b9061915e45e0.m4a?v=10029916",
+   "ms": 549
+  },
+  "spot?": {
+   "file": "19282c3592187ae4.m4a?v=4d17dca6",
+   "ms": 560
+  },
+  "spread": {
+   "file": "ab0ebe5cb887af03.m4a?v=b747814c",
+   "ms": 525
+  },
+  "sprint": {
+   "file": "ce67e153f751bdbd.m4a?v=eddbaaaf",
+   "ms": 537
+  },
+  "sprout": {
+   "file": "0aaec57b469b8ba7.m4a?v=789130cc",
+   "ms": 572
+  },
+  "spur": {
+   "file": "05b57a22ff3c2474.m4a?v=5da7c5db",
+   "ms": 478
+  },
+  "spy": {
+   "file": "0e5641cb8ab34fb3.m4a?v=0e875ea2",
+   "ms": 559
+  },
+  "square": {
+   "file": "1737a08f9eda0875.m4a?v=679957a5",
+   "ms": 525
+  },
+  "squid": {
+   "file": "5e910bcb10eaaaa6.m4a?v=649687d9",
+   "ms": 490
+  },
+  "squint": {
+   "file": "8c15fb4e03862ece.m4a?v=db037ee8",
+   "ms": 514
+  },
+  "sss": {
+   "file": "phonemes/s.placeholder.m4a?v=0257f044",
+   "ms": 774,
+   "precache": true,
+   "placeholder": true
+  },
+  "stage": {
+   "file": "6e7f3a3720ca0e24.m4a?v=037b2f1f",
+   "ms": 618
+  },
+  "stage.": {
+   "file": "a2a452579bc6f126.m4a?v=cca17c68",
+   "ms": 618
+  },
+  "stairs": {
+   "file": "c203615b57060129.m4a?v=abc6d221",
+   "ms": 607
+  },
+  "stamp": {
+   "file": "104bf0ed90fb7a3a.m4a?v=19c16e39",
+   "ms": 607
+  },
+  "standing": {
+   "file": "65fa300440144589.m4a?v=69b32d1d",
+   "ms": 641
+  },
+  "star": {
+   "file": "4818a78ab851e644.m4a?v=01c0aa1e",
+   "ms": 479
+  },
+  "started": {
+   "file": "f68d820bdef9eccb.m4a?v=f1e0f226",
+   "ms": 537
+  },
+  "statement": {
+   "file": "ea43ddf160b292f1.m4a?v=3b2209d0",
+   "ms": 641
+  },
+  "station": {
+   "file": "79292b463fec86f9.m4a?v=9ce3db58",
+   "ms": 653
+  },
+  "stay": {
+   "file": "de81f20dec5166d8.m4a?v=d7f2c956",
+   "ms": 513
+  },
+  "steak": {
+   "file": "04cdd6db107f4f20.m4a?v=d9262b14",
+   "ms": 560
+  },
+  "step": {
+   "file": "305ec2339a9e729d.m4a?v=3575d511",
+   "ms": 502
+  },
+  "stew": {
+   "file": "7296c55279dd6710.m4a?v=f7b34e80",
+   "ms": 466
+  },
+  "stitch": {
+   "file": "5c3ddd6c35426623.m4a?v=757de92d",
+   "ms": 537
+  },
+  "stomp": {
+   "file": "71c0346ee1d5a8bb.m4a?v=318578c1",
+   "ms": 607
+  },
+  "stomp.": {
+   "file": "95647c3f3b9d9932.m4a?v=0be5fded",
+   "ms": 607
+  },
+  "stone": {
+   "file": "019a548cfb75b90c.m4a?v=ba2d7d38",
+   "ms": 549
+  },
+  "stone.": {
+   "file": "712df533518d2f9e.m4a?v=5fb3f4fb",
+   "ms": 549
+  },
+  "stood": {
+   "file": "f5d322b4dbe3d0b6.m4a?v=098c07dd",
+   "ms": 456
+  },
+  "stop": {
+   "file": "2ea349ee83791019.m4a?v=cc662a60",
+   "ms": 525
+  },
+  "stopped": {
+   "file": "2fd80c33dfe6a349.m4a?v=2bb79256",
+   "ms": 595
+  },
+  "store": {
+   "file": "a63a8ebeaf9d31e9.m4a?v=c55ccf99",
+   "ms": 479
+  },
+  "store.": {
+   "file": "d2b9146b0e9914ff.m4a?v=4e5d28a7",
+   "ms": 479
+  },
+  "storm": {
+   "file": "0c3900d08b6c7cba.m4a?v=88eec0c4",
+   "ms": 583
+  },
+  "stormy": {
+   "file": "390619bf2080446c.m4a?v=636728f3",
+   "ms": 549
+  },
+  "stormy.": {
+   "file": "15971b7767b49e16.m4a?v=d9a8ba86",
+   "ms": 549
+  },
+  "straight": {
+   "file": "5f7163460d209c92.m4a?v=e0717028",
+   "ms": 549
+  },
+  "strap": {
+   "file": "5f99d9aef4d6fddd.m4a?v=25e9ba92",
+   "ms": 572
+  },
+  "string": {
+   "file": "341186edcfec9130.m4a?v=2bb98688",
+   "ms": 560
+  },
+  "strip": {
+   "file": "d69949cc2e45e25a.m4a?v=0d6266c0",
+   "ms": 514
+  },
+  "strum": {
+   "file": "53aad2402a70c0f2.m4a?v=041d0afb",
+   "ms": 595
+  },
+  "strut": {
+   "file": "4e3b21ea56cdff93.m4a?v=ad9c1c0b",
+   "ms": 572
+  },
+  "stuck": {
+   "file": "3fd82df89e61d1b6.m4a?v=89352115",
+   "ms": 549
+  },
+  "student": {
+   "file": "fa863f551c8a7c0d.m4a?v=79e8a62d",
+   "ms": 583
+  },
+  "stuff": {
+   "file": "ea0a7d9d1593bdd8.m4a?v=424e0c37",
+   "ms": 572
+  },
+  "stump": {
+   "file": "eba611d25695da4a.m4a?v=62f8f628",
+   "ms": 607
+  },
+  "stump.": {
+   "file": "b33b4195ae64d779.m4a?v=91224d9e",
+   "ms": 607
+  },
+  "sturdy": {
+   "file": "8f660102e527ed18.m4a?v=7e6c83a8",
+   "ms": 537
+  },
+  "sugar": {
+   "file": "19ef907dcca4f333.m4a?v=d7aa88ef",
+   "ms": 474
+  },
+  "suit": {
+   "file": "ec54aedc35c7498a.m4a?v=ce4a88d8",
+   "ms": 466
+  },
+  "sun": {
+   "file": "502edcc8f0ebe482.m4a?v=b134178f",
+   "ms": 513,
+   "precache": true
+  },
+  "sunny": {
+   "file": "22317a4d35dba353.m4a?v=e05dd08b",
+   "ms": 467
+  },
+  "sunset": {
+   "file": "e43c835d2731f5c8.m4a?v=68f983ee",
+   "ms": 653
+  },
+  "sunset.": {
+   "file": "cd7eb119cd8f1c91.m4a?v=398be49e",
+   "ms": 653
+  },
+  "sure": {
+   "file": "9796877887f1c6f7.m4a?v=da20b32f",
+   "ms": 418
+  },
+  "swam": {
+   "file": "56b93823fe139b0b.m4a?v=e0e5f9da",
+   "ms": 537
+  },
+  "swap": {
+   "file": "6d8c786694b89bf8.m4a?v=cb443c82",
+   "ms": 525
+  },
+  "sweat": {
+   "file": "3cc9c625ced6e00d.m4a?v=4181c34d",
+   "ms": 490
+  },
+  "sweet": {
+   "file": "a9b61db5c03d81fc.m4a?v=93be8d96",
+   "ms": 525
+  },
+  "swim": {
+   "file": "ef2cf58acfd24185.m4a?v=21a96e64",
+   "ms": 467
+  },
+  "swim,": {
+   "file": "605567c103177ec2.m4a?v=9c9db3be",
+   "ms": 467
+  },
+  "swimming": {
+   "file": "9af589631575494d.m4a?v=8d7f3fc7",
+   "ms": 525
+  },
+  "swimming.": {
+   "file": "68c9f57dcc13e1b2.m4a?v=a6fb9ebe",
+   "ms": 525
+  },
+  "swirl": {
+   "file": "82b6872d9af3080b.m4a?v=dad40d18",
+   "ms": 490
+  },
+  "t": {
+   "file": "5e4bc8f8cf205a39.m4a?v=a8c20dbe",
+   "ms": 363,
+   "precache": true
+  },
+  "table": {
+   "file": "4d2b8775ec437e42.m4a?v=274d2c48",
+   "ms": 476
+  },
+  "table.": {
+   "file": "42fc414a65205968.m4a?v=f0c049d9",
+   "ms": 476
+  },
+  "tale.": {
+   "file": "f5d075d66c6d58fb.m4a?v=056a205e",
+   "ms": 432
+  },
+  "talk": {
+   "file": "4b74731a772f4abc.m4a?v=72806fbd",
+   "ms": 444
+  },
+  "tall": {
+   "file": "3e74cf28bf73e82e.m4a?v=71cb5245",
+   "ms": 397
+  },
+  "taller": {
+   "file": "62369e000cdb8638.m4a?v=b1d43826",
+   "ms": 476
+  },
+  "tallest": {
+   "file": "c75596a339da40fd.m4a?v=cb138b4e",
+   "ms": 580
+  },
+  "tam": {
+   "file": "d874e1787a440a5d.m4a?v=c434e0f7",
+   "ms": 444,
+   "precache": true
+  },
+  "tan": {
+   "file": "593851c4b4e2d882.m4a?v=99adfc82",
+   "ms": 444
+  },
+  "tap": {
+   "file": "ed538164632c8cfe.m4a?v=2510b18c",
+   "ms": 421,
+   "precache": true
+  },
+  "tape": {
+   "file": "3b4358e8d0d92fbf.m4a?v=7e92d8d4",
+   "ms": 432
+  },
+  "tat": {
+   "file": "1a84a821ff5b1fc1.m4a?v=8f5541a8",
+   "ms": 421,
+   "precache": true
+  },
+  "taught": {
+   "file": "cddc381635211eff.m4a?v=27472a96",
+   "ms": 421
+  },
+  "tax": {
+   "file": "1388cdfc1c4685d4.m4a?v=ce8ffa54",
+   "ms": 560
+  },
+  "teacher": {
+   "file": "717c1c37c8e984fe.m4a?v=ee6f65b9",
+   "ms": 499
+  },
+  "teachers": {
+   "file": "8917725ab026f718.m4a?v=f04529bd",
+   "ms": 627
+  },
+  "ten": {
+   "file": "cd1d855e86bf7766.m4a?v=ea8cf669",
+   "ms": 421
+  },
+  "tension": {
+   "file": "1d449b3119a8282a.m4a?v=9c1b6cba",
+   "ms": 580
+  },
+  "tent.": {
+   "file": "04ae88e07adf3667.m4a?v=6e8b9ae9",
+   "ms": 421
+  },
+  "term": {
+   "file": "8b57098ccf1dc422.m4a?v=63b3558b",
+   "ms": 421
+  },
+  "terrible": {
+   "file": "442162e3a16442af.m4a?v=594e0f49",
+   "ms": 557
+  },
+  "than": {
+   "file": "05f79d568d9c2c62.m4a?v=b9b3289a",
+   "ms": 416
+  },
+  "thank": {
+   "file": "8752d601172cecf3.m4a?v=181fa798",
+   "ms": 502
+  },
+  "thankful": {
+   "file": "02b471c8846fc609.m4a?v=bcaa82af",
+   "ms": 640
+  },
+  "that": {
+   "file": "fef9f01eaa8abd9b.m4a?v=b60a5122",
+   "ms": 393
+  },
+  "the": {
+   "file": "bfd7f03d97b9abdd.m4a?v=d9464afa",
+   "ms": 378,
+   "precache": true
+  },
+  "their": {
+   "file": "923b6ea428eff29a.m4a?v=e2001ecd",
+   "ms": 335
+  },
+  "them": {
+   "file": "44e77ac5b375892c.m4a?v=04eafae6",
+   "ms": 393
+  },
+  "them.": {
+   "file": "33fe9fa01b9a029a.m4a?v=9dbf65cb",
+   "ms": 393
+  },
+  "theme": {
+   "file": "334345aeb3b94a01.m4a?v=e861b565",
+   "ms": 444
+  },
+  "then": {
+   "file": "a8babfeaef4dfa7a.m4a?v=ea80b42a",
+   "ms": 393
+  },
+  "there": {
+   "file": "75e5ffbf7aaa3ec0.m4a?v=34ac3e74",
+   "ms": 335
+  },
+  "these": {
+   "file": "e2381e34165dc62b.m4a?v=3c39f91c",
+   "ms": 442
+  },
+  "they": {
+   "file": "cb7a25e9e61aacce.m4a?v=8eeb471c",
+   "ms": 384
+  },
+  "thhh": {
+   "file": "phonemes/th_unvoiced.placeholder.m4a?v=7af0eee2",
+   "ms": 1219,
+   "precache": true,
+   "placeholder": true
+  },
+  "thick": {
+   "file": "d14a1e7dc0647ac5.m4a?v=f685bea0",
+   "ms": 363
+  },
+  "thin": {
+   "file": "14ce887106b2a26e.m4a?v=61aa10d4",
+   "ms": 363
+  },
+  "think": {
+   "file": "bb25c43b98c1e7e3.m4a?v=5f6df4f9",
+   "ms": 409
+  },
+  "thinking": {
+   "file": "3d0e65b4f5f51873.m4a?v=b06931ca",
+   "ms": 594
+  },
+  "thinner": {
+   "file": "6e388a844b801952.m4a?v=57242ed5",
+   "ms": 431
+  },
+  "thirsty": {
+   "file": "bb5c923940e931ce.m4a?v=c6c2ddf6",
+   "ms": 582
+  },
+  "this": {
+   "file": "07650b972cc6e37b.m4a?v=eb5b294a",
+   "ms": 381
+  },
+  "those": {
+   "file": "f45c6f13f7472433.m4a?v=75635603",
+   "ms": 440
+  },
+  "though": {
+   "file": "161cce945e4becd6.m4a?v=2ad5ed5a",
+   "ms": 396
+  },
+  "thought": {
+   "file": "5154592ac799e6ba.m4a?v=ffeaf90d",
+   "ms": 421
+  },
+  "through": {
+   "file": "66f4e3978ffed752.m4a?v=379c47b5",
+   "ms": 444
+  },
+  "throw": {
+   "file": "aec48d51f29a80bf.m4a?v=06feefd3",
+   "ms": 548
+  },
+  "thumb": {
+   "file": "3f500c59db27dd0d.m4a?v=585c8f67",
+   "ms": 479
+  },
+  "thumb.": {
+   "file": "474c92e19c8ec8a9.m4a?v=e471212a",
+   "ms": 479
+  },
+  "thump": {
+   "file": "ad5bb349f711b977.m4a?v=b58a843a",
+   "ms": 502
+  },
+  "tie": {
+   "file": "748d0741501eee12.m4a?v=a4cf6f22",
+   "ms": 444
+  },
+  "time": {
+   "file": "f628a9046502d226.m4a?v=baa24171",
+   "ms": 490
+  },
+  "tin": {
+   "file": "1dbed74cbc469887.m4a?v=2b6b5115",
+   "ms": 363
+  },
+  "tip": {
+   "file": "d367d3be236cb9a0.m4a?v=352783cd",
+   "ms": 339,
+   "precache": true
+  },
+  "to": {
+   "file": "1f4b85917d29f588.m4a?v=e85a26fa",
+   "ms": 363,
+   "precache": true
+  },
+  "toe": {
+   "file": "2a178f7fca5ba5ea.m4a?v=94c158f6",
+   "ms": 432
+  },
+  "took": {
+   "file": "3409a213664ac346.m4a?v=9191d3c4",
+   "ms": 386
+  },
+  "top": {
+   "file": "7f11f4ac5f5d43be.m4a?v=62357eb9",
+   "ms": 421
+  },
+  "tops": {
+   "file": "7ffdb8f40b51cd23.m4a?v=f0525441",
+   "ms": 560
+  },
+  "town": {
+   "file": "1d702b609eaa4324.m4a?v=ad42f916",
+   "ms": 444
+  },
+  "town.": {
+   "file": "d0ab39a7ffc4af1c.m4a?v=ecb70590",
+   "ms": 444
+  },
+  "toy": {
+   "file": "932dcf8b8ed29286.m4a?v=97fdb352",
+   "ms": 456
+  },
+  "train": {
+   "file": "e81004f1514b1f74.m4a?v=c99461bf",
+   "ms": 445
+  },
+  "trap": {
+   "file": "4aca23e6596ca8a7.m4a?v=e0661ea0",
+   "ms": 445
+  },
+  "tray": {
+   "file": "7827ab2319b585d4.m4a?v=fdbfd9f9",
+   "ms": 468
+  },
+  "treatment": {
+   "file": "993085876a1390ca.m4a?v=f71aa9c6",
+   "ms": 546
+  },
+  "tree": {
+   "file": "92d6919604b4fe67.m4a?v=122cdcc4",
+   "ms": 363
+  },
+  "triangle": {
+   "file": "02aecb41a106e91f.m4a?v=e92897a9",
+   "ms": 674
+  },
+  "triangle.": {
+   "file": "466310ba711543cb.m4a?v=fdeee49d",
+   "ms": 674
+  },
+  "tricycle": {
+   "file": "30993dcc20369813.m4a?v=c5cc7da4",
+   "ms": 685
+  },
+  "tried": {
+   "file": "4556fd958638140d.m4a?v=9a926e7c",
+   "ms": 479
+  },
+  "trio": {
+   "file": "e9c8de254710bb7e.m4a?v=673bd4db",
+   "ms": 511
+  },
+  "troll": {
+   "file": "d4a138662312cb67.m4a?v=eb468cd3",
+   "ms": 445
+  },
+  "trot": {
+   "file": "5b6857b541d8d030.m4a?v=96c2f161",
+   "ms": 456
+  },
+  "true": {
+   "file": "d013717d04587ff6.m4a?v=c80e825c",
+   "ms": 375
+  },
+  "trunk": {
+   "file": "72943d664c5cfe15.m4a?v=2556072d",
+   "ms": 503
+  },
+  "trunk.": {
+   "file": "a1ea866b38808bc7.m4a?v=a44f0671",
+   "ms": 503
+  },
+  "trust": {
+   "file": "2e859322541c01b0.m4a?v=edcbf8f5",
+   "ms": 561
+  },
+  "try": {
+   "file": "7f5d9a84012fb8a7.m4a?v=ac5403f5",
+   "ms": 503
+  },
+  "tub": {
+   "file": "549cfe594cc5d23c.m4a?v=5522b48a",
+   "ms": 409
+  },
+  "tub.": {
+   "file": "26db056f2a67b6f0.m4a?v=44f9041f",
+   "ms": 409
+  },
+  "tubs": {
+   "file": "03703186e7f51894.m4a?v=6cdf58d9",
+   "ms": 560
+  },
+  "tuh": {
+   "file": "phonemes/t.placeholder.m4a?v=cc13200e",
+   "ms": 432,
+   "precache": true,
+   "placeholder": true
+  },
+  "tune": {
+   "file": "707c742172b2a608.m4a?v=cfbba540",
+   "ms": 421
+  },
+  "tune.": {
+   "file": "c188b86ce8effad3.m4a?v=39a2a861",
+   "ms": 421
+  },
+  "turn": {
+   "file": "a4ca55b8a3fdfc0e.m4a?v=1526e6f0",
+   "ms": 421
+  },
+  "turned": {
+   "file": "98f490ffebeec0bb.m4a?v=30669d75",
+   "ms": 433
+  },
+  "twig": {
+   "file": "9b6fe8201ea457ad.m4a?v=585ba3eb",
+   "ms": 363
+  },
+  "twig.": {
+   "file": "821955c14224cc98.m4a?v=aca552c5",
+   "ms": 363
+  },
+  "twin": {
+   "file": "f21f79c0d74f51e2.m4a?v=2e30499d",
+   "ms": 397
+  },
+  "two": {
+   "file": "a0244c9522033595.m4a?v=49f6c24c",
+   "ms": 363
+  },
+  "u": {
+   "file": "686351f82c415841.m4a?v=857c6b94",
+   "ms": 318
+  },
+  "unbreakable": {
+   "file": "83f55f05d4876cff.m4a?v=b60230fd",
+   "ms": 762
+  },
+  "uncomfortable": {
+   "file": "5c790859b70e5af8.m4a?v=3e782d58",
+   "ms": 809
+  },
+  "under": {
+   "file": "b996e59628570f6a.m4a?v=eb11a2c4",
+   "ms": 424
+  },
+  "unhelpful": {
+   "file": "06412573be65cd34.m4a?v=afee8305",
+   "ms": 762
+  },
+  "unicorn": {
+   "file": "d4ed2d76eb5d168d.m4a?v=7af1380c",
+   "ms": 736
+  },
+  "unicycle": {
+   "file": "5e8123cffa64b6aa.m4a?v=c5db2113",
+   "ms": 817
+  },
+  "uniform": {
+   "file": "ad31166b635e02dc.m4a?v=a237e7f4",
+   "ms": 759
+  },
+  "unkind": {
+   "file": "34f1666759789b70.m4a?v=2d526612",
+   "ms": 658
+  },
+  "unkindly": {
+   "file": "51c7e1ec76f52b14.m4a?v=287c0bda",
+   "ms": 704
+  },
+  "unlock": {
+   "file": "9f1fa9d6504d6ba5.m4a?v=dce3086f",
+   "ms": 554
+  },
+  "unpack": {
+   "file": "f2065386d01a99ca.m4a?v=1909b31f",
+   "ms": 589
+  },
+  "unplug": {
+   "file": "c20f6077b8c7a3c1.m4a?v=99d00b22",
+   "ms": 589
+  },
+  "unsafe": {
+   "file": "bff6248ce0483a33.m4a?v=af41fbe8",
+   "ms": 658
+  },
+  "untie": {
+   "file": "d2b382962312a862.m4a?v=c5ccb505",
+   "ms": 612
+  },
+  "untruthful": {
+   "file": "9caabba2b354eb8b.m4a?v=29462e02",
+   "ms": 797
+  },
+  "unwrap": {
+   "file": "87b61bd8556dc463.m4a?v=e9a3b786",
+   "ms": 531
+  },
+  "unzip": {
+   "file": "a84564257febe13d.m4a?v=eda1160f",
+   "ms": 496
+  },
+  "up": {
+   "file": "1ccd8c5d4f094a3e.m4a?v=b1bae804",
+   "ms": 286
+  },
+  "up.": {
+   "file": "d03afc5b7bdd7e3d.m4a?v=57c4fc1b",
+   "ms": 286
+  },
+  "upset": {
+   "file": "73fd9c397a311d63.m4a?v=40ac5f71",
+   "ms": 552
+  },
+  "use": {
+   "file": "127fbd4aaf864faf.m4a?v=a7c21dd2",
+   "ms": 504
+  },
+  "useful": {
+   "file": "6ded3bcfbd13acef.m4a?v=7b4392bd",
+   "ms": 550
+  },
+  "v": {
+   "file": "c5d257eaeba646ad.m4a?v=38487875",
+   "ms": 341
+  },
+  "van": {
+   "file": "49a4476d281aa835.m4a?v=36d25ee8",
+   "ms": 434
+  },
+  "van.": {
+   "file": "505c527076445660.m4a?v=e99bd858",
+   "ms": 434
+  },
+  "vat": {
+   "file": "7f9af1bd5bcde9b1.m4a?v=196961ed",
+   "ms": 399
+  },
+  "vein": {
+   "file": "cb9668205c688048.m4a?v=b2dd9a11",
+   "ms": 434
+  },
+  "velvet": {
+   "file": "ff06bcabff9c893a.m4a?v=d0a82711",
+   "ms": 503
+  },
+  "very": {
+   "file": "cfbbfdbf6f729b08.m4a?v=41caefff",
+   "ms": 422
+  },
+  "vest": {
+   "file": "67572f0b020bdb73.m4a?v=cdf8d955",
+   "ms": 481
+  },
+  "vet": {
+   "file": "1fcfc7c81b9eda1c.m4a?v=00c0453e",
+   "ms": 376
+  },
+  "vim": {
+   "file": "88861c4f5fdea1ab.m4a?v=bf617123",
+   "ms": 341
+  },
+  "visible": {
+   "file": "b32f6b6b90e39d96.m4a?v=007af6ec",
+   "ms": 538
+  },
+  "vision": {
+   "file": "2feacfbcd2e8cdb9.m4a?v=20cc04ef",
+   "ms": 457
+  },
+  "visitor": {
+   "file": "0a2321d1ce71d53e.m4a?v=b02631d5",
+   "ms": 527
+  },
+  "voice": {
+   "file": "be87959a363d3d55.m4a?v=314ccb95",
+   "ms": 469
+  },
+  "vvv": {
+   "file": "phonemes/v.placeholder.m4a?v=ec403aa3",
+   "ms": 701,
+   "precache": true,
+   "placeholder": true
+  },
+  "w": {
+   "file": "4eee60e28aff0f36.m4a?v=50c741ab",
+   "ms": 517
+  },
+  "wag": {
+   "file": "498d8ff75c00a302.m4a?v=7af8cb78",
+   "ms": 420
+  },
+  "wage": {
+   "file": "a428a78784d2da37.m4a?v=2f9de1ed",
+   "ms": 513
+  },
+  "walk": {
+   "file": "897caf67bea08228.m4a?v=f1ceb9e4",
+   "ms": 444
+  },
+  "wall": {
+   "file": "3cb66617c423978d.m4a?v=569d0002",
+   "ms": 409
+  },
+  "want": {
+   "file": "259ec2580e9ab2c1.m4a?v=b1e5a203",
+   "ms": 444
+  },
+  "was": {
+   "file": "8de9e93aaeddb173.m4a?v=44aa5e40",
+   "ms": 478
+  },
+  "wash": {
+   "file": "a7744416b4e0e905.m4a?v=430c6dfb",
+   "ms": 502
+  },
+  "washable": {
+   "file": "020fdc0ca5cef7ed.m4a?v=38f36180",
+   "ms": 606
+  },
+  "washable.": {
+   "file": "184eed6997ce2557.m4a?v=bb18759c",
+   "ms": 606
+  },
+  "watch": {
+   "file": "ab7dac429cb2638e.m4a?v=219394d2",
+   "ms": 513
+  },
+  "water": {
+   "file": "16b10845d4935b38.m4a?v=05672582",
+   "ms": 420
+  },
+  "wax": {
+   "file": "648290cc0778d8fc.m4a?v=3a6eea1a",
+   "ms": 571
+  },
+  "wax.": {
+   "file": "f3d1fe5aeba9f4e4.m4a?v=59fcc717",
+   "ms": 571
+  },
+  "we": {
+   "file": "ad25a456e283c442.m4a?v=7dc4f5f8",
+   "ms": 362
+  },
+  "wear": {
+   "file": "4990c8d212a9d9ad.m4a?v=9e245cbf",
+   "ms": 374
+  },
+  "web": {
+   "file": "55e5ee389e65dbc6.m4a?v=9c80ac0d",
+   "ms": 385
+  },
+  "wedge": {
+   "file": "a68e5f758597bc50.m4a?v=681d084c",
+   "ms": 467
+  },
+  "weigh": {
+   "file": "19f1ca4c332d465b.m4a?v=95abe1ac",
+   "ms": 420
+  },
+  "went": {
+   "file": "9f5279c6047d96c5.m4a?v=144918a7",
+   "ms": 420
+  },
+  "were": {
+   "file": "0f3c79ac342fc11e.m4a?v=5c0217a5",
+   "ms": 362
+  },
+  "wet": {
+   "file": "b75e0a41e6ab61ce.m4a?v=9ca3e2e7",
+   "ms": 397
+  },
+  "wettest": {
+   "file": "7469930158533fc1.m4a?v=fe9d11c3",
+   "ms": 548
+  },
+  "what": {
+   "file": "8dfa15770edad179.m4a?v=b189d6e3",
+   "ms": 397
+  },
+  "when": {
+   "file": "1d20fbed052fc709.m4a?v=69aedf81",
+   "ms": 420
+  },
+  "where": {
+   "file": "732edf99005941b1.m4a?v=23f94a06",
+   "ms": 374
+  },
+  "which": {
+   "file": "c6e3591f7f389d87.m4a?v=ff2210de",
+   "ms": 432
+  },
+  "whip": {
+   "file": "8038cf4b6d0a56db.m4a?v=b15b6f5a",
+   "ms": 339
+  },
+  "whisk": {
+   "file": "af9bc2cbb476b981.m4a?v=802ceb9a",
+   "ms": 432
+  },
+  "white": {
+   "file": "ea698b6a45465422.m4a?v=8badeb70",
+   "ms": 409
+  },
+  "who": {
+   "file": "dad5c7c74b0b2a08.m4a?v=47d2dd1d",
+   "ms": 389
+  },
+  "whole": {
+   "file": "7fd01d25ec32bcd7.m4a?v=25da5808",
+   "ms": 366
+  },
+  "why": {
+   "file": "d41e8a1784c5098a.m4a?v=672c0d9b",
+   "ms": 455
+  },
+  "wig": {
+   "file": "592c9d5829b90329.m4a?v=d0dff851",
+   "ms": 327
+  },
+  "wild": {
+   "file": "6db0c2ae75ea7fa0.m4a?v=adb6842f",
+   "ms": 583
+  },
+  "will": {
+   "file": "a89cd77b1c97c0bc.m4a?v=82597b7a",
+   "ms": 351
+  },
+  "win": {
+   "file": "f9ff5fe507870464.m4a?v=1ffa8caa",
+   "ms": 362
+  },
+  "wind": {
+   "file": "6a4467d7dc8784aa.m4a?v=ed9ea002",
+   "ms": 374
+  },
+  "windy": {
+   "file": "b7c99da36a1dde2f.m4a?v=116f886e",
+   "ms": 443
+  },
+  "wishes": {
+   "file": "3ff96f0753e93ff3.m4a?v=968cbb2a",
+   "ms": 525
+  },
+  "with": {
+   "file": "f0b75163b3c08bf9.m4a?v=c68aa596",
+   "ms": 327
+  },
+  "women": {
+   "file": "115dc739e042624f.m4a?v=6c281a61",
+   "ms": 397
+  },
+  "wood": {
+   "file": "da7534186c17d597.m4a?v=2a5465fb",
+   "ms": 362
+  },
+  "wood.": {
+   "file": "7a89b2c8a91a19e5.m4a?v=05462d0b",
+   "ms": 362
+  },
+  "word": {
+   "file": "83ecee9a51196566.m4a?v=154c8bd5",
+   "ms": 385,
+   "precache": true
+  },
+  "work": {
+   "file": "1407a26da63c74d9.m4a?v=b2ec5183",
+   "ms": 409
+  },
+  "world": {
+   "file": "5b1881d77f2825f5.m4a?v=a940daf3",
+   "ms": 444
+  },
+  "worm": {
+   "file": "cb009a1b17786bba.m4a?v=8e11f98b",
+   "ms": 420
+  },
+  "worst": {
+   "file": "4df64e1db7accd57.m4a?v=a35ae163",
+   "ms": 502
+  },
+  "worth": {
+   "file": "e3b5dedab0feccd3.m4a?v=934da8c1",
+   "ms": 432
+  },
+  "would": {
+   "file": "65d29edc495ae0a8.m4a?v=9e0c0413",
+   "ms": 362
+  },
+  "wrap": {
+   "file": "d77578aa82440c84.m4a?v=21483ceb",
+   "ms": 390
+  },
+  "wrist": {
+   "file": "0b87e0e473b2e764.m4a?v=1eaab840",
+   "ms": 448
+  },
+  "write": {
+   "file": "712496eb98c40e6f.m4a?v=5e830027",
+   "ms": 402
+  },
+  "x": {
+   "file": "f318ea93182500e1.m4a?v=0fd96997",
+   "ms": 438
+  },
+  "y": {
+   "file": "16f3666439f29110.m4a?v=66c0afa2",
+   "ms": 455
+  },
+  "yak": {
+   "file": "d172005419b2258e.m4a?v=b63ebe16",
+   "ms": 469
+  },
+  "yap": {
+   "file": "da6e0df67ef8c25d.m4a?v=323c389a",
+   "ms": 434
+  },
+  "yard": {
+   "file": "6e8463306496acdc.m4a?v=7308d8dc",
+   "ms": 457
+  },
+  "year": {
+   "file": "99f89d36f9f641e1.m4a?v=91539cc6",
+   "ms": 399
+  },
+  "yell": {
+   "file": "e8769482c6687b21.m4a?v=c1a90663",
+   "ms": 411
+  },
+  "yelp": {
+   "file": "a08b733a419186f7.m4a?v=59344a97",
+   "ms": 469
+  },
+  "yelp!": {
+   "file": "83953df6897ab57e.m4a?v=3f7c4e26",
+   "ms": 469
+  },
+  "yes": {
+   "file": "4ed9f3bad3b78060.m4a?v=7adeef78",
+   "ms": 481
+  },
+  "yet": {
+   "file": "d7a2a8163933552d.m4a?v=86c48ed5",
+   "ms": 411
+  },
+  "yip": {
+   "file": "294268bca19bb32c.m4a?v=e00c621a",
+   "ms": 364
+  },
+  "you": {
+   "file": "92c0eeacc6cad17e.m4a?v=e5ee4b0d",
+   "ms": 318
+  },
+  "your": {
+   "file": "891447e683baae9b.m4a?v=488368b6",
+   "ms": 399
+  },
+  "yuh": {
+   "file": "phonemes/y.placeholder.m4a?v=e77c05fe",
+   "ms": 457,
+   "precache": true,
+   "placeholder": true
+  },
+  "yum": {
+   "file": "02ee4ebd79322f30.m4a?v=c50c8fd3",
+   "ms": 434
+  },
+  "z": {
+   "file": "5156973931da7402.m4a?v=f8788fbd",
+   "ms": 414
+  },
+  "zag": {
+   "file": "4006d274dafb62c7.m4a?v=2a1dd95c",
+   "ms": 460
+  },
+  "zap": {
+   "file": "b40f14bb3c82d335.m4a?v=7e287765",
+   "ms": 460
+  },
+  "zest": {
+   "file": "0b48ea5d7647756a.m4a?v=a56dadbb",
+   "ms": 553
+  },
+  "zig": {
+   "file": "b29ab347bfc9cee1.m4a?v=b074d59d",
+   "ms": 379
+  },
+  "zigzag": {
+   "file": "9e22468863395299.m4a?v=815e4f78",
+   "ms": 646
+  },
+  "zip": {
+   "file": "d9e9641e5c67ec11.m4a?v=bfc49ebf",
+   "ms": 379
+  },
+  "zoo": {
+   "file": "8f314df1eb766f57.m4a?v=e647c6a0",
+   "ms": 460
+  },
+  "zoo.": {
+   "file": "6b5094f2d1d2f240.m4a?v=268e67fa",
+   "ms": 460
+  },
+  "zzz": {
+   "file": "phonemes/z.placeholder.m4a?v=c61479b7",
+   "ms": 181,
+   "precache": true,
+   "placeholder": true
+  }
+ }
+}

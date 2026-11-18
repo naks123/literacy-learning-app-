@@ -30,6 +30,19 @@ export interface UFLILesson {
   conceptKind: ConceptKind;
   soundOnly: boolean;
   exampleWords: string[];
+  /** Canonical phoneme ids of each focus grapheme's main sound, in order (src/lib/curriculum/phonemes.ts). */
+  phonemeIds?: string[];
+  /** decodableWords minus denied and non-kid words; names stay capitalized. */
+  kidWords?: string[];
+  intro?: LessonIntro;
+}
+
+export interface LessonIntro {
+  kind: "newSound" | "review" | "rule";
+  show: string; // printed big ("sh", "a‿e", "-ing"); never "_"
+  phonemeIds: string[]; // canonical ids, spoken as clips
+  keyword: string | null; // spoken AFTER the sound, never inside it
+  kidLine: string; // copy rules; required for review/rule lessons
 }
 
 export interface AvatarTier {
@@ -53,15 +66,21 @@ export interface HeartWord {
   word: string;
   lessonIntroduced: number;
   regularPhonemes: string;
+  /** Kid-safe notation of the tricky part, main grapheme first ("e → /ŭ/"). Teacher notes live in teacherNote. */
   irregularPhoneme: string;
   irregularGraphemes: string[];
   heartStartIndex: number;
   becomesDecodableAt: number | "Never";
+  /** Teacher-facing. May hold notation and planning notes ("decodable after L89"). */
   visualCue: string;
   practiceSentence: string;
   avatarLevel: number;
   // derived: 0-based [start, end) spans for every irregular grapheme, primary first
   heartSpans: [number, number][];
+  /** Kid-facing tip, plain words (no slashes or arrows): "In the, the e says uh." */
+  kidTip: string;
+  /** Teacher-only: the sheet's full note plus any scheduling note. Never shown or spoken to kids. */
+  teacherNote: string;
 }
 
 export interface Tile {
@@ -70,8 +89,17 @@ export interface Tile {
   linkId?: number; // VCe split digraph link
 }
 
-export interface SoundRound { correct: string; distractors: string[]; phoneme: string }
-export interface BlendRound { target: string; distractors: string[] }
+/** `alsoCorrect`: other options that also say `phoneme`. The generator never offers same-sound
+ * distractors, so it is empty today; consumers must still accept anything listed here. */
+export interface SoundRound { correct: string; distractors: string[]; phoneme: string; alsoCorrect: string[] }
+/** phonemes: canonical ids of the target's sounds, for "sounds only" blending. pictured: every option has its own distinct picture. */
+export interface BlendRound { target: string; distractors: string[]; phonemes?: string[]; pictured?: boolean }
+/** See a word, sound it out, show you understood. */
+export interface ReadRound {
+  word: string; tiles: Tile[];
+  mode: "picture" | "listen"; // picture: pick among `choices`; listen: which of 2 spoken words matches
+  choices: string[]; // includes word; picture: 3 taught pictured words; listen: [word, minimal-pair foil]
+}
 export interface BuildWord { word: string; tiles: Tile[]; tilePool: string[] }
 export interface PictureTapRound { prompt: string; matches: string[]; nonMatches: string[] }
 
@@ -84,7 +112,7 @@ export interface LessonGame {
   targetPhoneme: string;
   activityType: ActivityType;
   heartWords: string[];
-  game1Audio: { soundRounds: SoundRound[]; blendRounds: BlendRound[] };
+  game1Audio: { soundRounds: SoundRound[]; blendRounds: BlendRound[]; readRounds?: ReadRound[] };
   game2TraceBuild: { traceLetters: string[]; buildWords: BuildWord[] };
   game3Bubbles:
     | { kind: "sentence"; sentence: string; tokens: string[]; distractorTokens: string[]; heartWordsPresent: string[] }

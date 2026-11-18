@@ -1,0 +1,9 @@
+{
+ "_note": "Never shown or spoken to kids. Words match whole tokens plus simple endings (s, es, ed, ing, er, est, y, ly, with a doubled last letter). Checked by scripts/build-curriculum.ts, data:validate and tests/curriculumContent.test.ts.",
+ "words": [
+  "kidnap", "sass", "fat", "slap", "jab", "spit", "witch", "whack", "fight", "fought", "explosion", "explode",
+  "selfish", "foolish", "childish", "stupid", "dumb", "ugly", "idiot", "hate", "kill", "dead", "die", "blood",
+  "gun", "shoot", "bomb", "stab", "punch", "knife", "weapon"
+ ],
+ "pictures": ["🧨", "🔪", "🪓", "🗡️", "⚔️", "🔫", "💣", "🩸", "💀", "☠️", "🪦", "⚰️", "👹", "👺", "🧟", "🪤"]
+}

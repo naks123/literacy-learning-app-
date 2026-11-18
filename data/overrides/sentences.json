@@ -1,0 +1,18 @@
+{
+ "_note": "Practice sentence fixes and decodability exceptions, keyed by lesson number, each with a reason. 'sentence' replaces the sheet text. 'allow' lists words data:validate may accept although the lesson cannot decode them yet.",
+ "1": {
+  "sentence": "Sound practice: apple, ant, alligator.",
+  "reason": "Sheet text had slashes, an em dash and ax (a sharp tool). Lesson 1 is sound only: its sentence is never read by the child, so it need not be decodable.",
+  "allow": [
+   "sound",
+   "practice",
+   "apple",
+   "ant",
+   "alligator"
+  ]
+ },
+ "122": {
+  "sentence": "The sheepish elf had a reddish cap.",
+  "reason": "selfish is on the denylist."
+ }
+}

@@ -1,19 +1,19 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Animated, Easing, View, type GestureResponderEvent, type ViewStyle } from "react-native";
 import Svg, { Circle, Line, Path, Polygon, Text as SvgText } from "react-native-svg";
-import { phonemeText, say, sfx } from "../lib/audio/audio";
+import { phonemeItem, sfx, speak } from "./games/audio";
+import { useCalm } from "./games/calm";
 import { pipLine } from "../lib/copy/pip";
 import { DEFAULT_PHONEMES } from "../lib/curriculum/phonemes";
 import { advance, smoothPath, STROKES, toleranceFor, type Pt } from "../lib/curriculum/strokes";
-import { useProfiles, type Skill } from "../store/profiles";
-import { useSettings } from "../store/settings";
 import { ink, role, surface } from "../theme/tokens";
 import { celebrate, useBounce } from "./feedback";
-import { BigButton, Confetti, ContinueButton, Sparkles, styles, useScale, type PipMood } from "./kit";
+import { BigButton, Confetti, ContinueButton, Sparkles, styles, useScale } from "./kit";
+import type { Talk } from "./games/shared";
 
 // Kept in its own file so tracing can change without touching the other games.
-type Talk = (line: string, mood?: PipMood, speech?: (string | { text: string; pauseMs?: number })[]) => void;
-const record = (skill: Skill, firstTry: boolean) => useProfiles.getState().recordItem(skill, firstTry);
+// "Done" (the arrow) appears only once every stroke is traced. First try counts only with no
+// off-path drift and no Clear.
 // Web only: a mouse drag over the stroke labels starts a text selection, which cancels the trace.
 const noSelect = { userSelect: "none", WebkitUserSelect: "none", touchAction: "none" } as unknown as ViewStyle;
 /** Minimum gap between "stay on the path" nudges. */
@@ -70,10 +70,12 @@ function IdleGuide({ pts, B }: { pts: Pt[]; B: number }) {
 }
 
 // ---------- Game 2a: Trace ----------
-export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: string; color: string; talk: Talk; onDone: () => void; ageBand: number | null }) {
+export function Tracer({ letter, phoneme, color, talk, onDone, onResult, ageBand }: {
+  letter: string; phoneme?: string; color: string; talk: Talk; onDone: () => void; onResult?: (firstTry: boolean) => void; ageBand: number | null;
+}) {
   const s = useScale();
   const B = 460 * s;
-  const calm = useSettings((st) => st.calmMode);
+  const calm = useCalm();
   const strokes = STROKES[letter] ?? STROKES.a;
   const tol = toleranceFor(ageBand);
   const [strokeIdx, setStrokeIdx] = useState(0);
@@ -91,16 +93,18 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
   const [wins, setWins] = useState(0);
   const bounce = useBounce(wins);
   const recorded = useRef(false);
+  /** Any off-path drift or a Clear: the trace still finishes, but not as a first try. */
+  const helped = useRef(false);
+  const sound = phonemeItem(phoneme || DEFAULT_PHONEMES[letter] || `/${letter}/`);
   const touchId = useRef<string | number | null>(null);
 
-  const totalPts = strokes.reduce((a, x) => a + x.length, 0);
-  const donePts = strokes.slice(0, strokeIdx).reduce((a, x) => a + x.length, 0) + progress;
-
   useEffect(() => {
-    talk(pipLine("traceStart", { letter }), "pointing");
+    const l = pipLine("traceStart", { letter });
+    talk(l, "pointing", [{ text: l }, { text: pipLine("traceButtons") }]);
   }, [letter]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const reset = () => {
+    if (st.current.strokeIdx > 0 || st.current.progress > 0) helped.current = true;
     st.current = { strokeIdx: 0, progress: 0, off: false, done: false, fresh: false };
     committed.current = []; cur.current = []; lastU.current = null; lastNudge.current = Date.now();
     setStrokeIdx(0); setProgress(0); setInkLines([]); setOff(false); setDone(false); setStarted(false);
@@ -113,10 +117,9 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
     setOff(false);
     setWins((n) => n + 1);
     celebrate("big");
-    if (!recorded.current) { recorded.current = true; record("handwriting", true); }
-    const sound = phonemeText(DEFAULT_PHONEMES[letter] ?? "");
+    if (!recorded.current) { recorded.current = true; onResult?.(!helped.current); }
     const line = pipLine("traceDone", { letter });
-    talk(line, "cheering", sound ? [line, { text: sound, pauseMs: 300 }] : undefined);
+    talk(line, "cheering", [{ text: line }, { ...sound, pauseMs: 300 }]);
   };
 
   const lastU = useRef<Pt | null>(null);
@@ -128,6 +131,7 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
     if (st.current.off === v) return;
     st.current.off = v;
     setOff(v);
+    if (v) helped.current = true;
     if (v && Date.now() - lastNudge.current > NUDGE_MS) {
       lastNudge.current = Date.now();
       talk(pipLine("traceNudge"), "pointing");
@@ -242,9 +246,8 @@ export function Tracer({ letter, color, talk, onDone, ageBand }: { letter: strin
         </View>
       </Animated.View>
       <View style={{ gap: 20 * s }}>
-        <BigButton label="Hear it" icon="volume-high" onPress={() => say(letter, phonemeText(DEFAULT_PHONEMES[letter] ?? ""))} />
+        <BigButton label="Hear it" icon="volume-high" onPress={() => speak(sound)} />
         <BigButton label="Clear" icon="eraser" quiet onPress={reset} />
-        <BigButton label="Done" icon="check-bold" r="success" disabled={!done && donePts / totalPts < 0.6} onPress={finish} />
       </View>
       {done && <Confetti count={14} />}
       {done && <ContinueButton onPress={onDone} />}

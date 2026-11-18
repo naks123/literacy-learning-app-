@@ -12,7 +12,7 @@
   "heartWords": [
    "the"
   ],
-  "practiceSentence": "Sound practice: /ă/ /ă/ — apple, ant, ax.",
+  "practiceSentence": "Sound practice: apple, ant, alligator.",
   "activityType": "Sound Pop",
   "subLessons": [
    "1"
@@ -25,8 +25,21 @@
   "exampleWords": [
    "apple",
    "ant",
-   "ax"
-  ]
+   "alligator"
+  ],
+  "kidWords": [],
+  "phonemeIds": [
+   "/ă/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "a",
+   "phonemeIds": [
+    "/ă/"
+   ],
+   "keyword": "apple",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-002",
@@ -55,7 +68,22 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "am"
+  ],
+  "phonemeIds": [
+   "/m/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "m",
+   "phonemeIds": [
+    "/m/"
+   ],
+   "keyword": "am",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-003",
@@ -68,7 +96,6 @@
   "phoneme": "/s/",
   "decodableWords": [
    "Sam",
-   "sass",
    "mass",
    "am",
    "ma"
@@ -86,7 +113,24 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "Sam",
+   "mass",
+   "am"
+  ],
+  "phonemeIds": [
+   "/s/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "s",
+   "phonemeIds": [
+    "/s/"
+   ],
+   "keyword": "mass",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-004",
@@ -119,7 +163,26 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "at",
+   "mat",
+   "sat",
+   "mast",
+   "Matt"
+  ],
+  "phonemeIds": [
+   "/t/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "t",
+   "phonemeIds": [
+    "/t/"
+   ],
+   "keyword": "at",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-005",
@@ -151,7 +214,23 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "at",
+   "am",
+   "mat",
+   "sat",
+   "Sam",
+   "mast"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "at",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read some short words!"
+  }
  },
  {
   "id": "UFLI-006",
@@ -185,7 +264,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "pat",
+   "map",
+   "tap",
+   "sap",
+   "Pam",
+   "pass",
+   "past",
+   "spat"
+  ],
+  "phonemeIds": [
+   "/p/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "p",
+   "phonemeIds": [
+    "/p/"
+   ],
+   "keyword": "map",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-007",
@@ -197,7 +298,6 @@
   "concept": "f",
   "phoneme": "/f/",
   "decodableWords": [
-   "fat",
    "fast",
    "sat",
    "pat",
@@ -219,7 +319,28 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "fast",
+   "sat",
+   "pat",
+   "tap",
+   "map",
+   "Pam",
+   "past"
+  ],
+  "phonemeIds": [
+   "/f/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "f",
+   "phonemeIds": [
+    "/f/"
+   ],
+   "keyword": "fast",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-008",
@@ -255,7 +376,31 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "it",
+   "sit",
+   "fit",
+   "pit",
+   "tip",
+   "sip",
+   "sift",
+   "mitt",
+   "miss",
+   "fist"
+  ],
+  "phonemeIds": [
+   "/ĭ/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "i",
+   "phonemeIds": [
+    "/ĭ/"
+   ],
+   "keyword": "it",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-009",
@@ -289,7 +434,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "nip",
+   "pin",
+   "tin",
+   "fin",
+   "snip",
+   "spin",
+   "mint",
+   "sniff"
+  ],
+  "phonemeIds": [
+   "/n/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "n",
+   "phonemeIds": [
+    "/n/"
+   ],
+   "keyword": "pin",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-010",
@@ -307,7 +474,6 @@
    "pit",
    "tap",
    "tip",
-   "fat",
    "fit",
    "mat",
    "mitt"
@@ -323,7 +489,26 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "sat",
+   "sit",
+   "pat",
+   "pit",
+   "tap",
+   "tip",
+   "fit",
+   "mat",
+   "mitt"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "sat",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with a and i!"
+  }
  },
  {
   "id": "UFLI-011",
@@ -355,7 +540,25 @@
   "targetGraphemes": [],
   "conceptKind": "rule",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "an",
+   "man",
+   "fan",
+   "pan",
+   "tan",
+   "Pam",
+   "Sam",
+   "Stan"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "rule",
+   "show": "an",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words that end with an and am!"
+  }
  },
  {
   "id": "UFLI-012",
@@ -389,7 +592,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "on",
+   "not",
+   "pot",
+   "top",
+   "mop",
+   "stop",
+   "pop",
+   "spot"
+  ],
+  "phonemeIds": [
+   "/ŏ/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "o",
+   "phonemeIds": [
+    "/ŏ/"
+   ],
+   "keyword": "pot",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-013",
@@ -424,7 +649,28 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "dad",
+   "dot",
+   "dip",
+   "did",
+   "mad",
+   "pad",
+   "pond"
+  ],
+  "phonemeIds": [
+   "/d/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "d",
+   "phonemeIds": [
+    "/d/"
+   ],
+   "keyword": "dad",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-014",
@@ -458,7 +704,28 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "cat",
+   "cap",
+   "cot",
+   "cod",
+   "can",
+   "cast",
+   "camp"
+  ],
+  "phonemeIds": [
+   "/k/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "c",
+   "phonemeIds": [
+    "/k/"
+   ],
+   "keyword": "cat",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-015",
@@ -494,7 +761,30 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "up",
+   "cup",
+   "cut",
+   "nut",
+   "sun",
+   "pup",
+   "mud",
+   "fun",
+   "must"
+  ],
+  "phonemeIds": [
+   "/ŭ/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "u",
+   "phonemeIds": [
+    "/ŭ/"
+   ],
+   "keyword": "cup",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-016",
@@ -529,7 +819,30 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "gas",
+   "got",
+   "dig",
+   "dug",
+   "pig",
+   "fig",
+   "mug",
+   "gum",
+   "snug"
+  ],
+  "phonemeIds": [
+   "/g/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "g",
+   "phonemeIds": [
+    "/g/"
+   ],
+   "keyword": "pig",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-017",
@@ -564,7 +877,30 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "bat",
+   "bib",
+   "bug",
+   "bud",
+   "cab",
+   "tub",
+   "big",
+   "sob",
+   "bus"
+  ],
+  "phonemeIds": [
+   "/b/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "b",
+   "phonemeIds": [
+    "/b/"
+   ],
+   "keyword": "bat",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-018",
@@ -599,7 +935,30 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "bed",
+   "pet",
+   "ten",
+   "net",
+   "fed",
+   "beg",
+   "met",
+   "pen",
+   "step"
+  ],
+  "phonemeIds": [
+   "/ĕ/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "e",
+   "phonemeIds": [
+    "/ĕ/"
+   ],
+   "keyword": "bed",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-019",
@@ -633,7 +992,27 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "bag",
+   "beg",
+   "big",
+   "bog",
+   "bug",
+   "pat",
+   "pet",
+   "pit",
+   "pot",
+   "putt"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "bag",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with all five short vowels!"
+  }
  },
  {
   "id": "UFLI-020",
@@ -667,7 +1046,29 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "cats",
+   "pets",
+   "mops",
+   "cups",
+   "bats",
+   "maps",
+   "pots",
+   "tops"
+  ],
+  "phonemeIds": [
+   "/s/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-s",
+   "phonemeIds": [
+    "/s/"
+   ],
+   "keyword": "cats",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-021",
@@ -702,7 +1103,29 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "dogs",
+   "bugs",
+   "pens",
+   "beds",
+   "cabs",
+   "tubs",
+   "fans",
+   "pigs"
+  ],
+  "phonemeIds": [
+   "/z/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-s",
+   "phonemeIds": [
+    "/z/"
+   ],
+   "keyword": "dogs",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-022",
@@ -736,7 +1159,28 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "kit",
+   "kid",
+   "Ken",
+   "skip",
+   "skin",
+   "skid",
+   "kept"
+  ],
+  "phonemeIds": [
+   "/k/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "k",
+   "phonemeIds": [
+    "/k/"
+   ],
+   "keyword": "kid",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-023",
@@ -770,7 +1214,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "hat",
+   "hen",
+   "hid",
+   "hot",
+   "hug",
+   "hum",
+   "hip",
+   "hut"
+  ],
+  "phonemeIds": [
+   "/h/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "h",
+   "phonemeIds": [
+    "/h/"
+   ],
+   "keyword": "hat",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-024",
@@ -793,8 +1259,7 @@
   ],
   "heartWords": [
    "go",
-   "no",
-   "so"
+   "no"
   ],
   "practiceSentence": "A red rat ran on the rug.",
   "activityType": "Tap & Spell",
@@ -806,7 +1271,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "rat",
+   "red",
+   "rip",
+   "rod",
+   "rug",
+   "run",
+   "rest",
+   "rag"
+  ],
+  "phonemeIds": [
+   "/r/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "r",
+   "phonemeIds": [
+    "/r/"
+   ],
+   "keyword": "rat",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-025",
@@ -816,7 +1303,7 @@
   "avatarLevel": 3,
   "avatarTitle": "The Phonics Puppy",
   "concept": "r (Part 2: r-blends)",
-  "phoneme": "/r/ in blends",
+  "phoneme": "/r/",
   "decodableWords": [
    "crab",
    "drip",
@@ -828,7 +1315,8 @@
    "drum"
   ],
   "heartWords": [
-   "goes"
+   "goes",
+   "so"
   ],
   "practiceSentence": "The frog and the crab grin.",
   "activityType": "Tap & Spell",
@@ -840,7 +1328,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "crab",
+   "drip",
+   "frog",
+   "grin",
+   "trap",
+   "brim",
+   "prop",
+   "drum"
+  ],
+  "phonemeIds": [
+   "/r/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "r",
+   "phonemeIds": [
+    "/r/"
+   ],
+   "keyword": "crab",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-026",
@@ -874,7 +1384,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "lap",
+   "lid",
+   "log",
+   "lot",
+   "leg",
+   "let",
+   "lit",
+   "lump"
+  ],
+  "phonemeIds": [
+   "/l/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "l",
+   "phonemeIds": [
+    "/l/"
+   ],
+   "keyword": "log",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-027",
@@ -884,7 +1416,7 @@
   "avatarLevel": 3,
   "avatarTitle": "The Phonics Puppy",
   "concept": "l (Part 2: l-blends)",
-  "phoneme": "/l/ in blends",
+  "phoneme": "/l/",
   "decodableWords": [
    "clap",
    "flag",
@@ -909,7 +1441,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "clap",
+   "flag",
+   "glad",
+   "plum",
+   "slip",
+   "blot",
+   "clip",
+   "flop"
+  ],
+  "phonemeIds": [
+   "/l/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "l",
+   "phonemeIds": [
+    "/l/"
+   ],
+   "keyword": "clap",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-028",
@@ -943,7 +1497,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "wet",
+   "wig",
+   "win",
+   "web",
+   "wag",
+   "swim",
+   "twin",
+   "went"
+  ],
+  "phonemeIds": [
+   "/w/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "w",
+   "phonemeIds": [
+    "/w/"
+   ],
+   "keyword": "web",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-029",
@@ -960,7 +1536,6 @@
    "jog",
    "jug",
    "job",
-   "jab",
    "jump",
    "just"
   ],
@@ -977,7 +1552,28 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "jam",
+   "jet",
+   "jog",
+   "jug",
+   "job",
+   "jump",
+   "just"
+  ],
+  "phonemeIds": [
+   "/j/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "j",
+   "phonemeIds": [
+    "/j/"
+   ],
+   "keyword": "jet",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-030",
@@ -1011,7 +1607,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "yes",
+   "yet",
+   "yum",
+   "yak",
+   "yap",
+   "yelp",
+   "yip",
+   "yell"
+  ],
+  "phonemeIds": [
+   "/y/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "y",
+   "phonemeIds": [
+    "/y/"
+   ],
+   "keyword": "yes",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-031",
@@ -1046,7 +1664,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "box",
+   "fox",
+   "six",
+   "mix",
+   "wax",
+   "tax",
+   "fix",
+   "next"
+  ],
+  "phonemeIds": [
+   "/ks/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "x",
+   "phonemeIds": [
+    "/ks/"
+   ],
+   "keyword": "box",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-032",
@@ -1067,8 +1707,7 @@
   ],
   "heartWords": [
    "could",
-   "would",
-   "should"
+   "would"
   ],
   "practiceSentence": "The squid quit the quest.",
   "activityType": "Tap & Spell",
@@ -1080,7 +1719,26 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "quit",
+   "quest",
+   "quilt",
+   "squid",
+   "squint"
+  ],
+  "phonemeIds": [
+   "/kw/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "qu",
+   "phonemeIds": [
+    "/kw/"
+   ],
+   "keyword": "quit",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-033",
@@ -1115,7 +1773,28 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "van",
+   "vet",
+   "vat",
+   "vest",
+   "velvet",
+   "Viv",
+   "Kev"
+  ],
+  "phonemeIds": [
+   "/v/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "v",
+   "phonemeIds": [
+    "/v/"
+   ],
+   "keyword": "van",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-034",
@@ -1138,8 +1817,7 @@
   ],
   "heartWords": [
    "there",
-   "where",
-   "here"
+   "where"
   ],
   "practiceSentence": "Zed can zig and zag in the quiz.",
   "activityType": "Tap & Spell",
@@ -1151,7 +1829,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "zip",
+   "zap",
+   "zig",
+   "zag",
+   "Zed",
+   "zest",
+   "quiz",
+   "zigzag"
+  ],
+  "phonemeIds": [
+   "/z/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "z",
+   "phonemeIds": [
+    "/z/"
+   ],
+   "keyword": "zip",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-035",
@@ -1173,7 +1873,8 @@
    "raft"
   ],
   "heartWords": [
-   "who"
+   "who",
+   "should"
   ],
   "practiceSentence": "Stan sat in the sand at camp.",
   "activityType": "Blend Builder",
@@ -1185,7 +1886,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "ham",
+   "sand",
+   "plan",
+   "scrap",
+   "camp",
+   "stamp",
+   "glad",
+   "raft"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "ham",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with short a!"
+  }
  },
  {
   "id": "UFLI-036",
@@ -1219,7 +1938,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "sprint",
+   "twig",
+   "split",
+   "mist",
+   "lift",
+   "crib",
+   "grip",
+   "wind"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "sprint",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with short i!"
+  }
  },
  {
   "id": "UFLI-037",
@@ -1253,7 +1990,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "frost",
+   "stomp",
+   "plot",
+   "blond",
+   "frog",
+   "crop",
+   "pond",
+   "trot"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "frost",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with short o!"
+  }
  },
  {
   "id": "UFLI-038",
@@ -1266,16 +2021,15 @@
   "phoneme": "/ă/ /ĭ/ /ŏ/",
   "decodableWords": [
    "spat",
-   "spit",
    "spot",
-   "slap",
    "slip",
    "slop",
    "brag",
    "brig"
   ],
   "heartWords": [
-   "two"
+   "two",
+   "here"
   ],
   "practiceSentence": "Did the frog slip on the spot?",
   "activityType": "Word Chains",
@@ -1286,7 +2040,22 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "spat",
+   "spot",
+   "slip",
+   "slop",
+   "brag"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "spat",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with short a, i and o!"
+  }
  },
  {
   "id": "UFLI-039",
@@ -1319,7 +2088,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "trust",
+   "crust",
+   "stump",
+   "plump",
+   "drum",
+   "strut",
+   "grunt",
+   "scrub"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "trust",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with short u!"
+  }
  },
  {
   "id": "UFLI-040",
@@ -1353,7 +2140,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "slept",
+   "spend",
+   "crest",
+   "blend",
+   "nest",
+   "dent",
+   "held",
+   "step"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "slept",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with short e!"
+  }
  },
  {
   "id": "UFLI-041",
@@ -1388,7 +2193,23 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "strap",
+   "strip",
+   "strum",
+   "blimp",
+   "stump",
+   "crept"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "strap",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with every short vowel!"
+  }
  },
  {
   "id": "UFLI-042",
@@ -1426,7 +2247,35 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "cliff",
+   "stuff",
+   "bell",
+   "hill",
+   "miss",
+   "dress",
+   "buzz",
+   "fizz"
+  ],
+  "phonemeIds": [
+   "/f/",
+   "/l/",
+   "/s/",
+   "/z/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ff ll ss zz",
+   "phonemeIds": [
+    "/f/",
+    "/l/",
+    "/s/",
+    "/z/"
+   ],
+   "keyword": "bell",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-043",
@@ -1436,7 +2285,7 @@
   "avatarLevel": 5,
   "avatarTitle": "The Reading Raccoon",
   "concept": "-all, -oll, -ull",
-  "phoneme": "/ôl/ /ōl/ /ŭl/",
+  "phoneme": "/awl/ /ōl/ /ŭl/",
   "decodableWords": [
    "ball",
    "tall",
@@ -1460,7 +2309,39 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "ball",
+   "tall",
+   "wall",
+   "call",
+   "roll",
+   "troll",
+   "dull",
+   "gull"
+  ],
+  "phonemeIds": [
+   "/aw/",
+   "/l/",
+   "/ō/",
+   "/l/",
+   "/ŭ/",
+   "/l/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-all -oll -ull",
+   "phonemeIds": [
+    "/aw/",
+    "/l/",
+    "/ō/",
+    "/l/",
+    "/ŭ/",
+    "/l/"
+   ],
+   "keyword": "ball",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-044",
@@ -1492,7 +2373,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "back",
+   "duck",
+   "kick",
+   "rock",
+   "neck",
+   "stuck",
+   "black",
+   "snack"
+  ],
+  "phonemeIds": [
+   "/k/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ck",
+   "phonemeIds": [
+    "/k/"
+   ],
+   "keyword": "duck",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-045",
@@ -1526,7 +2429,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "ship",
+   "fish",
+   "shop",
+   "dish",
+   "shut",
+   "rush",
+   "shell",
+   "flash"
+  ],
+  "phonemeIds": [
+   "/sh/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "sh",
+   "phonemeIds": [
+    "/sh/"
+   ],
+   "keyword": "ship",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-046",
@@ -1536,7 +2461,7 @@
   "avatarLevel": 5,
   "avatarTitle": "The Reading Raccoon",
   "concept": "th (voiced)",
-  "phoneme": "/th/ (voiced)",
+  "phoneme": "/TH/",
   "decodableWords": [
    "this",
    "that",
@@ -1556,7 +2481,27 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "this",
+   "that",
+   "them",
+   "then",
+   "than",
+   "with"
+  ],
+  "phonemeIds": [
+   "/TH/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "th",
+   "phonemeIds": [
+    "/TH/"
+   ],
+   "keyword": "this",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-047",
@@ -1566,7 +2511,7 @@
   "avatarLevel": 5,
   "avatarTitle": "The Reading Raccoon",
   "concept": "th (unvoiced)",
-  "phoneme": "/th/ (unvoiced)",
+  "phoneme": "/th/",
   "decodableWords": [
    "thin",
    "thick",
@@ -1588,7 +2533,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "thin",
+   "thick",
+   "path",
+   "bath",
+   "math",
+   "moth",
+   "cloth",
+   "thump"
+  ],
+  "phonemeIds": [
+   "/th/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "th",
+   "phonemeIds": [
+    "/th/"
+   ],
+   "keyword": "bath",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-048",
@@ -1622,7 +2589,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "chip",
+   "chop",
+   "chin",
+   "much",
+   "rich",
+   "lunch",
+   "chest",
+   "bench"
+  ],
+  "phonemeIds": [
+   "/ch/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ch",
+   "phonemeIds": [
+    "/ch/"
+   ],
+   "keyword": "lunch",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-049",
@@ -1654,7 +2643,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "shed",
+   "check",
+   "thick",
+   "chess",
+   "shack",
+   "chill",
+   "moth",
+   "chunk"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "shed",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with sh, th, ch and ck!"
+  }
  },
  {
   "id": "UFLI-050",
@@ -1686,7 +2693,30 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "when",
+   "which",
+   "whip",
+   "whisk",
+   "graph",
+   "Ralph",
+   "Phil"
+  ],
+  "phonemeIds": [
+   "/w/",
+   "/f/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "wh ph",
+   "phonemeIds": [
+    "/w/",
+    "/f/"
+   ],
+   "keyword": "when",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-051",
@@ -1696,7 +2726,7 @@
   "avatarLevel": 5,
   "avatarTitle": "The Reading Raccoon",
   "concept": "ng",
-  "phoneme": "/ŋ/",
+  "phoneme": "/ng/",
   "decodableWords": [
    "ring",
    "sing",
@@ -1721,7 +2751,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "ring",
+   "sing",
+   "king",
+   "song",
+   "long",
+   "hung",
+   "bang",
+   "string"
+  ],
+  "phonemeIds": [
+   "/ng/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ng",
+   "phonemeIds": [
+    "/ng/"
+   ],
+   "keyword": "ring",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-052",
@@ -1731,7 +2783,7 @@
   "avatarLevel": 5,
   "avatarTitle": "The Reading Raccoon",
   "concept": "nk",
-  "phoneme": "/ŋk/",
+  "phoneme": "/nk/",
   "decodableWords": [
    "pink",
    "sink",
@@ -1753,7 +2805,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "pink",
+   "sink",
+   "bank",
+   "honk",
+   "junk",
+   "trunk",
+   "think",
+   "drink"
+  ],
+  "phonemeIds": [
+   "/nk/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "nk",
+   "phonemeIds": [
+    "/nk/"
+   ],
+   "keyword": "sink",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-053",
@@ -1771,7 +2845,6 @@
    "check",
    "splash",
    "think",
-   "whack",
    "graph"
   ],
   "heartWords": [
@@ -1785,7 +2858,24 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "shrink",
+   "thank",
+   "which",
+   "check",
+   "splash",
+   "think",
+   "graph"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "shrink",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with letter teams!"
+  }
  },
  {
   "id": "UFLI-054",
@@ -1819,7 +2909,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "cake",
+   "make",
+   "game",
+   "lake",
+   "name",
+   "plate",
+   "shake",
+   "grape"
+  ],
+  "phonemeIds": [
+   "/ā/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "a‿e",
+   "phonemeIds": [
+    "/ā/"
+   ],
+   "keyword": "cake",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-055",
@@ -1851,7 +2963,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "bike",
+   "kite",
+   "time",
+   "line",
+   "ride",
+   "smile",
+   "shine",
+   "white"
+  ],
+  "phonemeIds": [
+   "/ī/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "i‿e",
+   "phonemeIds": [
+    "/ī/"
+   ],
+   "keyword": "bike",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-056",
@@ -1886,7 +3020,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "home",
+   "rope",
+   "nose",
+   "bone",
+   "stone",
+   "joke",
+   "those",
+   "globe"
+  ],
+  "phonemeIds": [
+   "/ō/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "o‿e",
+   "phonemeIds": [
+    "/ō/"
+   ],
+   "keyword": "home",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-057",
@@ -1918,7 +3074,28 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "these",
+   "Pete",
+   "Steve",
+   "theme",
+   "Eve",
+   "Zeke",
+   "scene"
+  ],
+  "phonemeIds": [
+   "/ē/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "e‿e",
+   "phonemeIds": [
+    "/ē/"
+   ],
+   "keyword": "these",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-058",
@@ -1928,7 +3105,7 @@
   "avatarLevel": 6,
   "avatarTitle": "The Storybook Squirrel",
   "concept": "u_e",
-  "phoneme": "/yū/ /ū/",
+  "phoneme": "/yū/ /oo/",
   "decodableWords": [
    "cute",
    "mule",
@@ -1941,8 +3118,7 @@
   ],
   "heartWords": [
    "other",
-   "mother",
-   "brother"
+   "mother"
   ],
   "practiceSentence": "The cute mule can hum a tune.",
   "activityType": "Magic E Wand",
@@ -1954,7 +3130,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "cute",
+   "mule",
+   "cube",
+   "tune",
+   "flute",
+   "rule",
+   "June",
+   "use"
+  ],
+  "phonemeIds": [
+   "/yū/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "u‿e",
+   "phonemeIds": [
+    "/yū/"
+   ],
+   "keyword": "cute",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-059",
@@ -1964,7 +3162,7 @@
   "avatarLevel": 6,
   "avatarTitle": "The Storybook Squirrel",
   "concept": "VCe Review 2",
-  "phoneme": "/ā/ /ē/ /ī/ /ō/ /ū/",
+  "phoneme": "/ā/ /ē/ /ī/ /ō/ /yū/",
   "decodableWords": [
    "cape",
    "these",
@@ -1975,7 +3173,9 @@
    "pipe",
    "robe"
   ],
-  "heartWords": [],
+  "heartWords": [
+   "brother"
+  ],
   "practiceSentence": "I hope these kites can rise.",
   "activityType": "Magic E Wand",
   "subLessons": [
@@ -1984,7 +3184,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "cape",
+   "these",
+   "pine",
+   "hope",
+   "cube",
+   "tape",
+   "pipe",
+   "robe"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "cape",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with a magic e!"
+  }
  },
  {
   "id": "UFLI-060",
@@ -2016,7 +3234,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "face",
+   "race",
+   "rice",
+   "nice",
+   "ice",
+   "space",
+   "place",
+   "slice"
+  ],
+  "phonemeIds": [
+   "/s/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ce",
+   "phonemeIds": [
+    "/s/"
+   ],
+   "keyword": "face",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-061",
@@ -2048,7 +3288,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "page",
+   "cage",
+   "age",
+   "huge",
+   "stage",
+   "wage",
+   "sage",
+   "Gage"
+  ],
+  "phonemeIds": [
+   "/j/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ge",
+   "phonemeIds": [
+    "/j/"
+   ],
+   "keyword": "page",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-062",
@@ -2080,7 +3342,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "give",
+   "live",
+   "have",
+   "dove",
+   "glove",
+   "shove",
+   "gave",
+   "drive"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "give",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Some magic e words are tricky. Let's read them!"
+  }
  },
  {
   "id": "UFLI-063",
@@ -2112,7 +3392,31 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "boxes",
+   "wishes",
+   "dishes",
+   "foxes",
+   "kisses",
+   "lunches",
+   "fixes",
+   "glasses"
+  ],
+  "phonemeIds": [
+   "/ĭ/",
+   "/z/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-es",
+   "phonemeIds": [
+    "/ĭ/",
+    "/z/"
+   ],
+   "keyword": "boxes",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-064",
@@ -2146,7 +3450,31 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "jumped",
+   "landed",
+   "filled",
+   "rested",
+   "smiled",
+   "helped",
+   "melted",
+   "hunted"
+  ],
+  "phonemeIds": [
+   "/ĕ/",
+   "/d/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-ed",
+   "phonemeIds": [
+    "/ĕ/",
+    "/d/"
+   ],
+   "keyword": "jumped",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-065",
@@ -2156,7 +3484,7 @@
   "avatarLevel": 6,
   "avatarTitle": "The Storybook Squirrel",
   "concept": "-ing",
-  "phoneme": "/ĭŋ/",
+  "phoneme": "/ĭng/",
   "decodableWords": [
    "jumping",
    "singing",
@@ -2178,7 +3506,31 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "jumping",
+   "singing",
+   "resting",
+   "helping",
+   "fishing",
+   "kicking",
+   "standing",
+   "thinking"
+  ],
+  "phonemeIds": [
+   "/ĭ/",
+   "/ng/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-ing",
+   "phonemeIds": [
+    "/ĭ/",
+    "/ng/"
+   ],
+   "keyword": "jumping",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-066",
@@ -2196,8 +3548,7 @@
    "rabbit",
    "insect",
    "muffin",
-   "picnic",
-   "kidnap"
+   "picnic"
   ],
   "heartWords": [
    "school"
@@ -2210,7 +3561,24 @@
   "targetGraphemes": [],
   "conceptKind": "syllables",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "napkin",
+   "basket",
+   "catnip",
+   "rabbit",
+   "insect",
+   "muffin",
+   "picnic"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "napkin",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read long words in two parts!"
+  }
  },
  {
   "id": "UFLI-067",
@@ -2241,7 +3609,25 @@
   "targetGraphemes": [],
   "conceptKind": "syllables",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "sunset",
+   "catfish",
+   "backpack",
+   "bathtub",
+   "hotdog",
+   "sandbox",
+   "upset",
+   "problem"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "sunset",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Two small words can make one big word!"
+  }
  },
  {
   "id": "UFLI-068",
@@ -2251,7 +3637,7 @@
   "avatarLevel": 6,
   "avatarTitle": "The Storybook Squirrel",
   "concept": "Open and Closed Syllables",
-  "phoneme": "/ā/ /ē/ /ī/ /ō/ /ū/ (open)",
+  "phoneme": "/ā/ /ē/ /ī/ /ō/ /yū/ (open)",
   "decodableWords": [
    "robot",
    "music",
@@ -2273,7 +3659,25 @@
   "targetGraphemes": [],
   "conceptKind": "syllables",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "robot",
+   "music",
+   "silent",
+   "hotel",
+   "pilot",
+   "open",
+   "student",
+   "menu"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "robot",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read long words one part at a time!"
+  }
  },
  {
   "id": "UFLI-069",
@@ -2290,7 +3694,6 @@
    "patch",
    "pitch",
    "fetch",
-   "witch",
    "stitch",
    "sketch"
   ],
@@ -2305,7 +3708,28 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "catch",
+   "match",
+   "patch",
+   "pitch",
+   "fetch",
+   "stitch",
+   "sketch"
+  ],
+  "phonemeIds": [
+   "/ch/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "tch",
+   "phonemeIds": [
+    "/ch/"
+   ],
+   "keyword": "catch",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-070",
@@ -2339,7 +3763,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "edge",
+   "badge",
+   "bridge",
+   "fudge",
+   "judge",
+   "ledge",
+   "hedge",
+   "smudge"
+  ],
+  "phonemeIds": [
+   "/j/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "dge",
+   "phonemeIds": [
+    "/j/"
+   ],
+   "keyword": "badge",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-071",
@@ -2372,7 +3818,31 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "ditch",
+   "ridge",
+   "clutch",
+   "dodge",
+   "notch",
+   "pledge",
+   "hutch",
+   "wedge"
+  ],
+  "phonemeIds": [
+   "/ch/",
+   "/j/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "tch dge",
+   "phonemeIds": [
+    "/ch/",
+    "/j/"
+   ],
+   "keyword": "ditch",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-072",
@@ -2410,7 +3880,57 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "child",
+   "wild",
+   "cold",
+   "gold",
+   "find",
+   "kind",
+   "bolt",
+   "most"
+  ],
+  "phonemeIds": [
+   "/ī/",
+   "/l/",
+   "/d/",
+   "/ō/",
+   "/l/",
+   "/d/",
+   "/ī/",
+   "/n/",
+   "/d/",
+   "/ō/",
+   "/l/",
+   "/t/",
+   "/ō/",
+   "/s/",
+   "/t/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-ild -old -ind -olt -ost",
+   "phonemeIds": [
+    "/ī/",
+    "/l/",
+    "/d/",
+    "/ō/",
+    "/l/",
+    "/d/",
+    "/ī/",
+    "/n/",
+    "/d/",
+    "/ō/",
+    "/l/",
+    "/t/",
+    "/ō/",
+    "/s/",
+    "/t/"
+   ],
+   "keyword": "child",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-073",
@@ -2442,7 +3962,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "cry",
+   "fly",
+   "sky",
+   "try",
+   "dry",
+   "shy",
+   "spy",
+   "fry"
+  ],
+  "phonemeIds": [
+   "/ī/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "y",
+   "phonemeIds": [
+    "/ī/"
+   ],
+   "keyword": "cry",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-074",
@@ -2474,7 +4016,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "happy",
+   "puppy",
+   "funny",
+   "candy",
+   "sunny",
+   "silly",
+   "windy",
+   "penny"
+  ],
+  "phonemeIds": [
+   "/ē/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "y",
+   "phonemeIds": [
+    "/ē/"
+   ],
+   "keyword": "happy",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-075",
@@ -2484,7 +4048,7 @@
   "avatarLevel": 7,
   "avatarTitle": "The Wise Owl",
   "concept": "-le",
-  "phoneme": "/əl/",
+  "phoneme": "/ul/",
   "decodableWords": [
    "apple",
    "candle",
@@ -2508,7 +4072,31 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "apple",
+   "candle",
+   "little",
+   "puzzle",
+   "table",
+   "bubble",
+   "simple",
+   "jungle"
+  ],
+  "phonemeIds": [
+   "/ə/",
+   "/l/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-le",
+   "phonemeIds": [
+    "/ə/",
+    "/l/"
+   ],
+   "keyword": "apple",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-076",
@@ -2538,7 +4126,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "hedge",
+   "crutch",
+   "mild",
+   "fly",
+   "jelly",
+   "giggle",
+   "pickle",
+   "scold"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "hedge",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with fun endings!"
+  }
  },
  {
   "id": "UFLI-077",
@@ -2570,7 +4176,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "car",
+   "star",
+   "farm",
+   "park",
+   "shark",
+   "smart",
+   "yard",
+   "garden"
+  ],
+  "phonemeIds": [
+   "/ar/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ar",
+   "phonemeIds": [
+    "/ar/"
+   ],
+   "keyword": "car",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-078",
@@ -2603,7 +4231,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "corn",
+   "fork",
+   "horse",
+   "storm",
+   "more",
+   "store",
+   "shore",
+   "score"
+  ],
+  "phonemeIds": [
+   "/or/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "or ore",
+   "phonemeIds": [
+    "/or/"
+   ],
+   "keyword": "corn",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-079",
@@ -2639,7 +4289,31 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "barn",
+   "porch",
+   "chore",
+   "sharp",
+   "short",
+   "snore",
+   "March",
+   "sport"
+  ],
+  "phonemeIds": [
+   "/ar/",
+   "/or/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ar or ore",
+   "phonemeIds": [
+    "/ar/",
+    "/or/"
+   ],
+   "keyword": "barn",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-080",
@@ -2671,7 +4345,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "her",
+   "fern",
+   "herd",
+   "term",
+   "perch",
+   "sister",
+   "better",
+   "under"
+  ],
+  "phonemeIds": [
+   "/er/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "er",
+   "phonemeIds": [
+    "/er/"
+   ],
+   "keyword": "fern",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-081",
@@ -2706,7 +4402,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "bird",
+   "girl",
+   "shirt",
+   "first",
+   "burn",
+   "turn",
+   "nurse",
+   "church"
+  ],
+  "phonemeIds": [
+   "/er/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ir ur",
+   "phonemeIds": [
+    "/er/"
+   ],
+   "keyword": "bird",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-082",
@@ -2741,7 +4459,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "word",
+   "work",
+   "world",
+   "worm",
+   "worth",
+   "worst",
+   "swirl",
+   "spur"
+  ],
+  "phonemeIds": [
+   "/er/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "er ir ur or",
+   "phonemeIds": [
+    "/er/"
+   ],
+   "keyword": "word",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-083",
@@ -2771,7 +4511,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "artist",
+   "forget",
+   "thirsty",
+   "garden",
+   "perfect",
+   "morning",
+   "hurting",
+   "sturdy"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "artist",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with ar, or and er!"
+  }
  },
  {
   "id": "UFLI-084",
@@ -2806,7 +4564,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "rain",
+   "train",
+   "paint",
+   "snail",
+   "play",
+   "day",
+   "stay",
+   "gray"
+  ],
+  "phonemeIds": [
+   "/ā/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ai ay",
+   "phonemeIds": [
+    "/ā/"
+   ],
+   "keyword": "rain",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-085",
@@ -2840,7 +4620,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "tree",
+   "sheep",
+   "feet",
+   "seat",
+   "beach",
+   "dream",
+   "key",
+   "monkey"
+  ],
+  "phonemeIds": [
+   "/ē/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ee ea ey",
+   "phonemeIds": [
+    "/ē/"
+   ],
+   "keyword": "tree",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-086",
@@ -2874,7 +4676,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "boat",
+   "coat",
+   "road",
+   "snow",
+   "grow",
+   "show",
+   "toe",
+   "hoe"
+  ],
+  "phonemeIds": [
+   "/ō/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "oa ow oe",
+   "phonemeIds": [
+    "/ō/"
+   ],
+   "keyword": "boat",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-087",
@@ -2909,7 +4733,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "pie",
+   "tie",
+   "lie",
+   "cried",
+   "night",
+   "light",
+   "high",
+   "bright"
+  ],
+  "phonemeIds": [
+   "/ī/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ie igh",
+   "phonemeIds": [
+    "/ī/"
+   ],
+   "keyword": "pie",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-088",
@@ -2939,7 +4785,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "sail",
+   "sweet",
+   "float",
+   "fright",
+   "tray",
+   "peach",
+   "throw",
+   "tried"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "sail",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with vowel teams!"
+  }
  },
  {
   "id": "UFLI-089",
@@ -2949,7 +4813,7 @@
   "avatarLevel": 8,
   "avatarTitle": "The Dragon Reader",
   "concept": "u, oo",
-  "phoneme": "/oo/ (as in book)",
+  "phoneme": "/ŏŏ/",
   "decodableWords": [
    "book",
    "good",
@@ -2972,7 +4836,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "book",
+   "good",
+   "foot",
+   "wood",
+   "hook",
+   "stood",
+   "bull",
+   "cook"
+  ],
+  "phonemeIds": [
+   "/ŏŏ/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "u oo",
+   "phonemeIds": [
+    "/ŏŏ/"
+   ],
+   "keyword": "book",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-090",
@@ -2982,7 +4868,7 @@
   "avatarLevel": 8,
   "avatarTitle": "The Dragon Reader",
   "concept": "oo",
-  "phoneme": "/ū/ (as in moon)",
+  "phoneme": "/oo/",
   "decodableWords": [
    "moon",
    "food",
@@ -3006,7 +4892,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "moon",
+   "food",
+   "zoo",
+   "spoon",
+   "cool",
+   "pool",
+   "room",
+   "broom"
+  ],
+  "phonemeIds": [
+   "/oo/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "oo",
+   "phonemeIds": [
+    "/oo/"
+   ],
+   "keyword": "moon",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-091",
@@ -3016,7 +4924,7 @@
   "avatarLevel": 8,
   "avatarTitle": "The Dragon Reader",
   "concept": "ew, ui, ue",
-  "phoneme": "/ū/",
+  "phoneme": "/oo/",
   "decodableWords": [
    "new",
    "grew",
@@ -3040,7 +4948,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "new",
+   "grew",
+   "chew",
+   "fruit",
+   "suit",
+   "juice",
+   "blue",
+   "glue"
+  ],
+  "phonemeIds": [
+   "/oo/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ew ui ue",
+   "phonemeIds": [
+    "/oo/"
+   ],
+   "keyword": "new",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-092",
@@ -3050,7 +4980,7 @@
   "avatarLevel": 8,
   "avatarTitle": "The Dragon Reader",
   "concept": "Vowel Teams Review 2",
-  "phoneme": "/oo/ /ū/",
+  "phoneme": "/ŏŏ/ /oo/",
   "decodableWords": [
    "stew",
    "crook",
@@ -3070,7 +5000,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "stew",
+   "crook",
+   "true",
+   "bruise",
+   "shook",
+   "scoop",
+   "drew",
+   "clue"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "stew",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with oo, ew, ue and ui!"
+  }
  },
  {
   "id": "UFLI-093",
@@ -3106,7 +5054,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "haul",
+   "cause",
+   "sauce",
+   "saw",
+   "draw",
+   "claw",
+   "caught",
+   "taught"
+  ],
+  "phonemeIds": [
+   "/aw/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "au aw augh",
+   "phonemeIds": [
+    "/aw/"
+   ],
+   "keyword": "saw",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-094",
@@ -3116,7 +5086,7 @@
   "avatarLevel": 8,
   "avatarTitle": "The Dragon Reader",
   "concept": "ea, a",
-  "phoneme": "/ĕ/ (ea), /ŏ/ (a)",
+  "phoneme": "/ĕ/ /ŏ/",
   "decodableWords": [
    "head",
    "bread",
@@ -3139,7 +5109,31 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "head",
+   "bread",
+   "heavy",
+   "sweat",
+   "ready",
+   "wash",
+   "swap",
+   "watch"
+  ],
+  "phonemeIds": [
+   "/ĕ/",
+   "/ŏ/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ea a",
+   "phonemeIds": [
+    "/ĕ/",
+    "/ŏ/"
+   ],
+   "keyword": "watch",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-095",
@@ -3175,7 +5169,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "coin",
+   "oil",
+   "join",
+   "point",
+   "boy",
+   "toy",
+   "joy",
+   "enjoy"
+  ],
+  "phonemeIds": [
+   "/oi/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "oi oy",
+   "phonemeIds": [
+    "/oi/"
+   ],
+   "keyword": "coin",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-096",
@@ -3208,7 +5224,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "out",
+   "house",
+   "cloud",
+   "mouth",
+   "cow",
+   "town",
+   "brown",
+   "crown"
+  ],
+  "phonemeIds": [
+   "/ow/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ou ow",
+   "phonemeIds": [
+    "/ow/"
+   ],
+   "keyword": "house",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-097",
@@ -3238,7 +5276,25 @@
   "targetGraphemes": [],
   "conceptKind": "review",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "ground",
+   "crowd",
+   "noise",
+   "royal",
+   "sprout",
+   "frown",
+   "voice",
+   "oyster"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "ground",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with oi, oy, ou and ow!"
+  }
  },
  {
   "id": "UFLI-098",
@@ -3272,7 +5328,33 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "knee",
+   "knot",
+   "knock",
+   "write",
+   "wrap",
+   "wrist",
+   "lamb",
+   "thumb"
+  ],
+  "phonemeIds": [
+   "/n/",
+   "/r/",
+   "/m/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "kn wr mb",
+   "phonemeIds": [
+    "/n/",
+    "/r/",
+    "/m/"
+   ],
+   "keyword": "knot",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-099",
@@ -3307,7 +5389,33 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "lamps",
+   "dogs",
+   "benches",
+   "wishes",
+   "foxes",
+   "boats",
+   "glasses",
+   "peaches"
+  ],
+  "phonemeIds": [
+   "/s/",
+   "/ĭ/",
+   "/z/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-s -es",
+   "phonemeIds": [
+    "/s/",
+    "/ĭ/",
+    "/z/"
+   ],
+   "keyword": "lamps",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-100",
@@ -3340,7 +5448,35 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "faster",
+   "fastest",
+   "taller",
+   "tallest",
+   "smaller",
+   "smallest",
+   "longer",
+   "longest"
+  ],
+  "phonemeIds": [
+   "/er/",
+   "/ĕ/",
+   "/s/",
+   "/t/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-er -est",
+   "phonemeIds": [
+    "/er/",
+    "/ĕ/",
+    "/s/",
+    "/t/"
+   ],
+   "keyword": "faster",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-101",
@@ -3372,7 +5508,31 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "quickly",
+   "softly",
+   "sadly",
+   "kindly",
+   "slowly",
+   "loudly",
+   "neatly",
+   "brightly"
+  ],
+  "phonemeIds": [
+   "/l/",
+   "/ē/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-ly",
+   "phonemeIds": [
+    "/l/",
+    "/ē/"
+   ],
+   "keyword": "quickly",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-102",
@@ -3408,7 +5568,39 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "helpless",
+   "endless",
+   "thankful",
+   "painful",
+   "hopeful",
+   "restless",
+   "joyful",
+   "useful"
+  ],
+  "phonemeIds": [
+   "/l/",
+   "/ĕ/",
+   "/s/",
+   "/f/",
+   "/ə/",
+   "/l/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-less -ful",
+   "phonemeIds": [
+    "/l/",
+    "/ĕ/",
+    "/s/",
+    "/f/",
+    "/ə/",
+    "/l/"
+   ],
+   "keyword": "helpless",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-103",
@@ -3440,7 +5632,31 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "unlock",
+   "unpack",
+   "unkind",
+   "unwrap",
+   "unsafe",
+   "unplug",
+   "untie",
+   "unzip"
+  ],
+  "phonemeIds": [
+   "/ŭ/",
+   "/n/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "un-",
+   "phonemeIds": [
+    "/ŭ/",
+    "/n/"
+   ],
+   "keyword": "unlock",
+   "kidLine": "Here is a new word beginning!"
+  }
  },
  {
   "id": "UFLI-104",
@@ -3473,7 +5689,37 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "preheat",
+   "preschool",
+   "preview",
+   "pretest",
+   "redo",
+   "replay",
+   "refill",
+   "rewind"
+  ],
+  "phonemeIds": [
+   "/p/",
+   "/r/",
+   "/ē/",
+   "/r/",
+   "/ē/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "pre- re-",
+   "phonemeIds": [
+    "/p/",
+    "/r/",
+    "/ē/",
+    "/r/",
+    "/ē/"
+   ],
+   "keyword": "preheat",
+   "kidLine": "Here is a new word beginning!"
+  }
  },
  {
   "id": "UFLI-105",
@@ -3508,7 +5754,33 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "dislike",
+   "dishonest",
+   "disagree",
+   "discount",
+   "distrust",
+   "disown",
+   "display",
+   "dismiss"
+  ],
+  "phonemeIds": [
+   "/d/",
+   "/ĭ/",
+   "/s/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "dis-",
+   "phonemeIds": [
+    "/d/",
+    "/ĭ/",
+    "/s/"
+   ],
+   "keyword": "dislike",
+   "kidLine": "Here is a new word beginning!"
+  }
  },
  {
   "id": "UFLI-106",
@@ -3538,7 +5810,25 @@
   "targetGraphemes": [],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "unhelpful",
+   "replaying",
+   "retelling",
+   "unkindly",
+   "distrustful",
+   "refilling",
+   "untruthful",
+   "discounted"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "unhelpful",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read words with beginnings and endings!"
+  }
  },
  {
   "id": "UFLI-107",
@@ -3548,7 +5838,7 @@
   "avatarLevel": 9,
   "avatarTitle": "The Champion Cheetah",
   "concept": "Doubling Rule: -ed, -ing",
-  "phoneme": "1-1-1 doubling",
+  "phoneme": "/ĕd/ /ĭng/",
   "decodableWords": [
    "hopped",
    "running",
@@ -3571,7 +5861,35 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "hopped",
+   "running",
+   "swimming",
+   "clapped",
+   "stopped",
+   "sitting",
+   "planned",
+   "shopping"
+  ],
+  "phonemeIds": [
+   "/ĕ/",
+   "/d/",
+   "/ĭ/",
+   "/ng/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-ed -ing",
+   "phonemeIds": [
+    "/ĕ/",
+    "/d/",
+    "/ĭ/",
+    "/ng/"
+   ],
+   "keyword": "hopped",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-108",
@@ -3581,7 +5899,7 @@
   "avatarLevel": 9,
   "avatarTitle": "The Champion Cheetah",
   "concept": "Doubling Rule: -er, -est",
-  "phoneme": "1-1-1 doubling",
+  "phoneme": "/er/ /ĕst/",
   "decodableWords": [
    "bigger",
    "biggest",
@@ -3606,7 +5924,35 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "bigger",
+   "biggest",
+   "hotter",
+   "hottest",
+   "thinner",
+   "sadder",
+   "flatter",
+   "wettest"
+  ],
+  "phonemeIds": [
+   "/er/",
+   "/ĕ/",
+   "/s/",
+   "/t/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-er -est",
+   "phonemeIds": [
+    "/er/",
+    "/ĕ/",
+    "/s/",
+    "/t/"
+   ],
+   "keyword": "bigger",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-109",
@@ -3636,7 +5982,25 @@
   "targetGraphemes": [],
   "conceptKind": "rule",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "making",
+   "baking",
+   "hoping",
+   "smiled",
+   "rider",
+   "bravest",
+   "shiny",
+   "riding"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "rule",
+   "show": "making",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Sometimes the e hops away when we add an ending. Let's read!"
+  }
  },
  {
   "id": "UFLI-110",
@@ -3666,7 +6030,25 @@
   "targetGraphemes": [],
   "conceptKind": "rule",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "cried",
+   "tried",
+   "happier",
+   "happiest",
+   "babies",
+   "puppies",
+   "ponies",
+   "flies"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "rule",
+   "show": "cried",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Sometimes y turns into i when we add an ending. Let's read!"
+  }
  },
  {
   "id": "UFLI-111",
@@ -3701,7 +6083,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "collar",
+   "dollar",
+   "cellar",
+   "sugar",
+   "doctor",
+   "actor",
+   "color",
+   "motor"
+  ],
+  "phonemeIds": [
+   "/er/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ar or",
+   "phonemeIds": [
+    "/er/"
+   ],
+   "keyword": "collar",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-112",
@@ -3735,7 +6139,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "hair",
+   "chair",
+   "stairs",
+   "care",
+   "share",
+   "square",
+   "bear",
+   "wear"
+  ],
+  "phonemeIds": [
+   "/air/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "air are ear",
+   "phonemeIds": [
+    "/air/"
+   ],
+   "keyword": "chair",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-113",
@@ -3767,7 +6193,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "ear",
+   "hear",
+   "near",
+   "clear",
+   "fear",
+   "beard",
+   "year",
+   "spear"
+  ],
+  "phonemeIds": [
+   "/ear/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ear",
+   "phonemeIds": [
+    "/ear/"
+   ],
+   "keyword": "ear",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-114",
@@ -3803,7 +6251,29 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "vein",
+   "eight",
+   "weigh",
+   "sleigh",
+   "obey",
+   "prey",
+   "steak",
+   "straight"
+  ],
+  "phonemeIds": [
+   "/ā/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ei eigh ey ea aigh",
+   "phonemeIds": [
+    "/ā/"
+   ],
+   "keyword": "eight",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-115",
@@ -3813,7 +6283,7 @@
   "avatarLevel": 9,
   "avatarTitle": "The Champion Cheetah",
   "concept": "ew, eu, ue; ou",
-  "phoneme": "/yū/ (ew, eu, ue), /ū/ (ou)",
+  "phoneme": "/yū/ /oo/",
   "decodableWords": [
    "few",
    "nephew",
@@ -3838,7 +6308,30 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "few",
+   "nephew",
+   "cue",
+   "rescue",
+   "argue",
+   "soup",
+   "group"
+  ],
+  "phonemeIds": [
+   "/yū/",
+   "/oo/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ew eu ue ou",
+   "phonemeIds": [
+    "/yū/",
+    "/oo/"
+   ],
+   "keyword": "few",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-116",
@@ -3852,7 +6345,6 @@
   "decodableWords": [
    "bought",
    "thought",
-   "fought",
    "brought",
    "ought",
    "though",
@@ -3870,7 +6362,28 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "bought",
+   "thought",
+   "brought",
+   "ought",
+   "though",
+   "dough",
+   "although"
+  ],
+  "phonemeIds": [
+   "/aw/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ough",
+   "phonemeIds": [
+    "/aw/"
+   ],
+   "keyword": "bought",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-117",
@@ -3900,7 +6413,25 @@
   "targetGraphemes": [],
   "conceptKind": "rule",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "city",
+   "cent",
+   "cycle",
+   "fancy",
+   "gem",
+   "giant",
+   "gym",
+   "magic"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "rule",
+   "show": "city",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Before e, i or y, c can say sss and g can say juh!"
+  }
  },
  {
   "id": "UFLI-118",
@@ -3910,7 +6441,7 @@
   "avatarLevel": 9,
   "avatarTitle": "The Champion Cheetah",
   "concept": "ch, ch, gn, gh, silent t",
-  "phoneme": "/sh/ /k/ /n/ /g/ + silent t",
+  "phoneme": "/sh/ /k/ /n/",
   "decodableWords": [
    "chef",
    "machine",
@@ -3934,7 +6465,32 @@
   ],
   "conceptKind": "grapheme",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "chef",
+   "machine",
+   "chorus",
+   "echo",
+   "sign",
+   "gnat",
+   "ghost",
+   "listen",
+   "castle"
+  ],
+  "phonemeIds": [
+   "/sh/",
+   "/n/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "ch gn",
+   "phonemeIds": [
+    "/sh/",
+    "/n/"
+   ],
+   "keyword": "chef",
+   "kidLine": "Here is a new sound to learn!"
+  }
  },
  {
   "id": "UFLI-119",
@@ -3952,8 +6508,7 @@
    "nation",
    "mansion",
    "tension",
-   "vision",
-   "explosion"
+   "vision"
   ],
   "heartWords": [],
   "practiceSentence": "The station was full of action and motion.",
@@ -3967,7 +6522,38 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "action",
+   "motion",
+   "station",
+   "nation",
+   "mansion",
+   "tension",
+   "vision"
+  ],
+  "phonemeIds": [
+   "/zh/",
+   "/ə/",
+   "/n/",
+   "/sh/",
+   "/ə/",
+   "/n/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-sion -tion",
+   "phonemeIds": [
+    "/zh/",
+    "/ə/",
+    "/n/",
+    "/sh/",
+    "/ə/",
+    "/n/"
+   ],
+   "keyword": "action",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-120",
@@ -3999,7 +6585,31 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "picture",
+   "nature",
+   "future",
+   "capture",
+   "mixture",
+   "creature",
+   "adventure",
+   "furniture"
+  ],
+  "phonemeIds": [
+   "/ch/",
+   "/er/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-ture",
+   "phonemeIds": [
+    "/ch/",
+    "/er/"
+   ],
+   "keyword": "picture",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-121",
@@ -4009,7 +6619,7 @@
   "avatarLevel": 9,
   "avatarTitle": "The Champion Cheetah",
   "concept": "-er, -or, -ist",
-  "phoneme": "/er/ /er/ /ĭst/ (agent)",
+  "phoneme": "/er/ /ĭst/",
   "decodableWords": [
    "teacher",
    "painter",
@@ -4033,7 +6643,35 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "teacher",
+   "painter",
+   "singer",
+   "actor",
+   "visitor",
+   "sailor",
+   "artist",
+   "dentist"
+  ],
+  "phonemeIds": [
+   "/er/",
+   "/ĭ/",
+   "/s/",
+   "/t/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-er -or -ist",
+   "phonemeIds": [
+    "/er/",
+    "/ĭ/",
+    "/s/",
+    "/t/"
+   ],
+   "keyword": "teacher",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-122",
@@ -4045,9 +6683,6 @@
   "concept": "-ish",
   "phoneme": "/ĭsh/",
   "decodableWords": [
-   "childish",
-   "foolish",
-   "selfish",
    "greenish",
    "reddish",
    "sheepish",
@@ -4055,7 +6690,7 @@
    "longish"
   ],
   "heartWords": [],
-  "practiceSentence": "The selfish elf had a reddish cap.",
+  "practiceSentence": "The sheepish elf had a reddish cap.",
   "activityType": "Prefix/Suffix Forge",
   "subLessons": [
    "122"
@@ -4065,7 +6700,28 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "greenish",
+   "reddish",
+   "sheepish",
+   "bookish",
+   "longish"
+  ],
+  "phonemeIds": [
+   "/ĭ/",
+   "/sh/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-ish",
+   "phonemeIds": [
+    "/ĭ/",
+    "/sh/"
+   ],
+   "keyword": "greenish",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-123",
@@ -4097,7 +6753,29 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "rainy",
+   "sandy",
+   "windy",
+   "cloudy",
+   "rocky",
+   "dusty",
+   "frosty",
+   "stormy"
+  ],
+  "phonemeIds": [
+   "/ē/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-y",
+   "phonemeIds": [
+    "/ē/"
+   ],
+   "keyword": "rainy",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-124",
@@ -4129,7 +6807,33 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "kindness",
+   "sadness",
+   "darkness",
+   "softness",
+   "illness",
+   "goodness",
+   "fairness",
+   "brightness"
+  ],
+  "phonemeIds": [
+   "/n/",
+   "/ĕ/",
+   "/s/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-ness",
+   "phonemeIds": [
+    "/n/",
+    "/ĕ/",
+    "/s/"
+   ],
+   "keyword": "kindness",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-125",
@@ -4161,7 +6865,35 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "payment",
+   "movement",
+   "treatment",
+   "shipment",
+   "enjoyment",
+   "statement",
+   "agreement",
+   "basement"
+  ],
+  "phonemeIds": [
+   "/m/",
+   "/ə/",
+   "/n/",
+   "/t/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-ment",
+   "phonemeIds": [
+    "/m/",
+    "/ə/",
+    "/n/",
+    "/t/"
+   ],
+   "keyword": "payment",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-126",
@@ -4194,7 +6926,35 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "readable",
+   "washable",
+   "likable",
+   "fixable",
+   "flexible",
+   "visible",
+   "possible",
+   "terrible"
+  ],
+  "phonemeIds": [
+   "/ə/",
+   "/b/",
+   "/ə/",
+   "/l/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "-able -ible",
+   "phonemeIds": [
+    "/ə/",
+    "/b/",
+    "/ə/",
+    "/l/"
+   ],
+   "keyword": "readable",
+   "kidLine": "Here is a new word ending!"
+  }
  },
  {
   "id": "UFLI-127",
@@ -4228,7 +6988,43 @@
   ],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "bicycle",
+   "biweekly",
+   "triangle",
+   "tricycle",
+   "trio",
+   "unicorn",
+   "uniform",
+   "unicycle"
+  ],
+  "phonemeIds": [
+   "/b/",
+   "/ī/",
+   "/t/",
+   "/r/",
+   "/ī/",
+   "/yū/",
+   "/n/",
+   "/ĭ/"
+  ],
+  "intro": {
+   "kind": "newSound",
+   "show": "bi- tri- uni-",
+   "phonemeIds": [
+    "/b/",
+    "/ī/",
+    "/t/",
+    "/r/",
+    "/ī/",
+    "/yū/",
+    "/n/",
+    "/ĭ/"
+   ],
+   "keyword": "bicycle",
+   "kidLine": "Here is a new word beginning!"
+  }
  },
  {
   "id": "UFLI-128",
@@ -4258,6 +7054,24 @@
   "targetGraphemes": [],
   "conceptKind": "morphology",
   "soundOnly": false,
-  "exampleWords": []
+  "exampleWords": [],
+  "kidWords": [
+   "unbreakable",
+   "rethinking",
+   "teachers",
+   "kindness",
+   "dishonestly",
+   "reusable",
+   "preteens",
+   "uncomfortable"
+  ],
+  "phonemeIds": [],
+  "intro": {
+   "kind": "review",
+   "show": "unbreakable",
+   "phonemeIds": [],
+   "keyword": null,
+   "kidLine": "Let's read big words with beginnings and endings!"
+  }
  }
 ]

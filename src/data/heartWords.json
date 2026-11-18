@@ -4,13 +4,13 @@
   "word": "the",
   "lessonIntroduced": 1,
   "regularPhonemes": "th = /th/ (decodable after L46)",
-  "irregularPhoneme": "e → /ŭ/ (expected /ĕ/)",
+  "irregularPhoneme": "e → /ŭ/",
   "irregularGraphemes": [
    "e"
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"e\" in \"the\" — e → /ŭ/ (expected /ĕ/). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"e\" in \"the\": e → /ŭ/ (expected /ĕ/). Sound out the rest.",
   "practiceSentence": "I see the cat.",
   "avatarLevel": 1,
   "heartSpans": [
@@ -18,20 +18,22 @@
     2,
     3
    ]
-  ]
+  ],
+  "kidTip": "In the, the e says uh.",
+  "teacherNote": "e → /ŭ/ (expected /ĕ/)"
  },
  {
   "wordId": "HW-002",
   "word": "I",
   "lessonIntroduced": 2,
-  "regularPhonemes": "—",
-  "irregularPhoneme": "I → /ī/ (expected /ĭ/ until open syllables)",
+  "regularPhonemes": "",
+  "irregularPhoneme": "I → /ī/",
   "irregularGraphemes": [
    "I"
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": 68,
-  "visualCue": "Draw a ❤ over \"I\" in \"I\" — I → /ī/ (expected /ĭ/ until open syllables). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"I\" in \"I\": I → /ī/ (expected /ĭ/ until open syllables). Sound out the rest.",
   "practiceSentence": "I am Sam.",
   "avatarLevel": 1,
   "heartSpans": [
@@ -39,21 +41,23 @@
     0,
     1
    ]
-  ]
+  ],
+  "kidTip": "In I, the I says eye.",
+  "teacherNote": "I → /ī/ (expected /ĭ/ until open syllables)"
  },
  {
   "wordId": "HW-003",
   "word": "and",
   "lessonIntroduced": 3,
   "regularPhonemes": "a = /ă/",
-  "irregularPhoneme": "n, d not yet taught (temporary heart)",
+  "irregularPhoneme": "n and d are new sounds",
   "irregularGraphemes": [
    "n",
    "d"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 13,
-  "visualCue": "Draw a ❤ over \"n\" in \"and\" — n, d not yet taught (temporary heart). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"n\" in \"and\": n, d not yet taught (temporary heart). Sound out the rest.",
   "practiceSentence": "Sam and Tam sat.",
   "avatarLevel": 1,
   "heartSpans": [
@@ -65,20 +69,22 @@
     2,
     3
    ]
-  ]
+  ],
+  "kidTip": "In and, the n and the d are new sounds. We learn them soon.",
+  "teacherNote": "n, d not yet taught (temporary heart)"
  },
  {
   "wordId": "HW-004",
   "word": "a",
   "lessonIntroduced": 4,
-  "regularPhonemes": "—",
-  "irregularPhoneme": "a → /ŭ/ (expected /ă/)",
+  "regularPhonemes": "",
+  "irregularPhoneme": "a → /ŭ/",
   "irregularGraphemes": [
    "a"
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"a\" in \"a\" — a → /ŭ/ (expected /ă/). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"a\" in \"a\": a → /ŭ/ (expected /ă/). Sound out the rest.",
   "practiceSentence": "Sam sat on a mat.",
   "avatarLevel": 1,
   "heartSpans": [
@@ -86,20 +92,22 @@
     0,
     1
    ]
-  ]
+  ],
+  "kidTip": "In a, the a says uh.",
+  "teacherNote": "a → /ŭ/ (expected /ă/)"
  },
  {
   "wordId": "HW-005",
   "word": "is",
   "lessonIntroduced": 5,
   "regularPhonemes": "i = /ĭ/",
-  "irregularPhoneme": "s → /z/ (expected /s/)",
+  "irregularPhoneme": "s → /z/",
   "irregularGraphemes": [
    "s"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"s\" in \"is\" — s → /z/ (expected /s/). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"s\" in \"is\": s → /z/ (expected /s/). Sound out the rest.",
   "practiceSentence": "Tim is at the mat.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -107,20 +115,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In is, the s says zzz.",
+  "teacherNote": "s → /z/ (expected /s/)"
  },
  {
   "wordId": "HW-006",
   "word": "as",
   "lessonIntroduced": 6,
   "regularPhonemes": "a = /ă/",
-  "irregularPhoneme": "s → /z/ (expected /s/)",
+  "irregularPhoneme": "s → /z/",
   "irregularGraphemes": [
    "s"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"s\" in \"as\" — s → /z/ (expected /s/). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"s\" in \"as\": s → /z/ (expected /s/). Sound out the rest.",
   "practiceSentence": "Pam is as fast as Tim.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -128,20 +138,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In as, the s says zzz.",
+  "teacherNote": "s → /z/ (expected /s/)"
  },
  {
   "wordId": "HW-007",
   "word": "said",
   "lessonIntroduced": 7,
   "regularPhonemes": "s = /s/, d = /d/",
-  "irregularPhoneme": "ai → /ĕ/ (expected /ā/)",
+  "irregularPhoneme": "ai → /ĕ/",
   "irregularGraphemes": [
    "ai"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ai\" in \"said\" — ai → /ĕ/ (expected /ā/). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ai\" in \"said\": ai → /ĕ/ (expected /ā/). Sound out the rest.",
   "practiceSentence": "Pam said, \"Sit!\"",
   "avatarLevel": 2,
   "heartSpans": [
@@ -149,20 +161,22 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In said, the ai says eh.",
+  "teacherNote": "ai → /ĕ/ (expected /ā/)"
  },
  {
   "wordId": "HW-008",
   "word": "to",
   "lessonIntroduced": 8,
   "regularPhonemes": "t = /t/",
-  "irregularPhoneme": "o → /oo/ (expected /ŏ/)",
+  "irregularPhoneme": "o → /oo/",
   "irregularGraphemes": [
    "o"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"to\" — o → /oo/ (expected /ŏ/). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"to\": o → /oo/ (expected /ŏ/). Sound out the rest.",
   "practiceSentence": "Tim ran to the map.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -170,20 +184,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In to, the o says oo.",
+  "teacherNote": "o → /oo/ (expected /ŏ/)"
  },
  {
   "wordId": "HW-009",
   "word": "do",
   "lessonIntroduced": 9,
   "regularPhonemes": "d = /d/",
-  "irregularPhoneme": "o → /oo/ (expected /ŏ/)",
+  "irregularPhoneme": "o → /oo/",
   "irregularGraphemes": [
    "o"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"do\" — o → /oo/ (expected /ŏ/). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"do\": o → /oo/ (expected /ŏ/). Sound out the rest.",
   "practiceSentence": "Do not tap it.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -191,13 +207,15 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In do, the o says oo.",
+  "teacherNote": "o → /oo/ (expected /ŏ/)"
  },
  {
   "wordId": "HW-010",
   "word": "of",
   "lessonIntroduced": 10,
-  "regularPhonemes": "—",
+  "regularPhonemes": "",
   "irregularPhoneme": "o → /ŭ/, f → /v/",
   "irregularGraphemes": [
    "o",
@@ -205,7 +223,7 @@
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"of\" — o → /ŭ/, f → /v/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"of\": o → /ŭ/, f → /v/. Sound out the rest.",
   "practiceSentence": "Sit on top of the mat.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -217,20 +235,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In of, the o says uh and the f says vvv.",
+  "teacherNote": "o → /ŭ/, f → /v/"
  },
  {
   "wordId": "HW-011",
   "word": "see",
   "lessonIntroduced": 11,
   "regularPhonemes": "s = /s/",
-  "irregularPhoneme": "ee → /ē/ (decodable after L85)",
+  "irregularPhoneme": "ee → /ē/",
   "irregularGraphemes": [
    "ee"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 85,
-  "visualCue": "Draw a ❤ over \"ee\" in \"see\" — ee → /ē/ (decodable after L85). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ee\" in \"see\": ee → /ē/ (decodable after L85). Sound out the rest.",
   "practiceSentence": "I see a big pig.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -238,20 +258,22 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In see, the ee says ee.",
+  "teacherNote": "ee → /ē/ (decodable after L85)"
  },
  {
   "wordId": "HW-012",
   "word": "he",
   "lessonIntroduced": 12,
   "regularPhonemes": "h = /h/",
-  "irregularPhoneme": "e → /ē/ (open syllable, L68)",
+  "irregularPhoneme": "e → /ē/",
   "irregularGraphemes": [
    "e"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 68,
-  "visualCue": "Draw a ❤ over \"e\" in \"he\" — e → /ē/ (open syllable, L68). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"e\" in \"he\": e → /ē/ (open syllable, L68). Sound out the rest.",
   "practiceSentence": "He sat on the cot.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -259,20 +281,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In he, the e says ee.",
+  "teacherNote": "e → /ē/ (open syllable, L68)"
  },
  {
   "wordId": "HW-013",
   "word": "be",
   "lessonIntroduced": 13,
   "regularPhonemes": "b = /b/",
-  "irregularPhoneme": "e → /ē/ (open syllable, L68)",
+  "irregularPhoneme": "e → /ē/",
   "irregularGraphemes": [
    "e"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 68,
-  "visualCue": "Draw a ❤ over \"e\" in \"be\" — e → /ē/ (open syllable, L68). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"e\" in \"be\": e → /ē/ (open syllable, L68). Sound out the rest.",
   "practiceSentence": "Bob will be on the bus.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -280,20 +304,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In be, the e says ee.",
+  "teacherNote": "e → /ē/ (open syllable, L68)"
  },
  {
   "wordId": "HW-014",
   "word": "me",
   "lessonIntroduced": 13,
   "regularPhonemes": "m = /m/",
-  "irregularPhoneme": "e → /ē/ (open syllable, L68)",
+  "irregularPhoneme": "e → /ē/",
   "irregularGraphemes": [
    "e"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 68,
-  "visualCue": "Draw a ❤ over \"e\" in \"me\" — e → /ē/ (open syllable, L68). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"e\" in \"me\": e → /ē/ (open syllable, L68). Sound out the rest.",
   "practiceSentence": "Dad hugs me.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -301,20 +327,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In me, the e says ee.",
+  "teacherNote": "e → /ē/ (open syllable, L68)"
  },
  {
   "wordId": "HW-015",
   "word": "from",
   "lessonIntroduced": 14,
   "regularPhonemes": "f = /f/, r = /r/, m = /m/",
-  "irregularPhoneme": "o → /ŭ/ (expected /ŏ/)",
+  "irregularPhoneme": "o → /ŭ/",
   "irregularGraphemes": [
    "o"
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"from\" — o → /ŭ/ (expected /ŏ/). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"from\": o → /ŭ/ (expected /ŏ/). Sound out the rest.",
   "practiceSentence": "The gift is from Mom.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -322,20 +350,22 @@
     2,
     3
    ]
-  ]
+  ],
+  "kidTip": "In from, the o says uh.",
+  "teacherNote": "o → /ŭ/ (expected /ŏ/)"
  },
  {
   "wordId": "HW-016",
   "word": "look",
   "lessonIntroduced": 15,
   "regularPhonemes": "l = /l/, k = /k/",
-  "irregularPhoneme": "oo → /oo/ as in book (decodable after L89)",
+  "irregularPhoneme": "oo → /ŏŏ/",
   "irregularGraphemes": [
    "oo"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 89,
-  "visualCue": "Draw a ❤ over \"oo\" in \"look\" — oo → /oo/ as in book (decodable after L89). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"oo\" in \"look\": oo → /oo/ as in book (decodable after L89). Sound out the rest.",
   "practiceSentence": "Look at the red bug.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -343,20 +373,22 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In look, the oo says the sound in book.",
+  "teacherNote": "oo → /oo/ as in book (decodable after L89)"
  },
  {
   "wordId": "HW-017",
   "word": "book",
   "lessonIntroduced": 15,
   "regularPhonemes": "b = /b/, k = /k/",
-  "irregularPhoneme": "oo → /oo/ as in book (decodable after L89)",
+  "irregularPhoneme": "oo → /ŏŏ/",
   "irregularGraphemes": [
    "oo"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 89,
-  "visualCue": "Draw a ❤ over \"oo\" in \"book\" — oo → /oo/ as in book (decodable after L89). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"oo\" in \"book\": oo → /oo/ as in book (decodable after L89). Sound out the rest.",
   "practiceSentence": "The book is on the bed.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -364,21 +396,23 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In book, the oo says the sound in book.",
+  "teacherNote": "oo → /oo/ as in book (decodable after L89)"
  },
  {
   "wordId": "HW-018",
   "word": "are",
   "lessonIntroduced": 16,
   "regularPhonemes": "ar = /ar/ (after L77)",
-  "irregularPhoneme": "e is silent (no Magic E job)",
+  "irregularPhoneme": "e is silent",
   "irregularGraphemes": [
    "e",
    "ar"
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"e\" in \"are\" — e is silent (no Magic E job). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"e\" in \"are\": e is silent (no Magic E job). Sound out the rest.",
   "practiceSentence": "The pups are in the tub.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -390,7 +424,9 @@
     0,
     2
    ]
-  ]
+  ],
+  "kidTip": "In are, the e is silent.",
+  "teacherNote": "e is silent (no Magic E job)"
  },
  {
   "wordId": "HW-019",
@@ -404,7 +440,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"a\" in \"was\" — a → /ŭ/, s → /z/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"a\" in \"was\": a → /ŭ/, s → /z/. Sound out the rest.",
   "practiceSentence": "The cat was in the box.",
   "avatarLevel": 2,
   "heartSpans": [
@@ -416,7 +452,9 @@
     2,
     3
    ]
-  ]
+  ],
+  "kidTip": "In was, the a says uh and the s says zzz.",
+  "teacherNote": "a → /ŭ/, s → /z/"
  },
  {
   "wordId": "HW-020",
@@ -429,7 +467,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ou\" in \"you\" — ou → /oo/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ou\" in \"you\": ou → /oo/. Sound out the rest.",
   "practiceSentence": "Can you hop?",
   "avatarLevel": 3,
   "heartSpans": [
@@ -437,21 +475,23 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In you, the ou says oo.",
+  "teacherNote": "ou → /oo/"
  },
  {
   "wordId": "HW-021",
   "word": "what",
   "lessonIntroduced": 19,
   "regularPhonemes": "t = /t/; wh = /w/ (after L50)",
-  "irregularPhoneme": "a → /ŭ/ (expected /ă/)",
+  "irregularPhoneme": "a → /ŭ/",
   "irregularGraphemes": [
    "a",
    "wh"
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"a\" in \"what\" — a → /ŭ/ (expected /ă/). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"a\" in \"what\": a → /ŭ/ (expected /ă/). Sound out the rest.",
   "practiceSentence": "What is in the bag?",
   "avatarLevel": 3,
   "heartSpans": [
@@ -463,20 +503,22 @@
     0,
     2
    ]
-  ]
+  ],
+  "kidTip": "In what, the a says uh.",
+  "teacherNote": "a → /ŭ/ (expected /ă/)"
  },
  {
   "wordId": "HW-022",
   "word": "have",
   "lessonIntroduced": 20,
   "regularPhonemes": "h = /h/, a = /ă/, v = /v/",
-  "irregularPhoneme": "e is silent (English words don't end in v)",
+  "irregularPhoneme": "e is silent",
   "irregularGraphemes": [
    "e"
   ],
   "heartStartIndex": 4,
   "becomesDecodableAt": 62,
-  "visualCue": "Draw a ❤ over \"e\" in \"have\" — e is silent (English words don't end in v). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"e\" in \"have\": e is silent (English words don't end in v). Sound out the rest.",
   "practiceSentence": "I have a red hat.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -484,20 +526,22 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In have, the e is silent.",
+  "teacherNote": "e is silent (English words don't end in v)"
  },
  {
   "wordId": "HW-023",
   "word": "his",
   "lessonIntroduced": 21,
   "regularPhonemes": "h = /h/, i = /ĭ/",
-  "irregularPhoneme": "s → /z/ (expected /s/)",
+  "irregularPhoneme": "s → /z/",
   "irregularGraphemes": [
    "s"
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"s\" in \"his\" — s → /z/ (expected /s/). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"s\" in \"his\": s → /z/ (expected /s/). Sound out the rest.",
   "practiceSentence": "Ken got his cap.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -505,20 +549,22 @@
     2,
     3
    ]
-  ]
+  ],
+  "kidTip": "In his, the s says zzz.",
+  "teacherNote": "s → /z/ (expected /s/)"
  },
  {
   "wordId": "HW-024",
   "word": "has",
   "lessonIntroduced": 21,
   "regularPhonemes": "h = /h/, a = /ă/",
-  "irregularPhoneme": "s → /z/ (expected /s/)",
+  "irregularPhoneme": "s → /z/",
   "irregularGraphemes": [
    "s"
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"s\" in \"has\" — s → /z/ (expected /s/). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"s\" in \"has\": s → /z/ (expected /s/). Sound out the rest.",
   "practiceSentence": "Meg has a pet rat.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -526,7 +572,9 @@
     2,
     3
    ]
-  ]
+  ],
+  "kidTip": "In has, the s says zzz.",
+  "teacherNote": "s → /z/ (expected /s/)"
  },
  {
   "wordId": "HW-025",
@@ -539,7 +587,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"our\" in \"your\" — our → /or/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"our\" in \"your\": our → /or/. Sound out the rest.",
   "practiceSentence": "Is this your hat?",
   "avatarLevel": 3,
   "heartSpans": [
@@ -547,20 +595,22 @@
     1,
     4
    ]
-  ]
+  ],
+  "kidTip": "In your, the our says or.",
+  "teacherNote": "our → /or/"
  },
  {
   "wordId": "HW-026",
   "word": "want",
   "lessonIntroduced": 23,
   "regularPhonemes": "w = /w/, n = /n/, t = /t/",
-  "irregularPhoneme": "a → /ŏ/ (decodable after L94)",
+  "irregularPhoneme": "a → /ŏ/",
   "irregularGraphemes": [
    "a"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 94,
-  "visualCue": "Draw a ❤ over \"a\" in \"want\" — a → /ŏ/ (decodable after L94). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"a\" in \"want\": a → /ŏ/ (decodable after L94). Sound out the rest.",
   "practiceSentence": "I want a red cup.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -568,20 +618,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In want, the a says aw.",
+  "teacherNote": "a → /ŏ/ (decodable after L94)"
  },
  {
   "wordId": "HW-027",
   "word": "go",
   "lessonIntroduced": 24,
   "regularPhonemes": "g = /g/",
-  "irregularPhoneme": "o → /ō/ (open syllable, L68)",
+  "irregularPhoneme": "o → /ō/",
   "irregularGraphemes": [
    "o"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 68,
-  "visualCue": "Draw a ❤ over \"o\" in \"go\" — o → /ō/ (open syllable, L68). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"go\": o → /ō/ (open syllable, L68). Sound out the rest.",
   "practiceSentence": "We can go to the pond.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -589,63 +641,46 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In go, the o says oh.",
+  "teacherNote": "o → /ō/ (open syllable, L68)"
  },
  {
   "wordId": "HW-028",
   "word": "no",
   "lessonIntroduced": 24,
   "regularPhonemes": "n = /n/",
-  "irregularPhoneme": "o → /ō/ (open syllable, L68)",
+  "irregularPhoneme": "o → /ō/",
   "irregularGraphemes": [
    "o"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 68,
-  "visualCue": "Draw a ❤ over \"o\" in \"no\" — o → /ō/ (open syllable, L68). Sound out the rest.",
-  "practiceSentence": "No, the cat is not wet.",
+  "visualCue": "Draw a ❤ over \"o\" in \"no\": o → /ō/ (open syllable, L68). Sound out the rest.",
+  "practiceSentence": "The cat has no hat.",
   "avatarLevel": 3,
   "heartSpans": [
    [
     1,
     2
    ]
-  ]
- },
- {
-  "wordId": "HW-029",
-  "word": "so",
-  "lessonIntroduced": 24,
-  "regularPhonemes": "s = /s/",
-  "irregularPhoneme": "o → /ō/ (open syllable, L68)",
-  "irregularGraphemes": [
-   "o"
   ],
-  "heartStartIndex": 2,
-  "becomesDecodableAt": 68,
-  "visualCue": "Draw a ❤ over \"o\" in \"so\" — o → /ō/ (open syllable, L68). Sound out the rest.",
-  "practiceSentence": "The pup is so fun.",
-  "avatarLevel": 3,
-  "heartSpans": [
-   [
-    1,
-    2
-   ]
-  ]
+  "kidTip": "In no, the o says oh.",
+  "teacherNote": "o → /ō/ (open syllable, L68)"
  },
  {
   "wordId": "HW-030",
   "word": "goes",
   "lessonIntroduced": 25,
   "regularPhonemes": "g = /g/",
-  "irregularPhoneme": "oe → /ō/ (L86), s → /z/",
+  "irregularPhoneme": "oe → /ō/, s → /z/",
   "irregularGraphemes": [
    "oe",
    "s"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 86,
-  "visualCue": "Draw a ❤ over \"oe\" in \"goes\" — oe → /ō/ (L86), s → /z/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"oe\" in \"goes\": oe → /ō/ (L86), s → /z/. Sound out the rest.",
   "practiceSentence": "Rex goes to the den.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -657,7 +692,32 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In goes, the oe says oh and the s says zzz.",
+  "teacherNote": "oe → /ō/ (L86), s → /z/"
+ },
+ {
+  "wordId": "HW-029",
+  "word": "so",
+  "lessonIntroduced": 25,
+  "regularPhonemes": "s = /s/",
+  "irregularPhoneme": "o → /ō/",
+  "irregularGraphemes": [
+   "o"
+  ],
+  "heartStartIndex": 2,
+  "becomesDecodableAt": 68,
+  "visualCue": "Draw a ❤ over \"o\" in \"so\": o → /ō/ (open syllable, L68). Sound out the rest.",
+  "practiceSentence": "The pup is so fun.",
+  "avatarLevel": 3,
+  "heartSpans": [
+   [
+    1,
+    2
+   ]
+  ],
+  "kidTip": "In so, the o says oh.",
+  "teacherNote": "o → /ō/ (open syllable, L68) Planned for lesson 24; taught in lesson 25 so no lesson introduces more than 2 heart words."
  },
  {
   "wordId": "HW-031",
@@ -671,7 +731,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ay\" in \"says\" — ay → /ĕ/, s → /z/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ay\" in \"says\": ay → /ĕ/, s → /z/. Sound out the rest.",
   "practiceSentence": "Mom says it is hot.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -683,21 +743,23 @@
     0,
     1
    ]
-  ]
+  ],
+  "kidTip": "In says, the ay says eh and the s says zzz.",
+  "teacherNote": "ay → /ĕ/, s → /z/"
  },
  {
   "wordId": "HW-032",
   "word": "she",
   "lessonIntroduced": 27,
   "regularPhonemes": "sh = /sh/ (after L45)",
-  "irregularPhoneme": "e → /ē/ (open syllable, L68)",
+  "irregularPhoneme": "e → /ē/",
   "irregularGraphemes": [
    "e",
    "sh"
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": 68,
-  "visualCue": "Draw a ❤ over \"e\" in \"she\" — e → /ē/ (open syllable, L68). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"e\" in \"she\": e → /ē/ (open syllable, L68). Sound out the rest.",
   "practiceSentence": "She can run fast.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -709,20 +771,22 @@
     0,
     2
    ]
-  ]
+  ],
+  "kidTip": "In she, the e says ee.",
+  "teacherNote": "e → /ē/ (open syllable, L68)"
  },
  {
   "wordId": "HW-033",
   "word": "we",
   "lessonIntroduced": 27,
   "regularPhonemes": "w = /w/",
-  "irregularPhoneme": "e → /ē/ (open syllable, L68)",
+  "irregularPhoneme": "e → /ē/",
   "irregularGraphemes": [
    "e"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 68,
-  "visualCue": "Draw a ❤ over \"e\" in \"we\" — e → /ē/ (open syllable, L68). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"e\" in \"we\": e → /ē/ (open syllable, L68). Sound out the rest.",
   "practiceSentence": "We sit in the sun.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -730,20 +794,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In we, the e says ee.",
+  "teacherNote": "e → /ē/ (open syllable, L68)"
  },
  {
   "wordId": "HW-034",
   "word": "they",
   "lessonIntroduced": 28,
   "regularPhonemes": "th = /th/ (after L46)",
-  "irregularPhoneme": "ey → /ā/ (decodable after L114)",
+  "irregularPhoneme": "ey → /ā/",
   "irregularGraphemes": [
    "ey"
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": 114,
-  "visualCue": "Draw a ❤ over \"ey\" in \"they\" — ey → /ā/ (decodable after L114). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ey\" in \"they\": ey → /ā/ (decodable after L114). Sound out the rest.",
   "practiceSentence": "They ran up the hill.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -751,7 +817,9 @@
     2,
     4
    ]
-  ]
+  ],
+  "kidTip": "In they, the ey says ay.",
+  "teacherNote": "ey → /ā/ (decodable after L114)"
  },
  {
   "wordId": "HW-035",
@@ -764,7 +832,7 @@
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"eir\" in \"their\" — eir → /air/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"eir\" in \"their\": eir → /air/. Sound out the rest.",
   "practiceSentence": "Their dog is big.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -772,7 +840,9 @@
     2,
     5
    ]
-  ]
+  ],
+  "kidTip": "In their, the eir says air.",
+  "teacherNote": "eir → /air/"
  },
  {
   "wordId": "HW-036",
@@ -785,7 +855,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ere\" in \"were\" — ere → /er/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ere\" in \"were\": ere → /er/. Sound out the rest.",
   "practiceSentence": "The kids were at camp.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -793,20 +863,22 @@
     1,
     4
    ]
-  ]
+  ],
+  "kidTip": "In were, the ere says er.",
+  "teacherNote": "ere → /er/"
  },
  {
   "wordId": "HW-037",
   "word": "talk",
   "lessonIntroduced": 31,
   "regularPhonemes": "t = /t/, k = /k/",
-  "irregularPhoneme": "al → /aw/ (l is silent)",
+  "irregularPhoneme": "al → /aw/",
   "irregularGraphemes": [
    "al"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"al\" in \"talk\" — al → /aw/ (l is silent). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"al\" in \"talk\": al → /aw/ (l is silent). Sound out the rest.",
   "practiceSentence": "We can talk in the tent.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -814,20 +886,22 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In talk, the al says aw.",
+  "teacherNote": "al → /aw/ (l is silent)"
  },
  {
   "wordId": "HW-038",
   "word": "walk",
   "lessonIntroduced": 31,
   "regularPhonemes": "w = /w/, k = /k/",
-  "irregularPhoneme": "al → /aw/ (l is silent)",
+  "irregularPhoneme": "al → /aw/",
   "irregularGraphemes": [
    "al"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"al\" in \"walk\" — al → /aw/ (l is silent). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"al\" in \"walk\": al → /aw/ (l is silent). Sound out the rest.",
   "practiceSentence": "Let's walk to the pond.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -835,20 +909,22 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In walk, the al says aw.",
+  "teacherNote": "al → /aw/ (l is silent)"
  },
  {
   "wordId": "HW-039",
   "word": "could",
   "lessonIntroduced": 32,
   "regularPhonemes": "c = /k/, d = /d/",
-  "irregularPhoneme": "oul → /oo/ (l is silent)",
+  "irregularPhoneme": "oul → /ŏŏ/",
   "irregularGraphemes": [
    "oul"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"oul\" in \"could\" — oul → /oo/ (l is silent). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"oul\" in \"could\": oul → /oo/ (l is silent). Sound out the rest.",
   "practiceSentence": "Could you help me?",
   "avatarLevel": 3,
   "heartSpans": [
@@ -856,20 +932,22 @@
     1,
     4
    ]
-  ]
+  ],
+  "kidTip": "In could, the oul says the sound in book.",
+  "teacherNote": "oul → /oo/ (l is silent)"
  },
  {
   "wordId": "HW-040",
   "word": "would",
   "lessonIntroduced": 32,
   "regularPhonemes": "w = /w/, d = /d/",
-  "irregularPhoneme": "oul → /oo/ (l is silent)",
+  "irregularPhoneme": "oul → /ŏŏ/",
   "irregularGraphemes": [
    "oul"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"oul\" in \"would\" — oul → /oo/ (l is silent). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"oul\" in \"would\": oul → /oo/ (l is silent). Sound out the rest.",
   "practiceSentence": "Would you like a snack?",
   "avatarLevel": 3,
   "heartSpans": [
@@ -877,41 +955,22 @@
     1,
     4
    ]
-  ]
- },
- {
-  "wordId": "HW-041",
-  "word": "should",
-  "lessonIntroduced": 32,
-  "regularPhonemes": "sh = /sh/, d = /d/",
-  "irregularPhoneme": "oul → /oo/ (l is silent)",
-  "irregularGraphemes": [
-   "oul"
   ],
-  "heartStartIndex": 3,
-  "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"oul\" in \"should\" — oul → /oo/ (l is silent). Sound out the rest.",
-  "practiceSentence": "You should get in bed.",
-  "avatarLevel": 3,
-  "heartSpans": [
-   [
-    2,
-    5
-   ]
-  ]
+  "kidTip": "In would, the oul says the sound in book.",
+  "teacherNote": "oul → /oo/ (l is silent)"
  },
  {
   "wordId": "HW-042",
   "word": "or",
   "lessonIntroduced": 33,
-  "regularPhonemes": "—",
-  "irregularPhoneme": "or → /or/ (decodable after L78)",
+  "regularPhonemes": "",
+  "irregularPhoneme": "or → /or/",
   "irregularGraphemes": [
    "or"
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": 78,
-  "visualCue": "Draw a ❤ over \"or\" in \"or\" — or → /or/ (decodable after L78). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"or\" in \"or\": or → /or/ (decodable after L78). Sound out the rest.",
   "practiceSentence": "Is it a cat or a rat?",
   "avatarLevel": 3,
   "heartSpans": [
@@ -919,20 +978,22 @@
     0,
     2
    ]
-  ]
+  ],
+  "kidTip": "In or, the or says or.",
+  "teacherNote": "or → /or/ (decodable after L78)"
  },
  {
   "wordId": "HW-043",
   "word": "for",
   "lessonIntroduced": 33,
   "regularPhonemes": "f = /f/",
-  "irregularPhoneme": "or → /or/ (decodable after L78)",
+  "irregularPhoneme": "or → /or/",
   "irregularGraphemes": [
    "or"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 78,
-  "visualCue": "Draw a ❤ over \"or\" in \"for\" — or → /or/ (decodable after L78). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"or\" in \"for\": or → /or/ (decodable after L78). Sound out the rest.",
   "practiceSentence": "This gift is for you.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -940,7 +1001,9 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In for, the or says or.",
+  "teacherNote": "or → /or/ (decodable after L78)"
  },
  {
   "wordId": "HW-044",
@@ -953,7 +1016,7 @@
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ere\" in \"there\" — ere → /air/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ere\" in \"there\": ere → /air/. Sound out the rest.",
   "practiceSentence": "The bus is over there.",
   "avatarLevel": 3,
   "heartSpans": [
@@ -961,7 +1024,9 @@
     2,
     5
    ]
-  ]
+  ],
+  "kidTip": "In there, the ere says air.",
+  "teacherNote": "ere → /air/"
  },
  {
   "wordId": "HW-045",
@@ -974,7 +1039,7 @@
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ere\" in \"where\" — ere → /air/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ere\" in \"where\": ere → /air/. Sound out the rest.",
   "practiceSentence": "Where is my hat?",
   "avatarLevel": 3,
   "heartSpans": [
@@ -982,34 +1047,15 @@
     2,
     5
    ]
-  ]
- },
- {
-  "wordId": "HW-046",
-  "word": "here",
-  "lessonIntroduced": 34,
-  "regularPhonemes": "h = /h/",
-  "irregularPhoneme": "ere → /ear/",
-  "irregularGraphemes": [
-   "ere"
   ],
-  "heartStartIndex": 2,
-  "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ere\" in \"here\" — ere → /ear/. Sound out the rest.",
-  "practiceSentence": "Come sit here.",
-  "avatarLevel": 3,
-  "heartSpans": [
-   [
-    1,
-    4
-   ]
-  ]
+  "kidTip": "In where, the ere says air.",
+  "teacherNote": "ere → /air/"
  },
  {
   "wordId": "HW-047",
   "word": "who",
   "lessonIntroduced": 35,
-  "regularPhonemes": "—",
+  "regularPhonemes": "",
   "irregularPhoneme": "wh → /h/, o → /oo/",
   "irregularGraphemes": [
    "wh",
@@ -1017,7 +1063,7 @@
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"wh\" in \"who\" — wh → /h/, o → /oo/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"wh\" in \"who\": wh → /h/, o → /oo/. Sound out the rest.",
   "practiceSentence": "Who is at the door?",
   "avatarLevel": 4,
   "heartSpans": [
@@ -1029,20 +1075,45 @@
     2,
     3
    ]
-  ]
+  ],
+  "kidTip": "In who, the wh says huh and the o says oo.",
+  "teacherNote": "wh → /h/, o → /oo/"
+ },
+ {
+  "wordId": "HW-041",
+  "word": "should",
+  "lessonIntroduced": 35,
+  "regularPhonemes": "sh = /sh/, d = /d/",
+  "irregularPhoneme": "oul → /ŏŏ/",
+  "irregularGraphemes": [
+   "oul"
+  ],
+  "heartStartIndex": 3,
+  "becomesDecodableAt": "Never",
+  "visualCue": "Draw a ❤ over \"oul\" in \"should\": oul → /oo/ (l is silent). Sound out the rest.",
+  "practiceSentence": "You should get in bed.",
+  "avatarLevel": 4,
+  "heartSpans": [
+   [
+    2,
+    5
+   ]
+  ],
+  "kidTip": "In should, the oul says the sound in book.",
+  "teacherNote": "oul → /oo/ (l is silent) Planned for lesson 32; taught in lesson 35 so no lesson introduces more than 2 heart words."
  },
  {
   "wordId": "HW-048",
   "word": "by",
   "lessonIntroduced": 36,
   "regularPhonemes": "b = /b/",
-  "irregularPhoneme": "y → /ī/ (decodable after L73)",
+  "irregularPhoneme": "y → /ī/",
   "irregularGraphemes": [
    "y"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 73,
-  "visualCue": "Draw a ❤ over \"y\" in \"by\" — y → /ī/ (decodable after L73). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"y\" in \"by\": y → /ī/ (decodable after L73). Sound out the rest.",
   "practiceSentence": "Sit by me.",
   "avatarLevel": 4,
   "heartSpans": [
@@ -1050,20 +1121,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In by, the y says eye.",
+  "teacherNote": "y → /ī/ (decodable after L73)"
  },
  {
   "wordId": "HW-049",
   "word": "my",
   "lessonIntroduced": 36,
   "regularPhonemes": "m = /m/",
-  "irregularPhoneme": "y → /ī/ (decodable after L73)",
+  "irregularPhoneme": "y → /ī/",
   "irregularGraphemes": [
    "y"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 73,
-  "visualCue": "Draw a ❤ over \"y\" in \"my\" — y → /ī/ (decodable after L73). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"y\" in \"my\": y → /ī/ (decodable after L73). Sound out the rest.",
   "practiceSentence": "My dog can dig.",
   "avatarLevel": 4,
   "heartSpans": [
@@ -1071,7 +1144,9 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In my, the y says eye.",
+  "teacherNote": "y → /ī/ (decodable after L73)"
  },
  {
   "wordId": "HW-050",
@@ -1085,7 +1160,7 @@
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"one\" — o → /wŭ/, e is silent. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"one\": o → /wŭ/, e is silent. Sound out the rest.",
   "practiceSentence": "I have one red pen.",
   "avatarLevel": 4,
   "heartSpans": [
@@ -1097,7 +1172,9 @@
     2,
     3
    ]
-  ]
+  ],
+  "kidTip": "In one, the o says wuh and the e is silent.",
+  "teacherNote": "o → /wŭ/, e is silent"
  },
  {
   "wordId": "HW-051",
@@ -1110,7 +1187,7 @@
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"once\" — o → /wŭ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"once\": o → /wŭ/. Sound out the rest.",
   "practiceSentence": "Once, a fox got lost.",
   "avatarLevel": 4,
   "heartSpans": [
@@ -1118,21 +1195,23 @@
     0,
     1
    ]
-  ]
+  ],
+  "kidTip": "In once, the o says wuh.",
+  "teacherNote": "o → /wŭ/"
  },
  {
   "wordId": "HW-052",
   "word": "two",
   "lessonIntroduced": 38,
   "regularPhonemes": "t = /t/",
-  "irregularPhoneme": "w is silent, o → /oo/",
+  "irregularPhoneme": "o → /oo/, w is silent",
   "irregularGraphemes": [
    "w",
    "o"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"w\" in \"two\" — w is silent, o → /oo/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"w\" in \"two\": w is silent, o → /oo/. Sound out the rest.",
   "practiceSentence": "I have two pets.",
   "avatarLevel": 4,
   "heartSpans": [
@@ -1144,7 +1223,32 @@
     2,
     3
    ]
-  ]
+  ],
+  "kidTip": "In two, the o says oo and the w is silent.",
+  "teacherNote": "w is silent, o → /oo/"
+ },
+ {
+  "wordId": "HW-046",
+  "word": "here",
+  "lessonIntroduced": 38,
+  "regularPhonemes": "h = /h/",
+  "irregularPhoneme": "ere → /ear/",
+  "irregularGraphemes": [
+   "ere"
+  ],
+  "heartStartIndex": 2,
+  "becomesDecodableAt": "Never",
+  "visualCue": "Draw a ❤ over \"ere\" in \"here\": ere → /ear/. Sound out the rest.",
+  "practiceSentence": "Come sit here.",
+  "avatarLevel": 4,
+  "heartSpans": [
+   [
+    1,
+    4
+   ]
+  ],
+  "kidTip": "In here, the ere says ear.",
+  "teacherNote": "ere → /ear/ Planned for lesson 34; taught in lesson 38 so no lesson introduces more than 2 heart words."
  },
  {
   "wordId": "HW-053",
@@ -1158,7 +1262,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"oe\" in \"does\" — oe → /ŭ/, s → /z/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"oe\" in \"does\": oe → /ŭ/, s → /z/. Sound out the rest.",
   "practiceSentence": "Does the dog like to swim?",
   "avatarLevel": 4,
   "heartSpans": [
@@ -1170,7 +1274,9 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In does, the oe says uh and the s says zzz.",
+  "teacherNote": "oe → /ŭ/, s → /z/"
  },
  {
   "wordId": "HW-054",
@@ -1183,7 +1289,7 @@
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"a\" in \"any\" — a → /ĕ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"a\" in \"any\": a → /ĕ/. Sound out the rest.",
   "practiceSentence": "Is there any jam?",
   "avatarLevel": 4,
   "heartSpans": [
@@ -1191,7 +1297,9 @@
     0,
     1
    ]
-  ]
+  ],
+  "kidTip": "In any, the a says eh.",
+  "teacherNote": "a → /ĕ/"
  },
  {
   "wordId": "HW-055",
@@ -1204,7 +1312,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"a\" in \"many\" — a → /ĕ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"a\" in \"many\": a → /ĕ/. Sound out the rest.",
   "practiceSentence": "Many kids swim.",
   "avatarLevel": 4,
   "heartSpans": [
@@ -1212,7 +1320,9 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In many, the a says eh.",
+  "teacherNote": "a → /ĕ/"
  },
  {
   "wordId": "HW-056",
@@ -1226,7 +1336,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"come\" — o → /ŭ/, e is silent. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"come\": o → /ŭ/, e is silent. Sound out the rest.",
   "practiceSentence": "Come and sit with us.",
   "avatarLevel": 4,
   "heartSpans": [
@@ -1238,7 +1348,9 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In come, the o says uh and the e is silent.",
+  "teacherNote": "o → /ŭ/, e is silent"
  },
  {
   "wordId": "HW-057",
@@ -1252,7 +1364,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"some\" — o → /ŭ/, e is silent. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"some\": o → /ŭ/, e is silent. Sound out the rest.",
   "practiceSentence": "Can I have some milk?",
   "avatarLevel": 4,
   "heartSpans": [
@@ -1264,20 +1376,22 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In some, the o says uh and the e is silent.",
+  "teacherNote": "o → /ŭ/, e is silent"
  },
  {
   "wordId": "HW-058",
   "word": "full",
   "lessonIntroduced": 42,
   "regularPhonemes": "f = /f/, ll = /l/",
-  "irregularPhoneme": "u → /oo/ (decodable after L89)",
+  "irregularPhoneme": "u → /ŏŏ/",
   "irregularGraphemes": [
    "u"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 89,
-  "visualCue": "Draw a ❤ over \"u\" in \"full\" — u → /oo/ (decodable after L89). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"u\" in \"full\": u → /oo/ (decodable after L89). Sound out the rest.",
   "practiceSentence": "The cup is full.",
   "avatarLevel": 5,
   "heartSpans": [
@@ -1285,20 +1399,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In full, the u says the sound in book.",
+  "teacherNote": "u → /oo/ (decodable after L89)"
  },
  {
   "wordId": "HW-059",
   "word": "pull",
   "lessonIntroduced": 42,
   "regularPhonemes": "p = /p/, ll = /l/",
-  "irregularPhoneme": "u → /oo/ (decodable after L89)",
+  "irregularPhoneme": "u → /ŏŏ/",
   "irregularGraphemes": [
    "u"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 89,
-  "visualCue": "Draw a ❤ over \"u\" in \"pull\" — u → /oo/ (decodable after L89). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"u\" in \"pull\": u → /oo/ (decodable after L89). Sound out the rest.",
   "practiceSentence": "Pull the sled up the hill.",
   "avatarLevel": 5,
   "heartSpans": [
@@ -1306,20 +1422,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In pull, the u says the sound in book.",
+  "teacherNote": "u → /oo/ (decodable after L89)"
  },
  {
   "wordId": "HW-060",
   "word": "push",
   "lessonIntroduced": 45,
   "regularPhonemes": "p = /p/, sh = /sh/",
-  "irregularPhoneme": "u → /oo/ (decodable after L89)",
+  "irregularPhoneme": "u → /ŏŏ/",
   "irregularGraphemes": [
    "u"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 89,
-  "visualCue": "Draw a ❤ over \"u\" in \"push\" — u → /oo/ (decodable after L89). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"u\" in \"push\": u → /oo/ (decodable after L89). Sound out the rest.",
   "practiceSentence": "Push the cart to the shop.",
   "avatarLevel": 5,
   "heartSpans": [
@@ -1327,21 +1445,23 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In push, the u says the sound in book.",
+  "teacherNote": "u → /oo/ (decodable after L89)"
  },
  {
   "wordId": "HW-061",
   "word": "why",
   "lessonIntroduced": 48,
   "regularPhonemes": "wh = /w/ (after L50)",
-  "irregularPhoneme": "y → /ī/ (decodable after L73)",
+  "irregularPhoneme": "y → /ī/",
   "irregularGraphemes": [
    "y",
    "wh"
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": 73,
-  "visualCue": "Draw a ❤ over \"y\" in \"why\" — y → /ī/ (decodable after L73). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"y\" in \"why\": y → /ī/ (decodable after L73). Sound out the rest.",
   "practiceSentence": "Why is the dog wet?",
   "avatarLevel": 5,
   "heartSpans": [
@@ -1353,20 +1473,22 @@
     0,
     2
    ]
-  ]
+  ],
+  "kidTip": "In why, the y says eye.",
+  "teacherNote": "y → /ī/ (decodable after L73)"
  },
  {
   "wordId": "HW-062",
   "word": "put",
   "lessonIntroduced": 49,
   "regularPhonemes": "p = /p/, t = /t/",
-  "irregularPhoneme": "u → /oo/ (decodable after L89)",
+  "irregularPhoneme": "u → /ŏŏ/",
   "irregularGraphemes": [
    "u"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 89,
-  "visualCue": "Draw a ❤ over \"u\" in \"put\" — u → /oo/ (decodable after L89). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"u\" in \"put\": u → /oo/ (decodable after L89). Sound out the rest.",
   "practiceSentence": "Put the dish in the sink.",
   "avatarLevel": 5,
   "heartSpans": [
@@ -1374,20 +1496,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In put, the u says the sound in book.",
+  "teacherNote": "u → /oo/ (decodable after L89)"
  },
  {
   "wordId": "HW-063",
   "word": "give",
   "lessonIntroduced": 51,
   "regularPhonemes": "g = /g/, i = /ĭ/, v = /v/",
-  "irregularPhoneme": "e is silent; i stays short",
+  "irregularPhoneme": "e is silent, i stays short",
   "irregularGraphemes": [
    "e"
   ],
   "heartStartIndex": 4,
   "becomesDecodableAt": 62,
-  "visualCue": "Draw a ❤ over \"e\" in \"give\" — e is silent; i stays short. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"e\" in \"give\": e is silent; i stays short. Sound out the rest.",
   "practiceSentence": "Give the pup a bath.",
   "avatarLevel": 5,
   "heartSpans": [
@@ -1395,20 +1519,22 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In give, the e is silent and the i stays short.",
+  "teacherNote": "e is silent; i stays short"
  },
  {
   "wordId": "HW-064",
   "word": "live",
   "lessonIntroduced": 51,
   "regularPhonemes": "l = /l/, i = /ĭ/, v = /v/",
-  "irregularPhoneme": "e is silent; i stays short",
+  "irregularPhoneme": "e is silent, i stays short",
   "irregularGraphemes": [
    "e"
   ],
   "heartStartIndex": 4,
   "becomesDecodableAt": 62,
-  "visualCue": "Draw a ❤ over \"e\" in \"live\" — e is silent; i stays short. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"e\" in \"live\": e is silent; i stays short. Sound out the rest.",
   "practiceSentence": "I live on a big hill.",
   "avatarLevel": 5,
   "heartSpans": [
@@ -1416,7 +1542,9 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In live, the e is silent and the i stays short.",
+  "teacherNote": "e is silent; i stays short"
  },
  {
   "wordId": "HW-065",
@@ -1430,7 +1558,7 @@
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"a\" in \"again\" — a → /ŭ/, ai → /ĕ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"a\" in \"again\": a → /ŭ/, ai → /ĕ/. Sound out the rest.",
   "practiceSentence": "Let's sing that song again.",
   "avatarLevel": 5,
   "heartSpans": [
@@ -1442,7 +1570,9 @@
     2,
     4
    ]
-  ]
+  ],
+  "kidTip": "In again, the a says uh and the ai says eh.",
+  "teacherNote": "a → /ŭ/, ai → /ĕ/"
  },
  {
   "wordId": "HW-066",
@@ -1455,7 +1585,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ee\" in \"been\" — ee → /ĭ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ee\" in \"been\": ee → /ĭ/. Sound out the rest.",
   "practiceSentence": "I have been at camp.",
   "avatarLevel": 6,
   "heartSpans": [
@@ -1463,7 +1593,9 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In been, the ee says ih.",
+  "teacherNote": "ee → /ĭ/"
  },
  {
   "wordId": "HW-067",
@@ -1477,7 +1609,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"done\" — o → /ŭ/, e is silent. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"done\": o → /ŭ/, e is silent. Sound out the rest.",
   "practiceSentence": "The cake is done.",
   "avatarLevel": 6,
   "heartSpans": [
@@ -1489,7 +1621,9 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In done, the o says uh and the e is silent.",
+  "teacherNote": "o → /ŭ/, e is silent"
  },
  {
   "wordId": "HW-068",
@@ -1503,7 +1637,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"gone\" — o → /aw/, e is silent. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"gone\": o → /aw/, e is silent. Sound out the rest.",
   "practiceSentence": "The ice is gone.",
   "avatarLevel": 6,
   "heartSpans": [
@@ -1515,7 +1649,9 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In gone, the o says aw and the e is silent.",
+  "teacherNote": "o → /aw/, e is silent"
  },
  {
   "wordId": "HW-069",
@@ -1528,7 +1664,7 @@
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"other\" — o → /ŭ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"other\": o → /ŭ/. Sound out the rest.",
   "practiceSentence": "Use the other hand.",
   "avatarLevel": 6,
   "heartSpans": [
@@ -1536,7 +1672,9 @@
     0,
     1
    ]
-  ]
+  ],
+  "kidTip": "In other, the o says uh.",
+  "teacherNote": "o → /ŭ/"
  },
  {
   "wordId": "HW-070",
@@ -1549,7 +1687,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"mother\" — o → /ŭ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"mother\": o → /ŭ/. Sound out the rest.",
   "practiceSentence": "My mother likes to bake.",
   "avatarLevel": 6,
   "heartSpans": [
@@ -1557,12 +1695,14 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In mother, the o says uh.",
+  "teacherNote": "o → /ŭ/"
  },
  {
   "wordId": "HW-071",
   "word": "brother",
-  "lessonIntroduced": 58,
+  "lessonIntroduced": 59,
   "regularPhonemes": "br = /br/, th = /th/, er = /er/ (after L80)",
   "irregularPhoneme": "o → /ŭ/",
   "irregularGraphemes": [
@@ -1570,7 +1710,7 @@
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"brother\" — o → /ŭ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"brother\": o → /ŭ/. Sound out the rest.",
   "practiceSentence": "My brother can ride a bike.",
   "avatarLevel": 6,
   "heartSpans": [
@@ -1578,20 +1718,22 @@
     2,
     3
    ]
-  ]
+  ],
+  "kidTip": "In brother, the o says uh.",
+  "teacherNote": "o → /ŭ/ Planned for lesson 58; taught in lesson 59 so no lesson introduces more than 2 heart words."
  },
  {
   "wordId": "HW-072",
   "word": "very",
   "lessonIntroduced": 62,
   "regularPhonemes": "v = /v/, er = /er/",
-  "irregularPhoneme": "y → /ē/ (decodable after L74)",
+  "irregularPhoneme": "y → /ē/",
   "irregularGraphemes": [
    "y"
   ],
   "heartStartIndex": 4,
   "becomesDecodableAt": 74,
-  "visualCue": "Draw a ❤ over \"y\" in \"very\" — y → /ē/ (decodable after L74). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"y\" in \"very\": y → /ē/ (decodable after L74). Sound out the rest.",
   "practiceSentence": "The kite is very big.",
   "avatarLevel": 6,
   "heartSpans": [
@@ -1599,7 +1741,9 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In very, the y says ee.",
+  "teacherNote": "y → /ē/ (decodable after L74)"
  },
  {
   "wordId": "HW-073",
@@ -1612,7 +1756,7 @@
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ie\" in \"friend\" — ie → /ĕ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ie\" in \"friend\": ie → /ĕ/. Sound out the rest.",
   "practiceSentence": "My friend has a pet frog.",
   "avatarLevel": 6,
   "heartSpans": [
@@ -1620,20 +1764,22 @@
     2,
     4
    ]
-  ]
+  ],
+  "kidTip": "In friend, the ie says eh.",
+  "teacherNote": "ie → /ĕ/"
  },
  {
   "wordId": "HW-074",
   "word": "school",
   "lessonIntroduced": 66,
   "regularPhonemes": "s = /s/, oo = /ū/ (L90), l = /l/",
-  "irregularPhoneme": "ch → /k/ (decodable after L118)",
+  "irregularPhoneme": "ch → /k/",
   "irregularGraphemes": [
    "ch"
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": 118,
-  "visualCue": "Draw a ❤ over \"ch\" in \"school\" — ch → /k/ (decodable after L118). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ch\" in \"school\": ch → /k/ (decodable after L118). Sound out the rest.",
   "practiceSentence": "We ride the bus to school.",
   "avatarLevel": 6,
   "heartSpans": [
@@ -1641,7 +1787,9 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In school, the ch says kuh.",
+  "teacherNote": "ch → /k/ (decodable after L118)"
  },
  {
   "wordId": "HW-075",
@@ -1654,7 +1802,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"a\" in \"water\" — a → /aw/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"a\" in \"water\": a → /aw/. Sound out the rest.",
   "practiceSentence": "The fish swim in the water.",
   "avatarLevel": 6,
   "heartSpans": [
@@ -1662,7 +1810,9 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In water, the a says aw.",
+  "teacherNote": "a → /aw/"
  },
  {
   "wordId": "HW-076",
@@ -1675,7 +1825,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"eo\" in \"people\" — eo → /ē/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"eo\" in \"people\": eo → /ē/. Sound out the rest.",
   "practiceSentence": "Many people came to the game.",
   "avatarLevel": 7,
   "heartSpans": [
@@ -1683,20 +1833,22 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In people, the eo says ee.",
+  "teacherNote": "eo → /ē/"
  },
  {
   "wordId": "HW-077",
   "word": "because",
   "lessonIntroduced": 72,
   "regularPhonemes": "b = /b/, c = /k/, se = /z/",
-  "irregularPhoneme": "e → /ē/ (L68), au → /ŭ/",
+  "irregularPhoneme": "au → /ŭ/, e → /ē/",
   "irregularGraphemes": [
    "au"
   ],
   "heartStartIndex": 4,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"au\" in \"because\" — e → /ē/ (L68), au → /ŭ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"au\" in \"because\": e → /ē/ (L68), au → /ŭ/. Sound out the rest.",
   "practiceSentence": "I smile because I am glad.",
   "avatarLevel": 7,
   "heartSpans": [
@@ -1704,20 +1856,22 @@
     3,
     5
    ]
-  ]
+  ],
+  "kidTip": "In because, the au says uh and the e says ee.",
+  "teacherNote": "e → /ē/ (L68), au → /ŭ/"
  },
  {
   "wordId": "HW-078",
   "word": "only",
   "lessonIntroduced": 75,
   "regularPhonemes": "n = /n/, l = /l/, y = /ē/ (L74)",
-  "irregularPhoneme": "o → /ō/ in a closed syllable",
+  "irregularPhoneme": "o → /ō/",
   "irregularGraphemes": [
    "o"
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"only\" — o → /ō/ in a closed syllable. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"only\": o → /ō/ in a closed syllable. Sound out the rest.",
   "practiceSentence": "I have only one dime.",
   "avatarLevel": 7,
   "heartSpans": [
@@ -1725,7 +1879,9 @@
     0,
     1
    ]
-  ]
+  ],
+  "kidTip": "In only, the o says oh.",
+  "teacherNote": "o → /ō/ in a closed syllable"
  },
  {
   "wordId": "HW-079",
@@ -1738,7 +1894,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"our\" in \"four\" — our → /or/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"our\" in \"four\": our → /or/. Sound out the rest.",
   "practiceSentence": "A dog has four legs.",
   "avatarLevel": 7,
   "heartSpans": [
@@ -1746,7 +1902,9 @@
     1,
     4
    ]
-  ]
+  ],
+  "kidTip": "In four, the our says or.",
+  "teacherNote": "our → /or/"
  },
  {
   "wordId": "HW-080",
@@ -1760,7 +1918,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"move\" — o → /oo/, e is silent. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"move\": o → /oo/, e is silent. Sound out the rest.",
   "practiceSentence": "Move the chair to the desk.",
   "avatarLevel": 7,
   "heartSpans": [
@@ -1772,20 +1930,22 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In move, the o says oo and the e is silent.",
+  "teacherNote": "o → /oo/, e is silent"
  },
  {
   "wordId": "HW-081",
   "word": "great",
   "lessonIntroduced": 84,
   "regularPhonemes": "gr = /gr/, t = /t/",
-  "irregularPhoneme": "ea → /ā/ (decodable after L114)",
+  "irregularPhoneme": "ea → /ā/",
   "irregularGraphemes": [
    "ea"
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": 114,
-  "visualCue": "Draw a ❤ over \"ea\" in \"great\" — ea → /ā/ (decodable after L114). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ea\" in \"great\": ea → /ā/ (decodable after L114). Sound out the rest.",
   "practiceSentence": "We had a great day.",
   "avatarLevel": 8,
   "heartSpans": [
@@ -1793,7 +1953,9 @@
     2,
     4
    ]
-  ]
+  ],
+  "kidTip": "In great, the ea says ay.",
+  "teacherNote": "ea → /ā/ (decodable after L114)"
  },
  {
   "wordId": "HW-082",
@@ -1806,7 +1968,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"u\" in \"busy\" — u → /ĭ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"u\" in \"busy\": u → /ĭ/. Sound out the rest.",
   "practiceSentence": "The bees are busy.",
   "avatarLevel": 8,
   "heartSpans": [
@@ -1814,7 +1976,9 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In busy, the u says ih.",
+  "teacherNote": "u → /ĭ/"
  },
  {
   "wordId": "HW-083",
@@ -1828,7 +1992,7 @@
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"s\" in \"sure\" — s → /sh/, ure → /er/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"s\" in \"sure\": s → /sh/, ure → /er/. Sound out the rest.",
   "practiceSentence": "Are you sure it is time?",
   "avatarLevel": 8,
   "heartSpans": [
@@ -1840,7 +2004,9 @@
     1,
     4
    ]
-  ]
+  ],
+  "kidTip": "In sure, the s says shh and the ure says er.",
+  "teacherNote": "s → /sh/, ure → /er/"
  },
  {
   "wordId": "HW-084",
@@ -1853,7 +2019,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"augh\" in \"laugh\" — augh → /af/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"augh\" in \"laugh\": augh → /af/. Sound out the rest.",
   "practiceSentence": "The joke made me laugh.",
   "avatarLevel": 8,
   "heartSpans": [
@@ -1861,20 +2027,22 @@
     1,
     5
    ]
-  ]
+  ],
+  "kidTip": "In laugh, the augh says aff.",
+  "teacherNote": "augh → /af/"
  },
  {
   "wordId": "HW-085",
   "word": "eye",
   "lessonIntroduced": 95,
-  "regularPhonemes": "—",
-  "irregularPhoneme": "eye → /ī/ (whole word)",
+  "regularPhonemes": "",
+  "irregularPhoneme": "eye → /ī/",
   "irregularGraphemes": [
    "eye"
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"eye\" in \"eye\" — eye → /ī/ (whole word). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"eye\" in \"eye\": eye → /ī/ (whole word). Sound out the rest.",
   "practiceSentence": "I shut one eye.",
   "avatarLevel": 8,
   "heartSpans": [
@@ -1882,7 +2050,9 @@
     0,
     3
    ]
-  ]
+  ],
+  "kidTip": "In eye, the eye says eye.",
+  "teacherNote": "eye → /ī/ (whole word)"
  },
  {
   "wordId": "HW-086",
@@ -1895,7 +2065,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"uy\" in \"buy\" — uy → /ī/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"uy\" in \"buy\": uy → /ī/. Sound out the rest.",
   "practiceSentence": "Let's buy a toy.",
   "avatarLevel": 8,
   "heartSpans": [
@@ -1903,7 +2073,9 @@
     1,
     3
    ]
-  ]
+  ],
+  "kidTip": "In buy, the uy says eye.",
+  "teacherNote": "uy → /ī/"
  },
  {
   "wordId": "HW-087",
@@ -1916,7 +2088,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"o\" in \"women\" — o → /ĭ/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"o\" in \"women\": o → /ĭ/. Sound out the rest.",
   "practiceSentence": "The women sang a song.",
   "avatarLevel": 9,
   "heartSpans": [
@@ -1924,20 +2096,22 @@
     1,
     2
    ]
-  ]
+  ],
+  "kidTip": "In women, the o says ih.",
+  "teacherNote": "o → /ĭ/"
  },
  {
   "wordId": "HW-088",
   "word": "though",
   "lessonIntroduced": 102,
   "regularPhonemes": "th = /th/",
-  "irregularPhoneme": "ough → /ō/ (decodable after L116)",
+  "irregularPhoneme": "ough → /ō/",
   "irregularGraphemes": [
    "ough"
   ],
   "heartStartIndex": 3,
   "becomesDecodableAt": 116,
-  "visualCue": "Draw a ❤ over \"ough\" in \"though\" — ough → /ō/ (decodable after L116). Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ough\" in \"though\": ough → /ō/ (decodable after L116). Sound out the rest.",
   "practiceSentence": "It is cold, though it is sunny.",
   "avatarLevel": 9,
   "heartSpans": [
@@ -1945,7 +2119,9 @@
     2,
     6
    ]
-  ]
+  ],
+  "kidTip": "In though, the ough says oh.",
+  "teacherNote": "ough → /ō/ (decodable after L116)"
  },
  {
   "wordId": "HW-089",
@@ -1958,7 +2134,7 @@
   ],
   "heartStartIndex": 4,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ough\" in \"through\" — ough → /oo/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ough\" in \"through\": ough → /oo/. Sound out the rest.",
   "practiceSentence": "The train went through the tunnel.",
   "avatarLevel": 9,
   "heartSpans": [
@@ -1966,7 +2142,9 @@
     3,
     7
    ]
-  ]
+  ],
+  "kidTip": "In through, the ough says oo.",
+  "teacherNote": "ough → /oo/"
  },
  {
   "wordId": "HW-090",
@@ -1979,7 +2157,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ear\" in \"learn\" — ear → /er/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ear\" in \"learn\": ear → /er/. Sound out the rest.",
   "practiceSentence": "I like to learn new words.",
   "avatarLevel": 9,
   "heartSpans": [
@@ -1987,7 +2165,9 @@
     1,
     4
    ]
-  ]
+  ],
+  "kidTip": "In learn, the ear says er.",
+  "teacherNote": "ear → /er/"
  },
  {
   "wordId": "HW-091",
@@ -2000,7 +2180,7 @@
   ],
   "heartStartIndex": 2,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"ear\" in \"heart\" — ear → /ar/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"ear\" in \"heart\": ear → /ar/. Sound out the rest.",
   "practiceSentence": "Put your hand on your heart.",
   "avatarLevel": 9,
   "heartSpans": [
@@ -2008,7 +2188,9 @@
     1,
     4
    ]
-  ]
+  ],
+  "kidTip": "In heart, the ear says ar.",
+  "teacherNote": "ear → /ar/"
  },
  {
   "wordId": "HW-092",
@@ -2021,7 +2203,7 @@
   ],
   "heartStartIndex": 1,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"wh\" in \"whole\" — wh → /h/. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"wh\" in \"whole\": wh → /h/. Sound out the rest.",
   "practiceSentence": "I ate the whole pie.",
   "avatarLevel": 9,
   "heartSpans": [
@@ -2029,7 +2211,9 @@
     0,
     2
    ]
-  ]
+  ],
+  "kidTip": "In whole, the wh says huh.",
+  "teacherNote": "wh → /h/"
  },
  {
   "wordId": "HW-093",
@@ -2042,7 +2226,7 @@
   ],
   "heartStartIndex": 4,
   "becomesDecodableAt": "Never",
-  "visualCue": "Draw a ❤ over \"w\" in \"answer\" — w is silent. Sound out the rest.",
+  "visualCue": "Draw a ❤ over \"w\" in \"answer\": w is silent. Sound out the rest.",
   "practiceSentence": "Raise your hand to answer.",
   "avatarLevel": 9,
   "heartSpans": [
@@ -2050,6 +2234,8 @@
     3,
     4
    ]
-  ]
+  ],
+  "kidTip": "In answer, the w is silent.",
+  "teacherNote": "w is silent"
  }
 ]

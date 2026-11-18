@@ -9,6 +9,7 @@ import { loadVoices, say, type VoiceOption } from "../src/lib/audio/audio";
 import { TIERS, tierForLesson } from "../src/lib/progression/xp";
 import { cleanCode, useProfiles, type Profile, type Skill } from "../src/store/profiles";
 import { useSettings } from "../src/store/settings";
+import { CloudCard, CloudRoster, useCloudSignedIn } from "../src/components/cloud";
 import { font, ink, role, surface } from "../src/theme/tokens";
 
 const APP_NAME: string = String(process.env.EXPO_PUBLIC_APP_NAME || "Lit Labs");
@@ -262,6 +263,7 @@ export default function GrownUps() {
   const [sel, setSel] = useState<string | null>(profiles[0]?.id ?? null);
   const [tab, setTab] = useState<"parent" | "teacher" | "settings">("parent");
   const settings = useSettings();
+  const cloudOn = useCloudSignedIn();
   const { width } = useWindowDimensions();
   const p = profiles.find((x) => x.id === sel) ?? profiles[0];
   return (
@@ -275,7 +277,7 @@ export default function GrownUps() {
           </Pressable>
         ))}
         <View style={{ flex: 1 }} />
-        <Text style={{ backgroundColor: role.focus.fill, color: role.focus.stroke, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 10, fontWeight: "600" }}>Demo Mode</Text>
+        <Text style={{ backgroundColor: role.focus.fill, color: role.focus.stroke, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 10, fontWeight: "600" }}>{cloudOn ? "Cloud backup on" : "Demo Mode"}</Text>
         <Btn label="Back to kid mode" primary onPress={() => router.replace("/")} />
       </View>
       <ScrollView contentContainerStyle={{ padding: width < 700 ? 14 : 28, gap: 20 }}>
@@ -287,6 +289,7 @@ export default function GrownUps() {
           {p && <ParentView key={p.id} p={p} />}
         </> : <Card title="No readers yet"><Btn label="+ Add a reader" primary onPress={() => router.push("/add-reader")} /></Card>)}
         {tab === "teacher" && <Classroom onOpen={(id) => { setSel(id); setTab("parent"); }} />}
+        {tab === "teacher" && <CloudRoster onOpen={(id) => { setSel(id); setTab("parent"); }} />}
         {tab === "settings" && (
           <Card title="Device settings">
             {([["soundOn", "Sound on"], ["playfulVoice", "Playful Pip voice (higher and brighter)"], ["slowVoice", "Slower voice"], ["calmMode", "Calm mode (less motion)"]] as const).map(([k, label]) => (
@@ -300,6 +303,7 @@ export default function GrownUps() {
             <Btn label="All 128 lessons (dev)" onPress={() => router.push("/dev")} />
           </Card>
         )}
+        {tab === "settings" && <CloudCard />}
         <View style={[styles.row, { gap: 12, flexWrap: "wrap" }]}>
           <PurdueLogo height={26} />
           <Text style={{ color: ink.soft, flexShrink: 1 }}>Made with the Boys & Girls Club of the Northern Indiana Corridor · Phonics sequence aligned with UFLI Foundations</Text>

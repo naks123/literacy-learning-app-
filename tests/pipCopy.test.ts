@@ -31,3 +31,22 @@ describe("Pip copy", () => {
     }
   });
 });
+
+describe("WS5 lines", () => {
+  const WS5: LineKind[] = ["blendPrompt", "readStart", "readChoose", "heartFind", "reviewStart", "againNextTime", "idleNudge", "resumeAsk", "doneChoices"];
+  it.each(WS5)("%s has 3 or more variants", (k) => {
+    expect(PIP_LINES[k].length).toBeGreaterThanOrEqual(3);
+  });
+  it("blend prompts never contain a word slot (the word is never said first)", () => {
+    for (const l of PIP_LINES.blendPrompt) expect(l).not.toMatch(/\{/);
+  });
+  it("againNextTime says it plainly", () => {
+    expect(PIP_LINES.againNextTime).toContain("Let's play this one again next time!");
+  });
+  it("resumeAsk asks keep going or start over", () => {
+    for (const l of PIP_LINES.resumeAsk) expect(l).toMatch(/keep going/i);
+  });
+  it("heartFind names the word", () => {
+    for (const l of PIP_LINES.heartFind) expect(l).toMatch(/\{word\}/);
+  });
+});

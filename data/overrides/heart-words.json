@@ -1,0 +1,14 @@
+{
+ "_note": "Per heart word fixes, keyed by word. 'irregular' replaces the kid-safe notation (main grapheme first; the sheet's full note moves to teacherNote). 'kidTip' replaces the generated tip. 'practiceSentence' replaces the sheet sentence.",
+ "and": { "irregular": "n and d are new sounds", "kidTip": "In and, the n and the d are new sounds. We learn them soon." },
+ "look": { "irregular": "oo → /ŏŏ/" },
+ "book": { "irregular": "oo → /ŏŏ/" },
+ "full": { "irregular": "u → /ŏŏ/" },
+ "pull": { "irregular": "u → /ŏŏ/" },
+ "push": { "irregular": "u → /ŏŏ/" },
+ "put": { "irregular": "u → /ŏŏ/" },
+ "could": { "irregular": "oul → /ŏŏ/" },
+ "would": { "irregular": "oul → /ŏŏ/" },
+ "should": { "irregular": "oul → /ŏŏ/" },
+ "no": { "practiceSentence": "The cat has no hat." }
+}
