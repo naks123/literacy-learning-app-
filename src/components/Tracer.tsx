@@ -8,7 +8,9 @@ import { DEFAULT_PHONEMES } from "../lib/curriculum/phonemes";
 import { advance, smoothPath, STROKES, toleranceFor, type Pt } from "../lib/curriculum/strokes";
 import { ink, role, surface } from "../theme/tokens";
 import { celebrate, useBounce } from "./feedback";
-import { BigButton, Confetti, ContinueButton, Sparkles, styles, useScale } from "./kit";
+import { Confetti, ContinueButton, Sparkles, styles, useScale } from "./kit";
+import { KidButton } from "./ui/KidButton";
+import { TapCue } from "./cues";
 import type { Talk } from "./games/shared";
 
 // Kept in its own file so tracing can change without touching the other games.
@@ -242,12 +244,22 @@ export function Tracer({ letter, phoneme, color, talk, onDone, onResult, ageBand
             ))}
           </Svg>
           {showIdle && <IdleGuide pts={curPts} B={B} />}
+          {/* Where to put your finger: TapCue on the current stroke's green start dot. */}
+          {!done && curPts && progress === 0 && (
+            <View pointerEvents="none" style={{ position: "absolute", left: (curPts[0][0] / 100) * B - 7 * s * 2.4, top: (curPts[0][1] / 100) * B - 7 * s * 2.4 }}>
+              <TapCue round side={curPts[0][1] < 40 ? "below" : "above"}>
+                <View style={{ width: 7 * s * 4.8, height: 7 * s * 4.8 }} />
+              </TapCue>
+            </View>
+          )}
           {done && <Sparkles d={B} />}
         </View>
       </Animated.View>
       <View style={{ gap: 20 * s }}>
-        <BigButton label="Hear it" icon="volume-high" onPress={() => speak(sound)} />
-        <BigButton label="Clear" icon="eraser" quiet onPress={reset} />
+        {/* Icon-only. The words "Hear it" and "Clear" were removed for readability by young users;
+            they stay as the spoken (long press) and screen-reader labels. */}
+        <KidButton icon="speaker" tone="pond" label="Hear it" onPress={() => speak(sound)} />
+        <KidButton icon="eraser" tone="sand" label="Clear" onPress={reset} />
       </View>
       {done && <Confetti count={14} />}
       {done && <ContinueButton onPress={onDone} />}

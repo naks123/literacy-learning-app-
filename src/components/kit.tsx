@@ -5,7 +5,7 @@
 // Rules: no ambient motion (no Animated.loop here), no gradients, no soft shadows, no emoji.
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { type ReactNode, useEffect, useRef, useState } from "react";
-import { Animated, Easing, Pressable, StyleSheet, Text, View, type ViewStyle, useWindowDimensions } from "react-native";
+import { Animated, Easing, Platform, Pressable, StyleSheet, Text, View, type ViewStyle, useWindowDimensions } from "react-native";
 import Svg from "react-native-svg";
 import { KidIcon, type KidIconName } from "../art/icons";
 import { Cut } from "../art/cut";
@@ -23,6 +23,8 @@ import { PaperScreen } from "./ui/PaperScreen";
 import { PaperSheet, usePressValue } from "./ui/PaperSheet";
 import { FriendArt } from "./ui/FriendArt";
 import { useCalm } from "./ui/useCalm";
+import { onCelebrate } from "./feedback";
+import { TapCue } from "./cues";
 import { useScale } from "./ui/scale";
 
 export { useScale };
@@ -132,7 +134,9 @@ export function ContinueButton({ onPress }: { onPress: () => void }) {
   return (
     <Animated.View style={{ position: "absolute", right: 40 * s, bottom: 40 * s, opacity: v.interpolate({ inputRange: [0.6, 1], outputRange: [0, 1] }),
       transform: [{ translateY: v.interpolate({ inputRange: [0.6, 1], outputRange: [appear.rise, 0] }) }] }}>
-      <Disc d={d} fill={tone.leaf} seed="continue" label="Next" onPress={onPress}><KidIcon name="next" size={d * 0.56} /></Disc>
+      <TapCue round>
+        <Disc d={d} fill={tone.leaf} seed="continue" label="Next" onPress={onPress}><KidIcon name="next" size={d * 0.56} /></Disc>
+      </TapCue>
     </Animated.View>
   );
 }
@@ -273,7 +277,13 @@ export function PipFigure({ mood, d }: { mood: PipMood; d: number }) {
   return <PipArt mood={mood} d={d} talking={talking} />;
 }
 
-/** The speech note: torn white paper, a tomato speaker glyph (tap to hear), Grandstander text. */
+/**
+ * The speech note: torn white paper with a big tomato speaker and sound waves that move while Pip
+ * talks. Tap it to hear the line again.
+ * Removed for readability by young users: the note used to print `line` as a sentence. Pip still
+ * says every line out loud, and screen readers still get it as the label; the wording lives in
+ * src/lib/copy/ and can be reused for an adult-facing help screen.
+ */
 export function PipNote({ line, onPress, width }: { line: string; onPress: () => void; width: number }) {
   const s = useScale();
   const [box, setBox] = useState<{ w: number; h: number } | null>(null);
@@ -289,11 +299,34 @@ export function PipNote({ line, onPress, width }: { line: string; onPress: () =>
           <Cut d={tornNote(box.w - 3, box.h - 4, seed, { tail: tail - 2, tailX: 68 * s })} fill={paper.white} />
         </Svg>
       )}
-      <View style={[styles.row, { alignItems: "flex-start", paddingHorizontal: 22 * s, paddingTop: 18 * s, paddingBottom: 16 * s, gap: 12 * s }]}>
-        <View style={{ marginTop: 2 * s }}><KidIcon name="speaker" size={Math.max(30, 34 * s)} color={tone.tomato} /></View>
-        <Text style={{ flexShrink: 1, fontFamily: font.display, fontSize: 26 * s, color: ink.base, lineHeight: 34 * s }}>{line}</Text>
+      <View style={[styles.row, { paddingHorizontal: 24 * s, paddingTop: 16 * s, paddingBottom: 14 * s, gap: 10 * s }]}>
+        <KidIcon name="speaker" size={Math.max(40, 52 * s)} color={tone.tomato} />
+        <SoundWaves h={Math.max(34, 46 * s)} />
       </View>
     </Pressable>
+  );
+}
+
+/** Three bars beside the speaker: they bounce while the voice plays and rest low otherwise. */
+function SoundWaves({ h }: { h: number }) {
+  const talking = useTalking();
+  const still = useCalm();
+  const v = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    if (!talking || still) { v.setValue(0); return; }
+    const a = Animated.loop(Animated.timing(v, { toValue: 1, duration: 600, easing: Easing.linear, useNativeDriver: Platform.OS !== "web" }));
+    a.start();
+    return () => { a.stop(); v.setValue(0); };
+  }, [talking, still, v]);
+  const w = h * 0.2;
+  return (
+    <View style={[styles.row, { height: h, gap: w * 0.6 }]}>
+      {[0, 1, 2].map((i) => {
+        const phase = i / 3;
+        const scaleY = v.interpolate({ inputRange: [0, phase, phase + 0.33, 1], outputRange: [0.35, 0.35, 1, 0.35], extrapolate: "clamp" });
+        return <Animated.View key={i} style={{ width: w, height: h * (0.55 + i * 0.22), borderRadius: w, backgroundColor: talking ? tone.tomato : paper.line, transform: [{ scaleY: talking && !still ? scaleY : 0.6 }] }} />;
+      })}
+    </View>
   );
 }
 
@@ -305,6 +338,19 @@ export function Pip({ line, mood = "talking", speak }: { line: string; mood?: Pi
   const talking = useTalking();
   const hop = useRef(new Animated.Value(0)).current;
   const note = useRef(new Animated.Value(1)).current;
+  // CorrectBurst's third part: Pip jumps and cheers on every right answer (celebrate()), for about
+  // 800 ms. Calm / reduced motion: he just cheers, no jump.
+  const [cheer, setCheer] = useState(false);
+  useEffect(() => onCelebrate(() => {
+    setCheer(true);
+    setTimeout(() => setCheer(false), 800);
+    if (calm) return;
+    hop.setValue(0);
+    Animated.sequence([
+      Animated.timing(hop, { toValue: -34 * s, duration: 180, easing: Easing.out(Easing.quad), useNativeDriver: false }),
+      Animated.spring(hop, { toValue: 0, damping: 9, stiffness: 220, useNativeDriver: false }),
+    ]).start();
+  }), [calm, hop, s]);
   useEffect(() => {
     if (!line) return;
     note.setValue(0);
@@ -326,7 +372,7 @@ export function Pip({ line, mood = "talking", speak }: { line: string; mood?: Pi
       ) : null}
       <Pressable accessibilityRole="button" accessibilityLabel="Pip" onPress={replay} style={{ alignSelf: "flex-start", marginLeft: 6 * s, marginTop: -4 * s }}>
         <Animated.View style={{ transform: [{ translateY: hop }] }}>
-          <PipArt mood={mood} d={size.pip * s} talking={talking} />
+          <PipArt mood={cheer ? "cheering" : mood} d={size.pip * s} talking={talking} />
         </Animated.View>
       </Pressable>
     </View>

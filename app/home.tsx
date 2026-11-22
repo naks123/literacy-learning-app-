@@ -3,6 +3,7 @@
 // current stone holds the child's own animal with one big Play circle beside it, and the path ends
 // at a paper gate with the next friend's silhouette. No numbers anywhere. My Zoo and My Sounds are
 // two wooden signposts at the left edge. Nothing moves on its own.
+import { TapCue } from "../src/components/cues";
 import { Redirect, router } from "expo-router";
 import { useEffect, useMemo, useState } from "react";
 import { Pressable, View, useWindowDimensions } from "react-native";
@@ -214,8 +215,8 @@ export default function Home() {
               <ReaderArt nickname={p.nickname} size={a} />
             </View>
             <View style={{ position: "absolute", left: x + a * 0.45, top: y - a * 0.92 - playD * 0.78, zIndex: 6 }}>
-              <KidButton icon="paw" tone="tomato" label={BUTTON_SAY.play} d={playD} seed="home-play" attention={attention}
-                onPress={() => router.push(`/lesson/${lessonN}`)} />
+              <TapCue round side="right"><KidButton icon="paw" tone="tomato" label={BUTTON_SAY.play} d={playD} seed="home-play" attention={attention}
+                onPress={() => router.push(`/lesson/${lessonN}`)} /></TapCue>
             </View>
           </>
         );
@@ -234,8 +235,8 @@ export default function Home() {
 
       {ci < 0 && (
         <View style={{ position: "absolute", left: W / 2 - playD / 2, top: H * 0.3 }}>
-          <KidButton icon="paw" tone="tomato" label={BUTTON_SAY.play} d={playD} seed="home-play" attention={attention}
-            onPress={() => router.push(`/lesson/${lessonN}`)} />
+          <TapCue round side="right"><KidButton icon="paw" tone="tomato" label={BUTTON_SAY.play} d={playD} seed="home-play" attention={attention}
+            onPress={() => router.push(`/lesson/${lessonN}`)} /></TapCue>
         </View>
       )}
 

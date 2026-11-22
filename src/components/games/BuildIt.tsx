@@ -13,6 +13,7 @@ import type { BuildWord } from "../../types/curriculum";
 import { useProfiles } from "../../store/profiles";
 import { font, ink, role, surface } from "../../theme/tokens";
 import { celebrate, PopIn } from "../feedback";
+import { CorrectBurst, CueRow } from "../cues";
 import { Confetti, ContinueButton, Sparkles, styles, useScale } from "../kit";
 import { phonemeItem, sfx, soundsOnly, speak, wordItem } from "./audio";
 import { GLOW_AT, Tile, displayG, tileItem, useIdlePrompt, type GameProps } from "./shared";
@@ -98,6 +99,7 @@ export function BuildItGame({ word: w, lesson, seed, talk, onResult, onDone, lea
   const pic = picture(word);
   return (
     <View style={{ flex: 1, paddingLeft: 480 * s, paddingTop: 10 * s }}>
+      <CorrectBurst trigger={doneW} spread={2.2} style={{ alignSelf: "flex-start" }}>
       <View style={[styles.row, { gap: 16 * s }]}>
         {target.map((g, k) => {
           const pi = filled[k];
@@ -124,14 +126,15 @@ export function BuildItGame({ word: w, lesson, seed, talk, onResult, onDone, lea
           <MaterialCommunityIcons name="lightbulb-on-outline" size={44 * s} color={misses ? role.focus.stroke : ink.faint} />
         </Pressable>
       </View>
-      <View style={[styles.row, { flexWrap: "wrap", gap: 18 * s, position: "absolute", left: 480 * s, bottom: 40 * s, right: 220 * s }]}>
+      </CorrectBurst>
+      <CueRow active={!doneW} side="above" outer={{ position: "absolute", left: 480 * s, bottom: 40 * s, right: 220 * s }} row={{ flexWrap: "wrap", gap: 18 * s }}>
         {w.tilePool.map((g, pi) => (
           <PopIn key={`${seed}-${pi}`} delay={pi * 60}>
             <Tile testID={`tile-${pi}`} g={g} used={filled.includes(pi)} picked={picked === pi} faded={misses >= 2 && extra.has(pi)}
               wiggle={(misses >= GLOW_AT || idle.pulse) && pi === nextIdx} wobbleKey={wob[pi] ?? 0} onPress={() => tapTile(pi)} size={T} />
           </PopIn>
         ))}
-      </View>
+      </CueRow>
       {doneW && <Confetti count={18} quick />}
       {doneW && <ContinueButton onPress={onDone} />}
     </View>

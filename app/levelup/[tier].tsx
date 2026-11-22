@@ -3,20 +3,22 @@
 // silhouette (600 ms, once), the friend appears in color, then a notched ribbon with its name drops.
 // Calm mode: the curtains fade, no scraps fly, the friend and ribbon fade in. Nothing loops.
 // No habitat line (A-P1-8): there is no habitat scene to welcome the child to.
+import { TapCue } from "../../src/components/cues";
 import { router, useLocalSearchParams } from "expo-router";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Animated, Easing, Text, View, useWindowDimensions } from "react-native";
+import { Animated, Easing, View, useWindowDimensions } from "react-native";
 import Svg, { G } from "react-native-svg";
 import { Cut, Stacked } from "../../src/art/cut";
 import { brushStroke, cutPoly, cutStrip, rng, tornSheet, type Pt } from "../../src/art/paper";
 import { Pip, SpeakerButton } from "../../src/components/kit";
 import { FriendArt, KidButton, PaperScreen, useAttention, useCalm, useScale } from "../../src/components/ui";
+import { KidIcon } from "../../src/art/icons";
 import { say, sfx } from "../../src/lib/audio/audio";
 import { BUTTON_SAY, FRIEND_HELLO, FRIEND_NAMES } from "../../src/lib/copy/shell";
 import { pipLine } from "../../src/lib/copy/pip";
 import { TIERS } from "../../src/lib/progression/xp";
 import { celebration, settle, stagger } from "../../src/theme/motion";
-import { font, ink, paper, shade, tone, toneDeep } from "../../src/theme/tokens";
+import { paper, shade, tone, toneDeep } from "../../src/theme/tokens";
 
 /** One curtain: a tall cut sheet with painted fold strips. */
 function Curtain({ w, h, side, seed }: { w: number; h: number; side: "l" | "r"; seed: string }) {
@@ -70,8 +72,10 @@ function Ribbon({ w, h, label, color }: { w: number; h: number; label: string; c
           <Cut d={cutPoly([[tail * 0.7, 0], [w - tail * 0.7, 0], [w - tail * 0.7, h * 0.8], [tail * 0.7, h * 0.8]], "ribbon-mid", { jitter: 1, round: 3 })} fill={color} />
         </Stacked>
       </Svg>
-      <View style={{ position: "absolute", left: tail * 0.7, right: tail * 0.7, top: 0, height: h * 0.8, alignItems: "center", justifyContent: "center" }}>
-        <Text numberOfLines={1} adjustsFontSizeToFit style={{ fontFamily: font.displayHeavy, fontSize: h * 0.42, color: ink.base }}>{label}</Text>
+      {/* The friend's name used to be printed here; removed for readability by young users. Pip says
+          the name, and it stays the screen-reader label. A star sits on the ribbon instead. */}
+      <View accessible accessibilityLabel={label} style={{ position: "absolute", left: tail * 0.7, right: tail * 0.7, top: 0, height: h * 0.8, alignItems: "center", justifyContent: "center" }}>
+        <KidIcon name="star" size={h * 0.6} color={paper.white} />
       </View>
     </View>
   );
@@ -236,7 +240,9 @@ export default function LevelUp() {
       </View>
       {phase === "met" && (
         <View style={{ position: "absolute", right: 48 * s, bottom: 40 * s, zIndex: 5 }}>
-          <KidButton icon="next" tone="leaf" label={BUTTON_SAY.next} size="lg" attention={goAttention} onPress={() => router.replace("/home")} />
+          <TapCue round side="left">
+            <KidButton icon="next" tone="leaf" label={BUTTON_SAY.next} size="lg" attention={goAttention} onPress={() => router.replace("/home")} />
+          </TapCue>
         </View>
       )}
       <Pip line={phase === "met" ? hello : tease} mood={phase === "closed" ? "pointing" : "cheering"} speak={() => say(phase === "closed" ? tease : hello)} />

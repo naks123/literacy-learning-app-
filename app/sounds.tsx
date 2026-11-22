@@ -3,6 +3,7 @@
 // turns the book into one full spread: "Look what I can read!". Words come only from lessons the
 // child actually finished (never skipped ones) and only words that have a picture. Names keep
 // their capital letter (A-P2-6). Taught letters are never rotated: only the paper under them tilts.
+import { TapCue } from "../src/components/cues";
 import { Redirect, router } from "expo-router";
 import { useEffect, useMemo, useState } from "react";
 import { ScrollView, Text, View, useWindowDimensions } from "react-native";
@@ -11,8 +12,7 @@ import { Cut, Ink } from "../src/art/cut";
 import { brushStroke, cutBlob, cutPoly, cutRect, tiltFor } from "../src/art/paper";
 import { KidIcon, type KidIconName } from "../src/art/icons";
 import { Confetti, PaperStar, Pip, SpeakerButton } from "../src/components/kit";
-import { KidButton, PaperPress, PaperScreen, ReaderArt, WordPicture, hasArt, useScale } from "../src/components/ui";
-import { TitleStrip } from "../src/components/ui/Props";
+import { KidButton, PaperPress, PaperScreen, PaperSheet, ReaderArt, WordPicture, hasArt, useScale } from "../src/components/ui";
 import { phonemeText, say } from "../src/lib/audio/audio";
 import { lesson, picture } from "../src/lib/curriculum/data";
 import { BUTTON_SAY, SHELL } from "../src/lib/copy/shell";
@@ -138,8 +138,14 @@ export default function MySounds() {
       {brag && <Confetti count={18} />}
 
       <View style={{ position: "absolute", left: 34 * s, top: 22 * s, flexDirection: "row", alignItems: "center", gap: 26 * s, zIndex: 5 }}>
-        <KidButton icon="home" tone="leaf" label={BUTTON_SAY.home} d={Math.max(72, 84 * s)} onPress={() => router.replace("/home")} />
-        <TitleStrip text={brag ? SHELL.soundsBrag : "My Sounds"} fill={brag ? tone.marigold : toneFill.tomato} seed="sounds-title" size={44 * s} />
+        <TapCue round side="below">
+          <KidButton icon="home" tone="leaf" label={BUTTON_SAY.home} d={Math.max(72, 84 * s)} onPress={() => router.replace("/home")} />
+        </TapCue>
+        {/* The "My Sounds" / "Look what I can read!" title was removed for readability by young users
+            (SHELL.soundsBrag is still spoken). The page's own icon shows where you are. */}
+        <PaperSheet seed="sounds-title" shape="disc" w={Math.max(72, 84 * s)} h={Math.max(72, 84 * s)} fill={brag ? tone.marigold : toneFill.tomato} contentStyle={{ alignItems: "center", justifyContent: "center" }}>
+          <KidIcon name={brag ? "party" : "sounds"} size={Math.max(44, 52 * s)} color={ink.base} />
+        </PaperSheet>
       </View>
       <View style={{ position: "absolute", right: 40 * s, top: 18 * s, flexDirection: "row", alignItems: "center", gap: 22 * s, zIndex: 5 }}>
         {brag

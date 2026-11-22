@@ -7,7 +7,8 @@ import { pipLine } from "../../lib/copy/pip";
 import { picture } from "../../lib/curriculum/data";
 import { shuffle, type PictureTapCfg } from "../../lib/progression/lessonPlan";
 import { celebrate } from "../feedback";
-import { ContinueButton, styles, useScale } from "../kit";
+import { CueRow } from "../cues";
+import { ContinueButton, useScale } from "../kit";
 import { phonemeItem, sfx, wordItem } from "./audio";
 import { ChoiceCard, useIdlePrompt, type GameProps } from "./shared";
 
@@ -52,7 +53,7 @@ export function PictureTapGame({ cfg, phoneme, seed, talk, onResult, onDone, lea
 
   return (
     <View style={{ flex: 1 }}>
-      <View style={[styles.row, { flexWrap: "wrap", gap: 26 * s, paddingLeft: 480 * s, paddingRight: 40 * s, paddingTop: 30 * s }]}>
+      <CueRow active={!all} outer={{ paddingLeft: 480 * s, paddingRight: 40 * s, paddingTop: 30 * s }} row={{ flexWrap: "wrap", gap: 26 * s }}>
         {items.map((w, k) => (
           <ChoiceCard key={w} testID={`option-${w}`} order={k} label={`Picture ${k + 1}`} w={210 * s} h={230 * s} wobbleKey={wob[w] ?? 0}
             attention={idle.pulse && cfg.matches.includes(w) && !found.includes(w)}
@@ -60,7 +61,7 @@ export function PictureTapGame({ cfg, phoneme, seed, talk, onResult, onDone, lea
             <Text style={{ fontSize: 110 * s }}>{picture(w) ?? "❓"}</Text>
           </ChoiceCard>
         ))}
-      </View>
+      </CueRow>
       {all && <ContinueButton onPress={onDone} />}
     </View>
   );

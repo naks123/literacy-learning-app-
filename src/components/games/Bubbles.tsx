@@ -11,6 +11,7 @@ import { shuffle, type SentenceCfg } from "../../lib/progression/lessonPlan";
 import { useProfiles } from "../../store/profiles";
 import { font, heart, ink, role, surface } from "../../theme/tokens";
 import { celebrate, PopIn } from "../feedback";
+import { CorrectBurst, CueRow } from "../cues";
 import { Confetti, ContinueButton, styles, useScale } from "../kit";
 import { sfx, speak, wordItem, type Item } from "./audio";
 import { GLOW_AT, ListenButton, Tile, useIdlePrompt, type GameProps } from "./shared";
@@ -85,6 +86,7 @@ export function BubblesGame({ cfg, heartWords, seed, talk, onResult, onDone, lea
       <View style={[styles.card, { height: 170 * s, borderRadius: 32 * s, alignItems: "center", justifyContent: "center", alignSelf: "flex-start", paddingHorizontal: 50 * s }]}>
         <Text style={{ fontSize: 100 * s }}>{pics || "📖"}</Text>
       </View>
+      <CorrectBurst trigger={done} spread={2.5} style={{ alignSelf: "flex-start" }}>
       <View style={[styles.row, { flexWrap: "wrap", gap: 14 * s }]}>
         {cfg.tokens.map((t, k) => {
           const has = k < filled.length;
@@ -101,15 +103,16 @@ export function BubblesGame({ cfg, heartWords, seed, talk, onResult, onDone, lea
           );
         })}
       </View>
+      </CorrectBurst>
       {!done ? (
-        <View style={[styles.row, { flexWrap: "wrap", gap: 16 * s, marginTop: 30 * s }]}>
+        <CueRow outer={{ marginTop: 30 * s }} row={{ flexWrap: "wrap", gap: 16 * s }}>
           {pool.map((t, pi) => (
             <PopIn key={`${seed}-${pi}`} delay={pi * 60}>
               <Tile testID={`word-${pi}`} g={t} used={filled.includes(pi)} faded={misses >= 2 && extra.has(pi)} wiggle={(misses >= GLOW_AT || idle.pulse) && pi === nextIdx}
                 wobbleKey={wob[pi] ?? 0} onPress={() => tap(pi)} size={H} />
             </PopIn>
           ))}
-        </View>
+        </CueRow>
       ) : (
         <View style={[styles.row, { gap: 16 * s, marginTop: 20 * s }]}>
           <ListenButton testID="read-along" size={110} label="Read it to me" onPress={readAlong} />

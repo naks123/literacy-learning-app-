@@ -5,8 +5,9 @@
 // - board: a cork-colored bulletin board (welcome, placement)
 // - adult: flat #F7F3EC for grown-ups, no grain, no art, no rotate guard
 // Kid variants get the paper grain overlay (web) and the "turn me sideways" guard in portrait.
-import { type ReactNode, useEffect } from "react";
-import { StyleSheet, Text, View, type ViewStyle, useWindowDimensions } from "react-native";
+import { type ReactNode, useEffect, useRef } from "react";
+import { Animated, Easing, StyleSheet, View, type ViewStyle, useWindowDimensions } from "react-native";
+import { ND, useReducedMotion } from "../cues/motion";
 import { KidIcon } from "../../art/icons";
 import { PipArt } from "../../art/Pip";
 import { Hills, PaperSun } from "../../art/scenes";
@@ -16,7 +17,7 @@ import Svg from "react-native-svg";
 import { say, stopAll } from "../../lib/audio/audio";
 import { SHELL } from "../../lib/copy/shell";
 import { grainOverlayStyle } from "../../lib/platform/texture";
-import { adultPage, font, ink, paper, tone } from "../../theme/tokens";
+import { adultPage, paper, tone } from "../../theme/tokens";
 import { PaperSheet } from "./PaperSheet";
 import { usePortrait, useScale } from "./scale";
 
@@ -60,6 +61,24 @@ function Backdrop({ variant, hills = 0.42, sunX }: { variant: PaperVariant; hill
   return null;
 }
 
+/** Tips its child a quarter turn and back, on a loop, so "turn the device" needs no words. Still on reduced motion. */
+function RockSideways({ children }: { children: ReactNode }) {
+  const still = useReducedMotion();
+  const v = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    if (still) return;
+    const a = Animated.loop(Animated.sequence([
+      Animated.delay(500),
+      Animated.timing(v, { toValue: 1, duration: 700, easing: Easing.inOut(Easing.quad), useNativeDriver: ND }),
+      Animated.delay(600),
+      Animated.timing(v, { toValue: 0, duration: 500, easing: Easing.inOut(Easing.quad), useNativeDriver: ND }),
+    ]));
+    a.start();
+    return () => a.stop();
+  }, [still, v]);
+  return <Animated.View style={{ transform: [{ rotate: v.interpolate({ inputRange: [0, 1], outputRange: ["0deg", "-90deg"] }) }] }}>{children}</Animated.View>;
+}
+
 function RotateGuard() {
   const { width } = useWindowDimensions();
   useEffect(() => { stopAll(); say(SHELL.rotate); }, []);
@@ -67,14 +86,15 @@ function RotateGuard() {
   return (
     <View style={[StyleSheet.absoluteFill, { zIndex: 100, backgroundColor: paper.cream, alignItems: "center", justifyContent: "center", gap: 28 }]}
       accessibilityLabel={SHELL.rotate}>
-      <PaperSheet seed="rotate" w={d} h={d * 0.72} fill={tone.pond} contentStyle={{ alignItems: "center", justifyContent: "center" }} tilt={-2}>
-        <KidIcon name="turnSideways" size={d * 0.55} />
-      </PaperSheet>
+      <RockSideways>
+        <PaperSheet seed="rotate" w={d} h={d * 0.72} fill={tone.pond} contentStyle={{ alignItems: "center", justifyContent: "center" }} tilt={-2}>
+          <KidIcon name="turnSideways" size={d * 0.55} />
+        </PaperSheet>
+      </RockSideways>
       <View style={{ flexDirection: "row", alignItems: "flex-end", gap: 12 }}>
         <PipArt mood="pointing" d={Math.max(160, d * 0.5)} />
-        <PaperSheet seed="rotate-note" fill={paper.white} contentStyle={{ paddingHorizontal: 22, paddingVertical: 16 }}>
-          <Text style={{ fontFamily: font.display, fontSize: 34, color: ink.base }}>{SHELL.rotate}</Text>
-        </PaperSheet>
+        {/* "Turn me sideways!" was removed for readability by young users. Pip still says it, and it
+            stays the screen-reader label above; the rocking device shows what to do. */}
       </View>
       <Grain />
     </View>

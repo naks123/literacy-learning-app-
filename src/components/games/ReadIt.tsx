@@ -11,6 +11,7 @@ import { picture } from "../../lib/curriculum/data";
 import { shuffle, type ReadRound } from "../../lib/progression/lessonPlan";
 import { font, ink, role, surface } from "../../theme/tokens";
 import { celebrate } from "../feedback";
+import { CueRow, TapCue } from "../cues";
 import { ContinueButton, styles, useScale } from "../kit";
 import { phonemeItem, sfx, soundsOnly, speak, wordItem, type Item } from "./audio";
 import { ChoiceCard, GLOW_AT, ListenButton, displayG, narrowed, uniq, useIdlePrompt, type CardState, type GameProps } from "./shared";
@@ -159,6 +160,7 @@ export function ReadItGame({ round, seed, talk, onResult, onDone, lead }: GamePr
           </Pressable>
         ))}
       </View>
+      <TapCue active={!slid} side="left" round style={{ alignSelf: "flex-start" }}>
       <View
         testID="read-slider" accessibilityRole="button" accessibilityLabel="Slide the paw to read"
         onAccessibilityTap={autoSlide}
@@ -174,9 +176,10 @@ export function ReadItGame({ round, seed, talk, onResult, onDone, lead }: GamePr
           <MaterialCommunityIcons name="paw" size={PAW * 0.55 * s} color={role.action.stroke} />
         </View>
       </View>
+      </TapCue>
 
       {slid && (
-        <View style={[styles.row, { flexWrap: "wrap", gap: 28 * s, marginTop: 26 * s }]}>
+        <CueRow active={!solved} outer={{ marginTop: 26 * s }} row={{ flexWrap: "wrap", gap: 28 * s }}>
           {pictureMode
             ? choices.map((c, k) => (
               <ChoiceCard key={`${seed}-${c}`} testID={`option-${c}`} order={k} label={`Picture ${k + 1}`} state={stateOf(c)} w={190 * s} h={190 * s} wobbleKey={wob[c] ?? 0}
@@ -193,7 +196,7 @@ export function ReadItGame({ round, seed, talk, onResult, onDone, lead }: GamePr
                 </ChoiceCard>
               </View>
             ))}
-        </View>
+        </CueRow>
       )}
       {solved && <ContinueButton onPress={onDone} />}
     </View>

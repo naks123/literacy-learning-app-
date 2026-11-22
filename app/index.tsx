@@ -1,6 +1,7 @@
 // Welcome: a cork bulletin board. Each reader is a paper card pinned to the board, showing the
 // child's own animal (identity, A-P0-4), set loose and tilted by its seed. Pip peeks from behind a
 // bush. Grown-up controls are two small kraft tags in the corner, on purpose quiet.
+import { TapCue } from "../src/components/cues";
 import { router } from "expo-router";
 import { useEffect, useState } from "react";
 import { ScrollView, Text, View, useWindowDimensions } from "react-native";
@@ -110,16 +111,20 @@ export default function Welcome() {
               const y = r * (cardH + gapY) + (c % 2 ? 34 * s : 0) + (jr() - 0.5) * 16 * s;
               return (
                 <View key={p.id} style={{ position: "absolute", left: x, top: y }}>
-                  <ReaderCard p={p} w={cardW} h={cardH} onPress={() => play(p)} />
+                  {i === 0
+                    ? <TapCue side="right"><ReaderCard p={p} w={cardW} h={cardH} onPress={() => play(p)} /></TapCue>
+                    : <ReaderCard p={p} w={cardW} h={cardH} onPress={() => play(p)} />}
                 </View>
               );
             })}
           </View>
         ) : (
-          <PaperPress seed="reader-empty" w={cardW} h={cardH} tilt={-2} fill={paper.white} label="Add a reader" onPress={() => setGate("add")}
-            contentStyle={{ alignItems: "center", justifyContent: "center" }}>
-            <Text style={{ fontFamily: font.displayHeavy, fontSize: 120 * s, color: paper.line }}>?</Text>
-          </PaperPress>
+          <TapCue side="right">
+            <PaperPress seed="reader-empty" w={cardW} h={cardH} tilt={-2} fill={paper.white} label="Add a reader" onPress={() => setGate("add")}
+              contentStyle={{ alignItems: "center", justifyContent: "center" }}>
+              <Text style={{ fontFamily: font.displayHeavy, fontSize: 120 * s, color: paper.line }}>?</Text>
+            </PaperPress>
+          </TapCue>
         )}
       </ScrollView>
 

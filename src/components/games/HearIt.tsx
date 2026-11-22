@@ -13,6 +13,7 @@ import { shuffle, type BlendRoundX, type SoundRoundX } from "../../lib/progressi
 import { font, ink, readingSize, role, surface } from "../../theme/tokens";
 import { celebrate } from "../feedback";
 import { ContinueButton, styles, useScale } from "../kit";
+import { CueRow } from "../cues";
 import { phonemeItem, sfx, slowSounds, soundsOnly, speak, wordItem, type Item } from "./audio";
 import { ChoiceCard, GLOW_AT, ListenButton, displayG, narrowed, uniq, useIdlePrompt, type CardState, type GameProps } from "./shared";
 
@@ -67,7 +68,7 @@ export function SoundRoundGame({ round, seed, talk, onResult, onDone, lead }: Ga
   const w = 220 * s;
   return (
     <View style={{ flex: 1 }}>
-      <View style={[styles.row, { flexWrap: "wrap", gap: 32 * s, paddingLeft: 480 * s, paddingRight: 40 * s, paddingTop: 40 * s }]}>
+      <CueRow active={!solved} outer={{ paddingLeft: 480 * s, paddingRight: 40 * s, paddingTop: 40 * s }} row={{ flexWrap: "wrap", gap: 32 * s }}>
         {options.map((o, k) => {
           const state: CardState = found.includes(o) ? "correct" : solved || out.has(o) ? "faded" : misses >= GLOW_AT && answers.includes(o) ? "glow" : "rest";
           return (
@@ -77,7 +78,7 @@ export function SoundRoundGame({ round, seed, talk, onResult, onDone, lead }: Ga
             </ChoiceCard>
           );
         })}
-      </View>
+      </CueRow>
       {solved && <ContinueButton onPress={onDone} />}
     </View>
   );
@@ -144,7 +145,7 @@ export function BlendRoundGame({ round, phonemes, seed, talk, onResult, onDone, 
         ))}
         <ListenButton testID="replay-sounds" label="Hear the sounds again" onPress={() => { idle.touch(); speak(...sounds(misses > 0)); }} />
       </View>
-      <View style={[styles.row, { flexWrap: "wrap", gap: 32 * s, paddingLeft: 480 * s, paddingRight: 40 * s, paddingTop: 24 * s }]}>
+      <CueRow active={!solved} outer={{ paddingLeft: 480 * s, paddingRight: 40 * s, paddingTop: 24 * s }} row={{ flexWrap: "wrap", gap: 32 * s, alignItems: "flex-start" }}>
         {options.map((o, k) => {
           const state: CardState = solved ? (o === target ? "correct" : "faded") : out.has(o) ? "faded" : misses >= GLOW_AT && o === target ? "glow" : "rest";
           return (
@@ -161,7 +162,7 @@ export function BlendRoundGame({ round, phonemes, seed, talk, onResult, onDone, 
             </View>
           );
         })}
-      </View>
+      </CueRow>
       {solved && <ContinueButton onPress={onDone} />}
     </View>
   );

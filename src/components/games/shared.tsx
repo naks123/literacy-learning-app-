@@ -6,8 +6,9 @@ import { type ReactNode, useCallback, useEffect, useRef, useState } from "react"
 import { Animated, Easing, Pressable, Text } from "react-native";
 import { DEFAULT_PHONEMES } from "../../lib/curriculum/phonemes";
 import { font, ink, role } from "../../theme/tokens";
-import { PopIn, useBounce } from "../feedback";
-import { CheckBadge, Sparkles, styles, useScale, useWobble, type PipMood } from "../kit";
+import { PopIn } from "../feedback";
+import { CheckBadge, styles, useScale, useWobble, type PipMood } from "../kit";
+import { CorrectBurst, TryAgainShake } from "../cues";
 import { isSpeaking, phonemeItem, type Item, type Line } from "./audio";
 import { useCalm } from "./calm";
 
@@ -112,41 +113,29 @@ export type CardState = "rest" | "correct" | "faded" | "glow" | "picked";
 export function ChoiceCard({ state, onPress, children, w, h, label, wobbleKey, order = 0, attention = false, testID }: {
   state: CardState; onPress: () => void; children: ReactNode; w: number; h: number; label: string; wobbleKey: number; order?: number; attention?: boolean; testID?: string;
 }) {
-  const [x, wobble] = useWobble();
-  const [flash, setFlash] = useState(false);
-  const first = useRef(true);
-  useEffect(() => {
-    if (first.current) { first.current = false; return; }
-    wobble(); setFlash(true);
-    const t = setTimeout(() => setFlash(false), 700);
-    return () => clearTimeout(t);
-  }, [wobbleKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Miss: TryAgainShake (about 320 ms). Right: CorrectBurst (pop, stars, Pip jumps; about 780 ms).
+  // Neither ever blocks a tap. The old 700 ms amber flash is gone.
   const glow = state === "glow" || attention;
-  const bc = flash ? role.focus.stroke : state === "correct" ? role.success.stroke : glow || state === "picked" ? role.action.stroke : "#BFD6FF";
-  const bounce = useBounce(state === "correct");
+  const bc = state === "correct" ? role.success.stroke : glow || state === "picked" ? role.action.stroke : "#BFD6FF";
   const pulse = useAttention(attention);
-  const calm = useCalm();
-  const halo = useRef(new Animated.Value(0)).current;
-  useEffect(() => {
-    if (state !== "correct") return;
-    halo.setValue(0);
-    Animated.timing(halo, { toValue: 1, duration: 650, easing: Easing.out(Easing.quad), useNativeDriver: false }).start();
-  }, [state, halo]);
   return (
     <PopIn delay={order * 70}>
-      <Animated.View style={{ transform: [{ translateX: x }, { scale: bounce }, { scale: pulse }], opacity: state === "faded" ? 0.3 : 1 }}>
-        {state === "correct" && <Animated.View pointerEvents="none" style={{ position: "absolute", left: 0, top: 0, width: w, height: h, borderRadius: 34, borderWidth: 10, borderColor: role.success.stroke,
-          opacity: halo.interpolate({ inputRange: [0, 1], outputRange: [0.7, 0] }), transform: [{ scale: calm ? 1 : halo.interpolate({ inputRange: [0, 1], outputRange: [1, 1.35] }) }] }} />}
-        <Pressable testID={testID} accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ disabled: state === "faded" }} disabled={state === "faded"} onPress={onPress}
-          style={[styles.card, { width: w, height: h, borderRadius: 30, alignItems: "center", justifyContent: "center", borderWidth: state === "rest" && !flash ? 4 : 6, borderBottomWidth: 10, borderColor: bc,
-            backgroundColor: state === "correct" ? "#EAFBEA" : glow || state === "picked" ? "#EAF2FF" : "#FFFFFF" }]}>
-          {children}
-        </Pressable>
-        {state === "correct" && <><CheckBadge d={Math.min(w, h) * 0.24} /><Sparkles d={w} /></>}
-      </Animated.View>
+      <TryAgainShake trigger={wobbleKey} style={{ opacity: state === "faded" ? 0.3 : 1 }}>
+        <CorrectBurst trigger={state === "correct"} spread={Math.max(1, w / 220)}>
+          <Animated.View style={{ transform: [{ scale: pulse }] }}>
+            <Pressable testID={testID} accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ disabled: state === "faded" }} disabled={state === "faded"} onPress={onPress}
+              style={[styles.card, { width: w, height: h, borderRadius: 30, alignItems: "center", justifyContent: "center", borderWidth: state === "rest" ? 4 : 6, borderBottomWidth: 10, borderColor: bc,
+                backgroundColor: state === "correct" ? "#EAFBEA" : glow || state === "picked" ? "#EAF2FF" : "#FFFFFF" }]}>
+              {children}
+            </Pressable>
+            {state === "correct" && <CheckBadge d={Math.min(w, h) * 0.24} />}
+          </Animated.View>
+        </CorrectBurst>
+      </TryAgainShake>
     </PopIn>
   );
 }
+
 
 /** A small speaker that only plays a sound. It never answers and never records anything. */
 export function ListenButton({ onPress, label, size = 64, testID }: { onPress: () => void; label: string; size?: number; testID?: string }) {
@@ -164,12 +153,12 @@ export function ListenButton({ onPress, label, size = 64, testID }: { onPress: (
 export function Tile({ g, used, picked, wiggle, faded, wobbleKey, onPress, size: T, testID }: {
   g: string; used: boolean; picked?: boolean; wiggle: boolean; faded?: boolean; wobbleKey: number; onPress: () => void; size: number; testID?: string;
 }) {
+  // A miss shakes the tile (TryAgainShake). `wiggle` is the separate hint nudge on the next tile.
   const [x, wobble] = useWobble();
-  const first = useRef(true);
-  useEffect(() => { if (first.current) { first.current = false; return; } wobble(); }, [wobbleKey]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (!wiggle) return; const t = setInterval(wobble, 1200); wobble(); return () => clearInterval(t); }, [wiggle]); // eslint-disable-line react-hooks/exhaustive-deps
   const off = used || faded;
   return (
+    <TryAgainShake trigger={wobbleKey}>
     <Animated.View style={{ transform: [{ translateX: x }, { translateY: picked ? -18 : 0 }], opacity: used ? 0.25 : faded ? 0.3 : 1 }}>
       <Pressable testID={testID} accessibilityRole="button" accessibilityLabel={g} accessibilityState={{ disabled: !!off, selected: !!picked }} disabled={!!off} onPress={onPress}
         style={[styles.card, { minWidth: T, height: T * 1.05, paddingHorizontal: 12, borderRadius: 26, alignItems: "center", justifyContent: "center", borderWidth: picked ? 6 : 4, borderBottomWidth: 10,
@@ -177,5 +166,6 @@ export function Tile({ g, used, picked, wiggle, faded, wobbleKey, onPress, size:
         <Text style={{ fontFamily: font.readBold, fontSize: T * 0.62, color: ink.base }}>{displayG(g)}</Text>
       </Pressable>
     </Animated.View>
+    </TryAgainShake>
   );
 }

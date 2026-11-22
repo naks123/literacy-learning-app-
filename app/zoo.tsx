@@ -2,9 +2,10 @@
 // friend's colorway behind a paper fence. Met friends stand in their enclosure; a friend not met
 // yet is a silhouette behind a closed gate. Tap a met friend to hear its line (no curriculum
 // jargon, A-P1-8). The current friend wears a paper heart tag.
+import { TapCue } from "../src/components/cues";
 import { Redirect, router } from "expo-router";
 import { useEffect, useState } from "react";
-import { Animated, Pressable, Text, View, useWindowDimensions } from "react-native";
+import { Animated, Pressable, View, useWindowDimensions } from "react-native";
 import Svg from "react-native-svg";
 import { Cut, Stacked } from "../src/art/cut";
 import { Bush, Land, PaperFlower, PaperTree, designedLayer } from "../src/art/scenes";
@@ -13,13 +14,12 @@ import { KidIcon } from "../src/art/icons";
 import { brushStroke, cutPoly, cutStrip, tiltFor, tornSheet, type Pt } from "../src/art/paper";
 import { Pip, SpeakerButton } from "../src/components/kit";
 import { FriendArt, KidButton, PaperScreen, PaperSheet, usePressValue, useScale } from "../src/components/ui";
-import { TitleStrip } from "../src/components/ui/Props";
 import { say, sfx } from "../src/lib/audio/audio";
 import { BUTTON_SAY, FRIEND_LINES, FRIEND_NAMES, SHELL } from "../src/lib/copy/shell";
 import { pipLine } from "../src/lib/copy/pip";
 import { TIERS, tierForLesson } from "../src/lib/progression/xp";
 import { useActive } from "../src/store/profiles";
-import { font, ink, paper, shade, tone, toneDeep, toneTint } from "../src/theme/tokens";
+import { ink, paper, shade, tone, toneDeep, toneTint } from "../src/theme/tokens";
 
 /** Paper fence pickets across the front of an enclosure. `closed` adds a gate with a latch. */
 function Fence({ w, h, closed, seed }: { w: number; h: number; closed: boolean; seed: string }) {
@@ -70,13 +70,8 @@ function Enclosure({ level, met, current, w, h }: { level: number; met: boolean;
             : <ClosedGate level={level} w={w * 0.68} h={h * 0.46} color={gateColor} />}
         </View>
       </Animated.View>
-      {met && (
-        <View pointerEvents="none" style={{ position: "absolute", left: w * 0.12, right: w * 0.12, bottom: -18 * s, alignItems: "center" }}>
-          <PaperSheet seed={`sign-${level}`} fill={paper.kraft} tilt={-1.5} contentStyle={{ paddingHorizontal: 12 * s, paddingVertical: 2 * s }}>
-            <Text numberOfLines={1} style={{ fontFamily: font.display, fontSize: Math.max(16, 20 * s), color: ink.base, textAlign: "center" }}>{FRIEND_NAMES[level]}</Text>
-          </PaperSheet>
-        </View>
-      )}
+      {/* The friend's printed name (FRIEND_NAMES) was removed for readability by young users. Tapping
+          the friend says the name, and it stays the screen-reader label. */}
       {current && (
         <View pointerEvents="none" style={{ position: "absolute", right: 0, top: h * 0.02 }}>
           <PaperSheet seed={`heart-tag-${level}`} shape="disc" w={56 * s} h={56 * s} fill={tone.rose} tilt={8}
@@ -130,7 +125,10 @@ export default function Zoo() {
 
       <View style={{ position: "absolute", left: 34 * s, top: 22 * s, flexDirection: "row", alignItems: "center", gap: 26 * s, zIndex: 5 }}>
         <KidButton icon="home" tone="leaf" label={BUTTON_SAY.home} size="md" d={Math.max(72, 84 * s)} onPress={() => router.back()} />
-        <TitleStrip text="My Zoo" fill={toneTint.leaf} seed="zoo-title" size={46 * s} />
+        {/* "My Zoo" title removed for readability by young users; the binoculars (same icon as the Home signpost) say where you are. */}
+        <PaperSheet seed="zoo-title" shape="disc" w={Math.max(72, 84 * s)} h={Math.max(72, 84 * s)} fill={toneTint.leaf} contentStyle={{ alignItems: "center", justifyContent: "center" }}>
+          <KidIcon name="zoo" size={Math.max(44, 52 * s)} color={ink.base} />
+        </PaperSheet>
       </View>
       <View style={{ position: "absolute", right: 40 * s, top: 18 * s, zIndex: 5 }}>
         <SpeakerButton onPress={() => say(line)} />
@@ -140,7 +138,9 @@ export default function Zoo() {
         const [x, y] = spot(t.level);
         return (
           <View key={t.level} style={{ position: "absolute", left: x, top: y }}>
-            <Enclosure level={t.level} met={t.level <= current} current={t.level === current} w={ew} h={eh} />
+            {t.level === current
+              ? <TapCue side={y < H * 0.4 ? "below" : "above"}><Enclosure level={t.level} met current w={ew} h={eh} /></TapCue>
+              : <Enclosure level={t.level} met={t.level <= current} current={false} w={ew} h={eh} />}
           </View>
         );
       })}

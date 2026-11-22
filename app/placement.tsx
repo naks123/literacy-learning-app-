@@ -1,9 +1,11 @@
 import { MaterialCommunityIcons } from "@expo/vector-icons";
+import { CueRow, TapCue } from "../src/components/cues";
+import { KidButton } from "../src/components/ui/KidButton";
 import { Redirect, router } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import { Pressable, Text, View } from "react-native";
 import { GrownUpGate } from "../src/components/Gate";
-import { AvatarBadge, BigButton, Pip, Screen, Squish, TopBar, styles, tierShortName, useScale } from "../src/components/kit";
+import { AvatarBadge, Pip, Screen, Squish, TopBar, styles, tierShortName, useScale } from "../src/components/kit";
 import { phonemeText, say, sfx } from "../src/lib/audio/audio";
 import { buildPrompt, placementLine, type Prompt, type Spoken } from "../src/lib/copy/placement";
 import {
@@ -103,18 +105,24 @@ export default function Placement() {
       </View>} />
       <View style={{ flex: 1, paddingLeft: 480 * s, paddingTop: 24 * s, paddingRight: 40 * s }}>
         {warm ? (
-          <Squish label="Big star" onPress={startItems} style={[styles.card, { width: 300 * s, height: 300 * s, borderRadius: 40 * s, alignItems: "center", justifyContent: "center" }]}>
-            <MaterialCommunityIcons name="star" size={220 * s} color="#ECB443" />
-          </Squish>
+          <TapCue side="right" style={{ alignSelf: "flex-start" }}>
+            <Squish label="Big star" onPress={startItems} style={[styles.card, { width: 300 * s, height: 300 * s, borderRadius: 40 * s, alignItems: "center", justifyContent: "center" }]}>
+              <MaterialCommunityIcons name="star" size={220 * s} color="#ECB443" />
+            </Squish>
+          </TapCue>
         ) : placed !== null ? (
           <View style={{ gap: 26 * s, alignItems: "flex-start" }}>
             <AvatarBadge level={tierForLesson(placed).level} size={240 * s} bob={!calm} />
-            <Text style={{ fontFamily: font.uiBold, fontSize: 48 * s, color: ink.base }}>You start with {tierShortName(tierForLesson(placed).level)}!</Text>
-            <BigButton label="Start playing" icon="play" r="success" onPress={() => router.replace("/home")} />
+            {/* "You start with {friend}!" and the words "Start playing" were removed for readability by
+                young users. Pip says the result; the play button keeps its label for screen readers. */}
+            <TapCue round side="right">
+              <KidButton icon="play" tone="leaf" label="Start playing" size="lg" onPress={() => router.replace("/home")} />
+            </TapCue>
           </View>
         ) : cur && (
           // One item at a time, 4 big options, no score. Pictures appear only at the blending station.
-          <View style={[styles.row, { flexWrap: "wrap", gap: 24 * s, width: cardW * 2 + 24 * s }]}>
+          // TapCue rings the whole group of options (never one option: this is a check, not a lesson).
+          <CueRow side="above" row={{ flexWrap: "wrap", gap: 24 * s, width: cardW * 2 + 24 * s }}>
             {cur.options.map((o) => (
               <Pressable key={`${run.station}-${run.item}-${o}`} accessibilityRole="button" accessibilityLabel={o} onPress={() => answer(o)}
                 style={({ pressed }) => [styles.card, { width: cardW, height: cardH, borderRadius: 30 * s, alignItems: "center", justifyContent: "center", transform: [{ scale: pressed ? 0.96 : 1 }] }]}>
@@ -123,7 +131,7 @@ export default function Placement() {
                   : <Text style={{ fontFamily: font.read, fontSize: (cur.kind === "sound" ? 140 : 76) * s, color: ink.base }}>{o}</Text>}
               </Pressable>
             ))}
-          </View>
+          </CueRow>
         )}
       </View>
       {!warm && placed === null && (

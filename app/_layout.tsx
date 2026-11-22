@@ -12,6 +12,7 @@ registerOffline();
 
 import { View } from "react-native";
 import { paper } from "../src/theme/tokens";
+import { markActivity } from "../src/components/cues";
 
 // Fonts: Grandstander (kid display), Andika (anything a child reads), Atkinson Hyperlegible (grown-ups).
 // The paper-colored splash stays up until they load, so nothing flashes in a fallback face.
@@ -22,5 +23,10 @@ export default function RootLayout() {
     AtkinsonHyperlegible_400Regular, AtkinsonHyperlegible_700Bold, ...MaterialCommunityIcons.font,
   });
   if (!loaded) return <View style={{ flex: 1, backgroundColor: paper.cream }} />;
-  return <Stack screenOptions={{ headerShown: false, animation: "fade", contentStyle: { backgroundColor: paper.cream } }} />;
+  // Every touch restarts the TapCue idle clock. Capture-phase and returns false, so it never takes the touch.
+  return (
+    <View style={{ flex: 1 }} onStartShouldSetResponderCapture={() => { markActivity(); return false; }}>
+      <Stack screenOptions={{ headerShown: false, animation: "fade", contentStyle: { backgroundColor: paper.cream } }} />
+    </View>
+  );
 }

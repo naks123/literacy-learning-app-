@@ -1,4 +1,5 @@
 import { Redirect, router, useLocalSearchParams } from "expo-router";
+import { TapCue } from "../../src/components/cues";
 import { useEffect, useRef, useState } from "react";
 import { View } from "react-native";
 import { MaterialCommunityIcons } from "@expo/vector-icons";
@@ -171,7 +172,7 @@ export default function LessonScreen() {
 
       {asking && (
         <View style={[styles.row, { paddingLeft: 480 * s, paddingTop: 80 * s, gap: 60 * s, alignItems: "flex-start" }]}>
-          <KidChoice label="Keep going" icon="arrow-right-bold" r="success" onPress={keepGoing} />
+          <TapCue round side="below"><KidChoice label="Keep going" icon="arrow-right-bold" r="success" onPress={keepGoing} /></TapCue>
           <KidChoice label="Start over" icon="restart" r="action" onPress={startFresh} />
         </View>
       )}
@@ -201,7 +202,7 @@ export default function LessonScreen() {
               </View>
               <View style={[styles.row, { gap: 60 * s, flexWrap: "wrap" }]}>
                 <KidChoice label="Play again" icon="restart" r="action" onPress={startFresh} />
-                <KidChoice label="Home" icon="home" r="success" onPress={home} />
+                <TapCue round side="below"><KidChoice label="Home" icon="home" r="success" onPress={home} /></TapCue>
               </View>
             </View>
           )}

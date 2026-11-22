@@ -11,6 +11,7 @@ import { pipLine } from "../../lib/copy/pip";
 import type { HeartWord } from "../../types/curriculum";
 import { font, heart, ink } from "../../theme/tokens";
 import { celebrate } from "../feedback";
+import { CueRow } from "../cues";
 import { ContinueButton, styles, useScale } from "../kit";
 import { phonemeItem, sfx, speak, wordItem, type Item } from "./audio";
 import { ChoiceCard, GLOW_AT, ListenButton, narrowed, useIdlePrompt, type CardState, type GameProps } from "./shared";
@@ -108,7 +109,7 @@ export function HeartCheckGame({ hw, choices, teach, currentLesson, color, seed,
       )}
       {phase === "check" && (
         <>
-          <View style={[styles.row, { flexWrap: "wrap", gap: 28 * s, paddingTop: 30 * s }]}>
+          <CueRow active={!solved} outer={{ paddingTop: 30 * s }} row={{ flexWrap: "wrap", gap: 28 * s }}>
             {opts.map((c, k) => {
               const state: CardState = solved ? (c === target ? "correct" : "faded") : out.has(c) ? "faded" : misses >= GLOW_AT && c === target ? "glow" : "rest";
               return (
@@ -118,7 +119,7 @@ export function HeartCheckGame({ hw, choices, teach, currentLesson, color, seed,
                 </ChoiceCard>
               );
             })}
-          </View>
+          </CueRow>
           {solved && <ContinueButton onPress={toSentence} />}
         </>
       )}

@@ -112,7 +112,8 @@ export function Signpost({ icon, label, onPress, fill, seed, flip, post = 64 }: 
         <Svg width={W} height={H} style={{ position: "absolute" }}><Cut d={d} fill={fill} /></Svg>
         <View style={{ flex: 1, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 10 * s, paddingRight: flip ? 0 : 22 * s, paddingLeft: flip ? 22 * s : 0 }}>
           <KidIcon name={icon} size={Math.max(44, 54 * s)} color={fg} />
-          <Text style={{ fontFamily: font.display, fontSize: Math.max(16, 22 * s), color: fg }}>{label}</Text>
+          {/* The word ("My Zoo", "My Sounds") was removed for readability by young users; it stays the
+              spoken (tap) and screen-reader label. The icon carries the meaning. */}
         </View>
       </Animated.View>
     </Pressable>
