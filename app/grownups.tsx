@@ -304,10 +304,7 @@ export default function GrownUps() {
           </Card>
         )}
         {tab === "settings" && <CloudCard />}
-        <View style={[styles.row, { gap: 12, flexWrap: "wrap" }]}>
-          <PurdueLogo height={26} />
-          <Text style={{ color: ink.soft, flexShrink: 1 }}>Made with the Boys & Girls Club of the Northern Indiana Corridor · Phonics sequence aligned with UFLI Foundations</Text>
-        </View>
+        <PurdueLogo height={44} />
       </ScrollView>
     </View>
   );
